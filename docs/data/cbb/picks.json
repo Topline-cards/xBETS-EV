@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-11-28T15:15:43-05:00",
+ "generated_at": "2026-11-28T15:26:10-05:00",
  "season": 2027,
  "week": "2026-11-28",
  "day": "2026-11-28",
  "next_kickoff": "2026-11-28T15:30:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 170,
+  "book_game_lines": 174,
   "book_unmatched": 24,
   "book_unmatched_games": [
    "Canisius @ UIC",
@@ -33,7 +33,7 @@
   ],
   "pinnacle_game_lines": 521,
   "pinnacle_unmatched": 2,
-  "pinnacle_as_of": "2026-11-28T15:05:13-05:00"
+  "pinnacle_as_of": "2026-11-28T15:26:10-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -1549,7 +1549,113 @@
   }
  ],
  "combined": [],
- "ev": [],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-11-28",
+   "player": "Stonehill @ Notre Dame",
+   "pkey": "401919851",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Stonehill +30.5",
+   "line": -30.5,
+   "side": "away",
+   "team": "Stonehill",
+   "opp": "Notre Dame",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/237281357358600",
+   "game_id": "401919851",
+   "kickoff": "2026-11-28T20:00:00-05:00",
+   "home": "Notre Dame",
+   "away": "Stonehill",
+   "dec": 1.909,
+   "american": -110,
+   "game_model": {
+    "game_id": "401919851",
+    "home": "Notre Dame",
+    "away": "Stonehill",
+    "kickoff": "2026-11-28T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 86.8,
+    "proj_away": 70.3,
+    "proj_margin": 16.6,
+    "proj_total": 157.1,
+    "home_win_prob": 0.934,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 1.745,
+    "home_em": 15.5,
+    "away_em": -16.9,
+    "home_t": 69.2,
+    "away_t": 68.7,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.06,
+     "b": 1.794
+    }
+   ],
+   "model_prob": 0.897,
+   "model_edge": 13.9,
+   "model_edge_txt": "+13.9 pts \u00b7 CHECK",
+   "cheat_side": null,
+   "cbb_tier": "CHECK",
+   "pinnacle_line": "Notre Dame -30.5 106 / Stonehill +30.5 -126",
+   "fair_prob": 0.5345,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5345,
+    0.5367
+   ],
+   "devig_all": {
+    "multiplicative": 0.5345,
+    "additive": 0.536,
+    "power": 0.5367
+   },
+   "ev_pct": 2.04,
+   "min_ev": 1.76,
+   "units": 0.25,
+   "base_units": 0.44837903613921026,
+   "kelly_pct": 2.24,
+   "trusted_prob": 0.5324,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.794,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 53,
+    "days": 2,
+    "ev_vs_close": -0.74,
+    "roi_pct": -38.2
+   },
+   "sizing": {
+    "base": 0.45,
+    "conf": 0.38,
+    "conf_why": [
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.17
+   },
+   "exp_profit_units": 0.005
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -1699,6 +1805,93 @@
   {
    "kind": "ml",
    "week": "2026-11-28",
+   "player": "Tennessee Tech @ E Kentucky",
+   "pkey": "401926218",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "E Kentucky Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "E Kentucky",
+   "opp": "Tennessee Tech",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/161072966750655",
+   "game_id": "401926218",
+   "kickoff": "2026-11-28T16:00:00-05:00",
+   "home": "E Kentucky",
+   "away": "Tennessee Tech",
+   "dec": 3.3,
+   "american": 230,
+   "game_model": {
+    "game_id": "401926218",
+    "home": "E Kentucky",
+    "away": "Tennessee Tech",
+    "kickoff": "2026-11-28T16:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 84.5,
+    "proj_away": 81.1,
+    "proj_margin": 3.4,
+    "proj_total": 165.5,
+    "home_win_prob": 0.621,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.05,
+    "home_em": -7.3,
+    "away_em": 3.0,
+    "home_t": 68.7,
+    "away_t": 73.6,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 3.3,
+     "b": 1.351
+    },
+    {
+     "book": "draftkings",
+     "a": 3.05,
+     "b": 1.4
+    },
+    {
+     "book": "pinnacle",
+     "a": 3.11,
+     "b": 1.395
+    }
+   ],
+   "model_prob": 0.621,
+   "model_edge": 33.05,
+   "model_edge_txt": "+33.1%",
+   "cheat_side": "home",
+   "pinnacle_line": "E Kentucky +211 / Tennessee Tech -253",
+   "fair_prob": 0.2986,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.2986,
+    0.3097
+   ],
+   "devig_all": {
+    "multiplicative": 0.3097,
+    "additive": 0.3023,
+    "power": 0.2986
+   },
+   "ev_pct": -1.47,
+   "min_ev": 6.1,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -0.64,
+   "trusted_prob": 0.2995,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -0.1,
+   "pinn_dec": 3.11
+  },
+  {
+   "kind": "ml",
+   "week": "2026-11-28",
    "player": "LMU @ UC San Diego",
    "pkey": "401917551",
    "stat": "ml",
@@ -1782,93 +1975,6 @@
    "tier": "single",
    "second_ev": -4.54,
    "pinn_dec": 2.11
-  },
-  {
-   "kind": "ml",
-   "week": "2026-11-28",
-   "player": "Tennessee Tech @ E Kentucky",
-   "pkey": "401926218",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "E Kentucky Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "E Kentucky",
-   "opp": "Tennessee Tech",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/211711929715127",
-   "game_id": "401926218",
-   "kickoff": "2026-11-28T16:00:00-05:00",
-   "home": "E Kentucky",
-   "away": "Tennessee Tech",
-   "dec": 3.05,
-   "american": 205,
-   "game_model": {
-    "game_id": "401926218",
-    "home": "E Kentucky",
-    "away": "Tennessee Tech",
-    "kickoff": "2026-11-28T16:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 84.5,
-    "proj_away": 81.1,
-    "proj_margin": 3.4,
-    "proj_total": 165.5,
-    "home_win_prob": 0.621,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": 0.05,
-    "home_em": -7.3,
-    "away_em": 3.0,
-    "home_t": 68.7,
-    "away_t": 73.6,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 3.05,
-     "b": 1.4
-    },
-    {
-     "book": "fanduel",
-     "a": 3.05,
-     "b": 1.4
-    },
-    {
-     "book": "pinnacle",
-     "a": 3.0,
-     "b": 1.418
-    }
-   ],
-   "model_prob": 0.621,
-   "model_edge": 30.64,
-   "model_edge_txt": "+30.6%",
-   "cheat_side": "home",
-   "pinnacle_line": "E Kentucky +200 / Tennessee Tech -239",
-   "fair_prob": 0.3105,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.3105,
-    0.321
-   ],
-   "devig_all": {
-    "multiplicative": 0.321,
-    "additive": 0.3141,
-    "power": 0.3105
-   },
-   "ev_pct": -5.3,
-   "min_ev": 5.6,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -2.58,
-   "trusted_prob": 0.314,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -7.67,
-   "pinn_dec": 3.0
   },
   {
    "kind": "ml",
@@ -2011,38 +2117,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.909,
-     "b": 1.943
+     "a": 1.855,
+     "b": 2.0
     }
    ],
    "model_prob": 0.759,
    "model_edge": 25.36,
    "model_edge_txt": "+25.4%",
    "cheat_side": "home",
-   "pinnacle_line": "Hofstra -110 / Merrimack -106",
-   "fair_prob": 0.5044,
+   "pinnacle_line": "Hofstra -117 / Merrimack +100",
+   "fair_prob": 0.5188,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5044,
-    0.5047
+    0.5188,
+    0.5199
    ],
    "devig_all": {
-    "multiplicative": 0.5044,
-    "additive": 0.5046,
-    "power": 0.5047
+    "multiplicative": 0.5188,
+    "additive": 0.5195,
+    "power": 0.5199
    },
-   "ev_pct": -4.92,
+   "ev_pct": -2.2,
    "min_ev": 1.69,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.56,
-   "trusted_prob": 0.5096,
+   "kelly_pct": -2.49,
+   "trusted_prob": 0.5211,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.73,
-   "pinn_dec": 1.909
+   "pinn_dec": 1.855
   },
   {
    "kind": "ml",
@@ -2401,14 +2507,14 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.345,
-     "b": 3.35
-    },
-    {
      "book": "fanduel",
      "a": 1.333,
      "b": 3.45
+    },
+    {
+     "book": "draftkings",
+     "a": 1.345,
+     "b": 3.35
     },
     {
      "book": "pinnacle",
@@ -2575,11 +2681,6 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.069,
-     "b": 9.5
-    },
-    {
      "book": "fanduel",
      "a": 1.069,
      "b": 9.6
@@ -2616,8 +2717,95 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -28.77,
+   "second_ev": null,
    "pinn_dec": 9.55
+  },
+  {
+   "kind": "ml",
+   "week": "2026-11-28",
+   "player": "North Texas @ Boise St",
+   "pkey": "401929172",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "North Texas Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "North Texas",
+   "opp": "Boise St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/145001925442564",
+   "game_id": "401929172",
+   "kickoff": "2026-11-28T15:30:00-05:00",
+   "home": "Boise St",
+   "away": "North Texas",
+   "dec": 3.05,
+   "american": 205,
+   "game_model": {
+    "game_id": "401929172",
+    "home": "Boise St",
+    "away": "North Texas",
+    "kickoff": "2026-11-28T15:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 77.5,
+    "proj_away": 75.7,
+    "proj_margin": 1.7,
+    "proj_total": 153.2,
+    "home_win_prob": 0.562,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.222,
+    "home_em": 8.8,
+    "away_em": 2.3,
+    "home_t": 72.6,
+    "away_t": 67.6,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.417,
+     "b": 2.98
+    },
+    {
+     "book": "draftkings",
+     "a": 1.4,
+     "b": 3.05
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.4,
+     "b": 3.08
+    }
+   ],
+   "model_prob": 0.438,
+   "model_edge": 12.34,
+   "model_edge_txt": "+12.3%",
+   "cheat_side": "away",
+   "pinnacle_line": "Boise St -250 / North Texas +208",
+   "fair_prob": 0.3014,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.3014,
+    0.3125
+   ],
+   "devig_all": {
+    "multiplicative": 0.3125,
+    "additive": 0.3052,
+    "power": 0.3014
+   },
+   "ev_pct": -8.07,
+   "min_ev": 5.6,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.94,
+   "trusted_prob": 0.3067,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -5.11,
+   "pinn_dec": 3.08
   },
   {
    "kind": "ml",
@@ -3011,14 +3199,14 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.541,
-     "b": 2.54
-    },
-    {
      "book": "fanduel",
      "a": 1.562,
      "b": 2.5
+    },
+    {
+     "book": "draftkings",
+     "a": 1.541,
+     "b": 2.54
     },
     {
      "book": "pinnacle",
@@ -3073,8 +3261,8 @@
    "kickoff": "2026-11-28T16:00:00-05:00",
    "home": "E Kentucky",
    "away": "Tennessee Tech",
-   "dec": 1.862,
-   "american": -116,
+   "dec": 1.935,
+   "american": -107,
    "game_model": {
     "game_id": "401926218",
     "home": "E Kentucky",
@@ -3098,19 +3286,19 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.862,
-     "b": 1.952
+     "book": "fanduel",
+     "a": 1.926,
+     "b": 1.893
     },
     {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
     },
     {
      "book": "pinnacle",
-     "a": 1.826,
-     "b": 2.01
+     "a": 1.926,
+     "b": 1.926
     }
    ],
    "model_prob": 0.816,
@@ -3118,30 +3306,30 @@
    "model_edge_txt": "+9.9 pts \u00b7 STRONG",
    "cheat_side": "home",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "E Kentucky +6.5 -121 / Tennessee Tech -6.5 101",
-   "fair_prob": 0.524,
+   "pinnacle_line": "E Kentucky +6.5 -108 / Tennessee Tech -6.5 -108",
+   "fair_prob": 0.5,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.524,
-    0.5256
+    0.5,
+    0.5
    ],
    "devig_all": {
-    "multiplicative": 0.524,
-    "additive": 0.5251,
-    "power": 0.5256
+    "multiplicative": 0.5,
+    "additive": 0.5,
+    "power": 0.5
    },
-   "ev_pct": -2.43,
-   "min_ev": 1.62,
+   "ev_pct": -3.25,
+   "min_ev": 1.85,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.82,
-   "trusted_prob": 0.5266,
+   "kelly_pct": -3.48,
+   "trusted_prob": 0.5034,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.31,
-   "pinn_dec": 1.826
+   "second_ev": -4.15,
+   "pinn_dec": 1.926
   },
   {
    "kind": "spread",
@@ -3491,88 +3679,6 @@
    "pinn_dec": 1.826
   },
   {
-   "kind": "ml",
-   "week": "2026-11-28",
-   "player": "North Texas @ Boise St",
-   "pkey": "401929172",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "North Texas Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "North Texas",
-   "opp": "Boise St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/160182397933601",
-   "game_id": "401929172",
-   "kickoff": "2026-11-28T15:30:00-05:00",
-   "home": "Boise St",
-   "away": "North Texas",
-   "dec": 2.76,
-   "american": 176,
-   "game_model": {
-    "game_id": "401929172",
-    "home": "Boise St",
-    "away": "North Texas",
-    "kickoff": "2026-11-28T15:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 77.5,
-    "proj_away": 75.7,
-    "proj_margin": 1.7,
-    "proj_total": 153.2,
-    "home_win_prob": 0.562,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": 0.222,
-    "home_em": 8.8,
-    "away_em": 2.3,
-    "home_t": 72.6,
-    "away_t": 67.6,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.465,
-     "b": 2.76
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.461,
-     "b": 2.83
-    }
-   ],
-   "model_prob": 0.438,
-   "model_edge": 9.13,
-   "model_edge_txt": "+9.1%",
-   "cheat_side": "away",
-   "pinnacle_line": "Boise St -217 / North Texas +183",
-   "fair_prob": 0.3314,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.3314,
-    0.3405
-   ],
-   "devig_all": {
-    "multiplicative": 0.3405,
-    "additive": 0.3344,
-    "power": 0.3314
-   },
-   "ev_pct": -8.54,
-   "min_ev": 5.02,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.85,
-   "trusted_prob": 0.3376,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 2.83
-  },
-  {
    "kind": "total",
    "week": "2026-11-28",
    "player": "N Arizona @ Bakersfield",
@@ -3832,6 +3938,89 @@
   {
    "kind": "spread",
    "week": "2026-11-28",
+   "player": "Austin Peay @ Furman",
+   "pkey": "401917954",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Furman -6.5",
+   "line": -6.5,
+   "side": "home",
+   "team": "Furman",
+   "opp": "Austin Peay",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/126056025149860",
+   "game_id": "401917954",
+   "kickoff": "2026-11-28T16:00:00-05:00",
+   "home": "Furman",
+   "away": "Austin Peay",
+   "dec": 1.901,
+   "american": -111,
+   "game_model": {
+    "game_id": "401917954",
+    "home": "Furman",
+    "away": "Austin Peay",
+    "kickoff": "2026-11-28T16:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 80.2,
+    "proj_away": 66.0,
+    "proj_margin": 14.2,
+    "proj_total": 146.3,
+    "home_win_prob": 0.901,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 1.436,
+    "home_em": 5.0,
+    "away_em": -2.9,
+    "home_t": 68.8,
+    "away_t": 69.2,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.901,
+     "b": 1.917
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.877,
+     "b": 1.962
+    }
+   ],
+   "model_prob": 0.758,
+   "model_edge": 7.7,
+   "model_edge_txt": "+7.7 pts \u00b7 STRONG",
+   "cheat_side": "home",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Furman -6.5 -114 / Austin Peay +6.5 -104",
+   "fair_prob": 0.5111,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5111,
+    0.5118
+   ],
+   "devig_all": {
+    "multiplicative": 0.5111,
+    "additive": 0.5115,
+    "power": 0.5118
+   },
+   "ev_pct": -2.85,
+   "min_ev": 1.74,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.16,
+   "trusted_prob": 0.5141,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.877
+  },
+  {
+   "kind": "spread",
+   "week": "2026-11-28",
    "player": "UC Irvine @ Seattle U",
    "pkey": "401917548",
    "stat": "spread",
@@ -3942,38 +4131,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.909,
-     "b": 1.893
+     "a": 1.917,
+     "b": 1.885
     }
    ],
    "model_prob": 0.694,
    "model_edge": 7.6,
    "model_edge_txt": "+7.6 pts",
    "cheat_side": "over",
-   "pinnacle_line": "149.5 o-110/u-112",
-   "fair_prob": 0.4977,
+   "pinnacle_line": "149.5 o-109/u-113",
+   "fair_prob": 0.4955,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4977,
-    0.4979
+    0.4955,
+    0.4958
    ],
    "devig_all": {
-    "multiplicative": 0.4979,
-    "additive": 0.4978,
-    "power": 0.4977
+    "multiplicative": 0.4958,
+    "additive": 0.4956,
+    "power": 0.4955
    },
-   "ev_pct": -4.98,
+   "ev_pct": -5.42,
    "min_ev": 1.76,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.48,
-   "trusted_prob": 0.503,
+   "kelly_pct": -5.96,
+   "trusted_prob": 0.5011,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -4.55,
-   "pinn_dec": 1.909
+   "pinn_dec": 1.917
   },
   {
    "kind": "total",
@@ -4056,6 +4245,89 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.806
+  },
+  {
+   "kind": "spread",
+   "week": "2026-11-28",
+   "player": "VMI @ Richmond",
+   "pkey": "401911242",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "VMI +15.5",
+   "line": -15.5,
+   "side": "away",
+   "team": "VMI",
+   "opp": "Richmond",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/112612604727030",
+   "game_id": "401911242",
+   "kickoff": "2026-11-28T18:00:00-05:00",
+   "home": "Richmond",
+   "away": "VMI",
+   "dec": 1.787,
+   "american": -127,
+   "game_model": {
+    "game_id": "401911242",
+    "home": "Richmond",
+    "away": "VMI",
+    "kickoff": "2026-11-28T18:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 78.3,
+    "proj_away": 70.2,
+    "proj_margin": 8.1,
+    "proj_total": 148.5,
+    "home_win_prob": 0.77,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.661,
+    "home_em": 4.7,
+    "away_em": -11.8,
+    "home_t": 68.0,
+    "away_t": 70.0,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.787
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.08,
+     "b": 1.775
+    }
+   ],
+   "model_prob": 0.749,
+   "model_edge": 7.4,
+   "model_edge_txt": "+7.4 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Richmond -15.5 108 / VMI +15.5 -129",
+   "fair_prob": 0.5396,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5396,
+    0.5422
+   ],
+   "devig_all": {
+    "multiplicative": 0.5396,
+    "additive": 0.5413,
+    "power": 0.5422
+   },
+   "ev_pct": -3.58,
+   "min_ev": 1.38,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -4.55,
+   "trusted_prob": 0.5436,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.775
   },
   {
    "kind": "ml",
@@ -4145,89 +4417,6 @@
    "pinn_dec": 3.82
   },
   {
-   "kind": "spread",
-   "week": "2026-11-28",
-   "player": "Austin Peay @ Furman",
-   "pkey": "401917954",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Furman -7.5",
-   "line": -7.5,
-   "side": "home",
-   "team": "Furman",
-   "opp": "Austin Peay",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/263178288827747",
-   "game_id": "401917954",
-   "kickoff": "2026-11-28T16:00:00-05:00",
-   "home": "Furman",
-   "away": "Austin Peay",
-   "dec": 1.962,
-   "american": -104,
-   "game_model": {
-    "game_id": "401917954",
-    "home": "Furman",
-    "away": "Austin Peay",
-    "kickoff": "2026-11-28T16:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.2,
-    "proj_away": 66.0,
-    "proj_margin": 14.2,
-    "proj_total": 146.3,
-    "home_win_prob": 0.901,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": 1.436,
-    "home_em": 5.0,
-    "away_em": -2.9,
-    "home_t": 68.8,
-    "away_t": 69.2,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.962,
-     "b": 1.847
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.08,
-     "b": 1.781
-    }
-   ],
-   "model_prob": 0.729,
-   "model_edge": 6.7,
-   "model_edge_txt": "+6.7 pts \u00b7 STRONG",
-   "cheat_side": "home",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Furman -7.5 108 / Austin Peay +7.5 -128",
-   "fair_prob": 0.4588,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4588,
-    0.4613
-   ],
-   "devig_all": {
-    "multiplicative": 0.4613,
-    "additive": 0.4596,
-    "power": 0.4588
-   },
-   "ev_pct": -9.98,
-   "min_ev": 1.93,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -10.37,
-   "trusted_prob": 0.469,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 2.08
-  },
-  {
    "kind": "ml",
    "week": "2026-11-28",
    "player": "Creighton @ Louisville",
@@ -4315,92 +4504,91 @@
    "pinn_dec": 3.0
   },
   {
-   "kind": "spread",
+   "kind": "ml",
    "week": "2026-11-28",
-   "player": "VMI @ Richmond",
-   "pkey": "401911242",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "VMI +14.5",
-   "line": -14.5,
+   "player": "Buffalo @ Towson",
+   "pkey": "401911032",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Buffalo Moneyline",
+   "line": null,
    "side": "away",
-   "team": "VMI",
-   "opp": "Richmond",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/181045516984404",
-   "game_id": "401911242",
-   "kickoff": "2026-11-28T18:00:00-05:00",
-   "home": "Richmond",
-   "away": "VMI",
-   "dec": 1.98,
-   "american": -102,
+   "team": "Buffalo",
+   "opp": "Towson",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/125007553593043",
+   "game_id": "401911032",
+   "kickoff": "2026-11-28T15:30:00-05:00",
+   "home": "Towson",
+   "away": "Buffalo",
+   "dec": 2.72,
+   "american": 172,
    "game_model": {
-    "game_id": "401911242",
-    "home": "Richmond",
-    "away": "VMI",
-    "kickoff": "2026-11-28T18:00:00-05:00",
-    "neutral": false,
+    "game_id": "401911032",
+    "home": "Towson",
+    "away": "Buffalo",
+    "kickoff": "2026-11-28T15:30:00-05:00",
+    "neutral": true,
     "non_d1": null,
-    "proj_home": 78.3,
-    "proj_away": 70.2,
-    "proj_margin": 8.1,
-    "proj_total": 148.5,
-    "home_win_prob": 0.77,
+    "proj_home": 69.6,
+    "proj_away": 67.2,
+    "proj_margin": 2.3,
+    "proj_total": 136.8,
+    "home_win_prob": 0.584,
     "model": "FULL",
     "slope": 7.78,
-    "matchup_x": 0.661,
-    "home_em": 4.7,
-    "away_em": -11.8,
-    "home_t": 68.0,
-    "away_t": 70.0,
+    "matchup_x": 0.299,
+    "home_em": -0.1,
+    "away_em": -4.5,
+    "home_t": 65.7,
+    "away_t": 69.1,
     "league_avg": 108.2
    },
    "books": [
     {
      "book": "draftkings",
-     "a": 1.847,
-     "b": 1.98
+     "a": 1.488,
+     "b": 2.7
     },
     {
      "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
+     "a": 1.476,
+     "b": 2.72
     },
     {
      "book": "pinnacle",
-     "a": 1.877,
-     "b": 1.952
+     "a": 1.465,
+     "b": 2.81
     }
    ],
-   "model_prob": 0.72,
-   "model_edge": 6.4,
-   "model_edge_txt": "+6.4 pts \u00b7 STRONG",
+   "model_prob": 0.416,
+   "model_edge": 6.42,
+   "model_edge_txt": "+6.4%",
    "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Richmond -14.5 -114 / VMI +14.5 -105",
-   "fair_prob": 0.4895,
+   "pinnacle_line": "Towson -215 / Buffalo +181",
+   "fair_prob": 0.3336,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4895,
-    0.4902
+    0.3336,
+    0.3427
    ],
    "devig_all": {
-    "multiplicative": 0.4902,
-    "additive": 0.4898,
-    "power": 0.4895
+    "multiplicative": 0.3427,
+    "additive": 0.3366,
+    "power": 0.3336
    },
-   "ev_pct": -3.07,
-   "min_ev": 1.99,
+   "ev_pct": -9.27,
+   "min_ev": 4.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.13,
-   "trusted_prob": 0.4926,
+   "kelly_pct": -5.39,
+   "trusted_prob": 0.3404,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.0,
-   "pinn_dec": 1.952
+   "second_ev": -5.89,
+   "pinn_dec": 2.81
   },
   {
    "kind": "ml",
@@ -4445,14 +4633,14 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 2.8,
-     "b": 1.459
-    },
-    {
      "book": "fanduel",
      "a": 2.64,
      "b": 1.5
+    },
+    {
+     "book": "draftkings",
+     "a": 2.8,
+     "b": 1.459
     },
     {
      "book": "pinnacle",
@@ -4543,8 +4731,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 2.02,
-     "b": 1.826
+     "a": 1.962,
+     "b": 1.877
     }
    ],
    "model_prob": 0.713,
@@ -4552,30 +4740,30 @@
    "model_edge_txt": "+6.2 pts \u00b7 STRONG",
    "cheat_side": "home",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "Hofstra -1.5 102 / Merrimack +1.5 -121",
-   "fair_prob": 0.4732,
+   "pinnacle_line": "Hofstra -1.5 -104 / Merrimack +1.5 -114",
+   "fair_prob": 0.4882,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4732,
-    0.4748
+    0.4882,
+    0.4889
    ],
    "devig_all": {
-    "multiplicative": 0.4748,
-    "additive": 0.4737,
-    "power": 0.4732
+    "multiplicative": 0.4889,
+    "additive": 0.4885,
+    "power": 0.4882
    },
-   "ev_pct": -6.31,
+   "ev_pct": -3.33,
    "min_ev": 1.99,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.44,
-   "trusted_prob": 0.4795,
+   "kelly_pct": -3.4,
+   "trusted_prob": 0.4916,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -4.89,
-   "pinn_dec": 2.02
+   "pinn_dec": 1.962
   },
   {
    "kind": "spread",
@@ -4982,6 +5170,89 @@
   {
    "kind": "spread",
    "week": "2026-11-28",
+   "player": "North Texas @ Boise St",
+   "pkey": "401929172",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "North Texas +6.5",
+   "line": -6.5,
+   "side": "away",
+   "team": "North Texas",
+   "opp": "Boise St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/271340769418575",
+   "game_id": "401929172",
+   "kickoff": "2026-11-28T15:30:00-05:00",
+   "home": "Boise St",
+   "away": "North Texas",
+   "dec": 1.877,
+   "american": -114,
+   "game_model": {
+    "game_id": "401929172",
+    "home": "Boise St",
+    "away": "North Texas",
+    "kickoff": "2026-11-28T15:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 77.5,
+    "proj_away": 75.7,
+    "proj_margin": 1.7,
+    "proj_total": 153.2,
+    "home_win_prob": 0.562,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.222,
+    "home_em": 8.8,
+    "away_em": 2.3,
+    "home_t": 72.6,
+    "away_t": 67.6,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.943,
+     "b": 1.877
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.98,
+     "b": 1.855
+    }
+   ],
+   "model_prob": 0.669,
+   "model_edge": 4.8,
+   "model_edge_txt": "+4.8 pts \u00b7 GOOD",
+   "cheat_side": "away",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Boise St -6.5 -102 / North Texas +6.5 -117",
+   "fair_prob": 0.5163,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5163,
+    0.5174
+   ],
+   "devig_all": {
+    "multiplicative": 0.5163,
+    "additive": 0.517,
+    "power": 0.5174
+   },
+   "ev_pct": -3.09,
+   "min_ev": 1.66,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.52,
+   "trusted_prob": 0.5196,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.855
+  },
+  {
+   "kind": "spread",
+   "week": "2026-11-28",
    "player": "SC State @ Duquesne",
    "pkey": "401925783",
    "stat": "spread",
@@ -5023,8 +5294,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.877,
-     "b": 1.943
+     "a": 1.952,
+     "b": 1.87
     },
     {
      "book": "fanduel",
@@ -5033,8 +5304,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.885,
-     "b": 1.962
+     "a": 1.935,
+     "b": 1.917
     }
    ],
    "model_prob": 0.652,
@@ -5042,30 +5313,30 @@
    "model_edge_txt": "+4.3 pts \u00b7 GOOD",
    "cheat_side": "away",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "Duquesne -17.5 -113 / SC State +17.5 -104",
-   "fair_prob": 0.4894,
-   "fair_method": "power",
+   "pinnacle_line": "Duquesne -17.5 -107 / SC State +17.5 -109",
+   "fair_prob": 0.5023,
+   "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4894,
-    0.49
+    0.5023,
+    0.5025
    ],
    "devig_all": {
-    "multiplicative": 0.49,
-    "additive": 0.4896,
-    "power": 0.4894
+    "multiplicative": 0.5023,
+    "additive": 0.5024,
+    "power": 0.5025
    },
-   "ev_pct": -3.1,
+   "ev_pct": -0.54,
    "min_ev": 1.99,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.16,
-   "trusted_prob": 0.4925,
+   "kelly_pct": -0.55,
+   "trusted_prob": 0.5029,
    "unit_note": null,
    "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.83,
-   "pinn_dec": 1.962
+   "tier": "prime",
+   "second_ev": 1.12,
+   "pinn_dec": 1.917
   },
   {
    "kind": "spread",
@@ -5153,89 +5424,6 @@
   {
    "kind": "spread",
    "week": "2026-11-28",
-   "player": "North Texas @ Boise St",
-   "pkey": "401929172",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "North Texas +5.5",
-   "line": -5.5,
-   "side": "away",
-   "team": "North Texas",
-   "opp": "Boise St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/118796502341086",
-   "game_id": "401929172",
-   "kickoff": "2026-11-28T15:30:00-05:00",
-   "home": "Boise St",
-   "away": "North Texas",
-   "dec": 1.877,
-   "american": -114,
-   "game_model": {
-    "game_id": "401929172",
-    "home": "Boise St",
-    "away": "North Texas",
-    "kickoff": "2026-11-28T15:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 77.5,
-    "proj_away": 75.7,
-    "proj_margin": 1.7,
-    "proj_total": 153.2,
-    "home_win_prob": 0.562,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": 0.222,
-    "home_em": 8.8,
-    "away_em": 2.3,
-    "home_t": 72.6,
-    "away_t": 67.6,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.943,
-     "b": 1.877
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.862
-    }
-   ],
-   "model_prob": 0.635,
-   "model_edge": 3.8,
-   "model_edge_txt": "+3.8 pts \u00b7 GOOD",
-   "cheat_side": "away",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Boise St -5.5 -102 / North Texas +5.5 -116",
-   "fair_prob": 0.5154,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5154,
-    0.5163
-   ],
-   "devig_all": {
-    "multiplicative": 0.5154,
-    "additive": 0.516,
-    "power": 0.5163
-   },
-   "ev_pct": -3.27,
-   "min_ev": 1.66,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.73,
-   "trusted_prob": 0.5188,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.862
-  },
-  {
-   "kind": "spread",
-   "week": "2026-11-28",
    "player": "McNeese @ Louisiana",
    "pkey": "401925033",
    "stat": "spread",
@@ -5315,6 +5503,89 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.794
+  },
+  {
+   "kind": "spread",
+   "week": "2026-11-28",
+   "player": "Buffalo @ Towson",
+   "pkey": "401911032",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Buffalo +5.5",
+   "line": -5.5,
+   "side": "away",
+   "team": "Buffalo",
+   "opp": "Towson",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/220547583426505",
+   "game_id": "401911032",
+   "kickoff": "2026-11-28T15:30:00-05:00",
+   "home": "Towson",
+   "away": "Buffalo",
+   "dec": 1.855,
+   "american": -117,
+   "game_model": {
+    "game_id": "401911032",
+    "home": "Towson",
+    "away": "Buffalo",
+    "kickoff": "2026-11-28T15:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 69.6,
+    "proj_away": 67.2,
+    "proj_margin": 2.3,
+    "proj_total": 136.8,
+    "home_win_prob": 0.584,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.299,
+    "home_em": -0.1,
+    "away_em": -4.5,
+    "home_t": 65.7,
+    "away_t": 69.1,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.971,
+     "b": 1.855
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.971,
+     "b": 1.862
+    }
+   ],
+   "model_prob": 0.614,
+   "model_edge": 3.2,
+   "model_edge_txt": "+3.2 pts \u00b7 GOOD",
+   "cheat_side": "away",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Towson -5.5 -103 / Buffalo +5.5 -116",
+   "fair_prob": 0.5142,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5142,
+    0.5152
+   ],
+   "devig_all": {
+    "multiplicative": 0.5142,
+    "additive": 0.5149,
+    "power": 0.5152
+   },
+   "ev_pct": -4.61,
+   "min_ev": 1.59,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -5.39,
+   "trusted_prob": 0.5192,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.862
   },
   {
    "kind": "spread",
@@ -5666,94 +5937,6 @@
   {
    "kind": "spread",
    "week": "2026-11-28",
-   "player": "Buffalo @ Towson",
-   "pkey": "401911032",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Buffalo +4.5",
-   "line": -4.5,
-   "side": "away",
-   "team": "Buffalo",
-   "opp": "Towson",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/171785051563442",
-   "game_id": "401911032",
-   "kickoff": "2026-11-28T15:30:00-05:00",
-   "home": "Towson",
-   "away": "Buffalo",
-   "dec": 1.952,
-   "american": -105,
-   "game_model": {
-    "game_id": "401911032",
-    "home": "Towson",
-    "away": "Buffalo",
-    "kickoff": "2026-11-28T15:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 69.6,
-    "proj_away": 67.2,
-    "proj_margin": 2.3,
-    "proj_total": 136.8,
-    "home_win_prob": 0.584,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": 0.299,
-    "home_em": -0.1,
-    "away_em": -4.5,
-    "home_t": 65.7,
-    "away_t": 69.1,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.917,
-     "b": 1.901
-    },
-    {
-     "book": "fanduel",
-     "a": 1.87,
-     "b": 1.952
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.862,
-     "b": 1.971
-    }
-   ],
-   "model_prob": 0.579,
-   "model_edge": 2.2,
-   "model_edge_txt": "+2.2 pts \u00b7 LEAN",
-   "cheat_side": "away",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Towson -4.5 -116 / Buffalo +4.5 -103",
-   "fair_prob": 0.4848,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4848,
-    0.4858
-   ],
-   "devig_all": {
-    "multiplicative": 0.4858,
-    "additive": 0.4851,
-    "power": 0.4848
-   },
-   "ev_pct": -5.36,
-   "min_ev": 1.9,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.63,
-   "trusted_prob": 0.4903,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -1.99,
-   "pinn_dec": 1.971
-  },
-  {
-   "kind": "spread",
-   "week": "2026-11-28",
    "player": "South Alabama @ S Dakota St",
    "pkey": "401929413",
    "stat": "spread",
@@ -5984,8 +6167,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
+  "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-11-28T15:15:43-05:00"
+ "odds_as_of": "2026-11-28T15:26:10-05:00"
 }
