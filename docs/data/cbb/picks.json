@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-11-28T16:39:06-05:00",
+ "generated_at": "2026-11-28T16:49:27-05:00",
  "season": 2027,
  "week": "2026-11-28",
  "day": "2026-11-28",
  "next_kickoff": "2026-11-28T17:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 101,
+  "book_game_lines": 104,
   "book_unmatched": 24,
   "book_unmatched_games": [
    "Canisius @ UIC",
@@ -32,8 +32,8 @@
    "UTSA @ SIU-Edwardsville"
   ],
   "pinnacle_game_lines": 293,
-  "pinnacle_unmatched": 3,
-  "pinnacle_as_of": "2026-11-28T16:28:44-05:00"
+  "pinnacle_unmatched": 2,
+  "pinnacle_as_of": "2026-11-28T16:49:27-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -1184,8 +1184,222 @@
    "league_avg": 108.2
   }
  ],
- "combined": [],
- "ev": [],
+ "combined": [
+  {
+   "kind": "spread",
+   "week": "2026-11-28",
+   "player": "Creighton @ Louisville",
+   "pkey": "401920536",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Creighton +6.5",
+   "line": -6.5,
+   "side": "away",
+   "team": "Creighton",
+   "opp": "Louisville",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/139065094278562",
+   "game_id": "401920536",
+   "kickoff": "2026-11-28T22:30:00-05:00",
+   "home": "Louisville",
+   "away": "Creighton",
+   "dec": 1.952,
+   "american": -105,
+   "game_model": {
+    "game_id": "401920536",
+    "home": "Louisville",
+    "away": "Creighton",
+    "kickoff": "2026-11-28T22:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 82.2,
+    "proj_away": 78.5,
+    "proj_margin": 3.7,
+    "proj_total": 160.8,
+    "home_win_prob": 0.631,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.474,
+    "home_em": 25.6,
+    "away_em": 20.4,
+    "home_t": 68.9,
+    "away_t": 70.7,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.05,
+     "b": 1.8
+    }
+   ],
+   "model_prob": 0.6,
+   "model_edge": 2.8,
+   "model_edge_txt": "+2.8 pts \u00b7 LEAN",
+   "cheat_side": "away",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Louisville -6.5 105 / Creighton +6.5 -125",
+   "fair_prob": 0.5325,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5325,
+    0.5346
+   ],
+   "devig_all": {
+    "multiplicative": 0.5325,
+    "additive": 0.5339,
+    "power": 0.5346
+   },
+   "ev_pct": 3.94,
+   "min_ev": 1.9,
+   "units": 0.5,
+   "base_units": 0.8272399869038553,
+   "kelly_pct": 4.14,
+   "trusted_prob": 0.5284,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.8,
+   "sizing": {
+    "base": 0.83,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.39
+   },
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 53,
+    "days": 2,
+    "ev_vs_close": -0.71,
+    "roi_pct": -38.2
+   },
+   "exp_profit_units": 0.02
+  }
+ ],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-11-28",
+   "player": "Creighton @ Louisville",
+   "pkey": "401920536",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Creighton +6.5",
+   "line": -6.5,
+   "side": "away",
+   "team": "Creighton",
+   "opp": "Louisville",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/139065094278562",
+   "game_id": "401920536",
+   "kickoff": "2026-11-28T22:30:00-05:00",
+   "home": "Louisville",
+   "away": "Creighton",
+   "dec": 1.952,
+   "american": -105,
+   "game_model": {
+    "game_id": "401920536",
+    "home": "Louisville",
+    "away": "Creighton",
+    "kickoff": "2026-11-28T22:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 82.2,
+    "proj_away": 78.5,
+    "proj_margin": 3.7,
+    "proj_total": 160.8,
+    "home_win_prob": 0.631,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.474,
+    "home_em": 25.6,
+    "away_em": 20.4,
+    "home_t": 68.9,
+    "away_t": 70.7,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.05,
+     "b": 1.8
+    }
+   ],
+   "model_prob": 0.6,
+   "model_edge": 2.8,
+   "model_edge_txt": "+2.8 pts \u00b7 LEAN",
+   "cheat_side": "away",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Louisville -6.5 105 / Creighton +6.5 -125",
+   "fair_prob": 0.5325,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5325,
+    0.5346
+   ],
+   "devig_all": {
+    "multiplicative": 0.5325,
+    "additive": 0.5339,
+    "power": 0.5346
+   },
+   "ev_pct": 3.94,
+   "min_ev": 1.9,
+   "units": 0.5,
+   "base_units": 0.8272399869038553,
+   "kelly_pct": 4.14,
+   "trusted_prob": 0.5284,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.8,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 53,
+    "days": 2,
+    "ev_vs_close": -0.71,
+    "roi_pct": -38.2
+   },
+   "sizing": {
+    "base": 0.83,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.39
+   },
+   "exp_profit_units": 0.02
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -1241,38 +1455,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.347,
-     "b": 3.38
+     "a": 1.355,
+     "b": 3.33
     }
    ],
    "model_prob": 0.676,
    "model_edge": 37.62,
    "model_edge_txt": "+37.6%",
    "cheat_side": "away",
-   "pinnacle_line": "S Illinois -288 / Portland St +238",
-   "fair_prob": 0.2724,
+   "pinnacle_line": "S Illinois -282 / Portland St +233",
+   "fair_prob": 0.2769,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.2724,
-    0.285
+    0.2769,
+    0.2892
    ],
    "devig_all": {
-    "multiplicative": 0.285,
-    "additive": 0.2767,
-    "power": 0.2724
+    "multiplicative": 0.2892,
+    "additive": 0.2811,
+    "power": 0.2769
    },
-   "ev_pct": -12.82,
+   "ev_pct": -11.38,
    "min_ev": 5.9,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.83,
-   "trusted_prob": 0.2804,
+   "kelly_pct": -5.17,
+   "trusted_prob": 0.284,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -6.84,
-   "pinn_dec": 3.38
+   "pinn_dec": 3.33
   },
   {
    "kind": "ml",
@@ -1431,14 +1645,14 @@
    "side": "away",
    "team": "Saint Joseph's",
    "opp": "Monmouth",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/263450778794800",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/221197670611513",
    "game_id": "401920197",
    "kickoff": "2026-11-28T19:00:00-05:00",
    "home": "Monmouth",
    "away": "Saint Joseph's",
-   "dec": 1.532,
-   "american": -188,
+   "dec": 1.505,
+   "american": -198,
    "game_model": {
     "game_id": "401920197",
     "home": "Monmouth",
@@ -1468,43 +1682,43 @@
     },
     {
      "book": "fanduel",
-     "a": 2.55,
-     "b": 1.532
+     "a": 2.64,
+     "b": 1.5
     },
     {
      "book": "pinnacle",
-     "a": 2.71,
-     "b": 1.493
+     "a": 2.76,
+     "b": 1.478
     }
    ],
    "model_prob": 0.904,
-   "model_edge": 27.93,
-   "model_edge_txt": "+27.9%",
+   "model_edge": 26.71,
+   "model_edge_txt": "+26.7%",
    "cheat_side": "away",
-   "pinnacle_line": "Monmouth +171 / Saint Joseph's -203",
-   "fair_prob": 0.6448,
+   "pinnacle_line": "Monmouth +176 / Saint Joseph's -209",
+   "fair_prob": 0.6513,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.6448,
-    0.6533
+    0.6513,
+    0.6601
    ],
    "devig_all": {
-    "multiplicative": 0.6448,
-    "additive": 0.6504,
-    "power": 0.6533
+    "multiplicative": 0.6513,
+    "additive": 0.6571,
+    "power": 0.6601
    },
-   "ev_pct": -1.22,
+   "ev_pct": -1.99,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.29,
-   "trusted_prob": 0.6464,
+   "kelly_pct": -3.93,
+   "trusted_prob": 0.6539,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.43,
-   "pinn_dec": 1.493
+   "second_ev": -4.03,
+   "pinn_dec": 1.478
   },
   {
    "kind": "ml",
@@ -1828,6 +2042,93 @@
   {
    "kind": "ml",
    "week": "2026-11-28",
+   "player": "Drake @ N Dakota St",
+   "pkey": "401927367",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Drake Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Drake",
+   "opp": "N Dakota St",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/126303233479680",
+   "game_id": "401927367",
+   "kickoff": "2026-11-28T18:00:00-05:00",
+   "home": "N Dakota St",
+   "away": "Drake",
+   "dec": 1.515,
+   "american": -194,
+   "game_model": {
+    "game_id": "401927367",
+    "home": "N Dakota St",
+    "away": "Drake",
+    "kickoff": "2026-11-28T18:00:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 69.7,
+    "proj_away": 77.3,
+    "proj_margin": -7.6,
+    "proj_total": 147.0,
+    "home_win_prob": 0.246,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": -0.971,
+    "home_em": -4.3,
+    "away_em": -1.4,
+    "home_t": 67.5,
+    "away_t": 67.5,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 2.7,
+     "b": 1.488
+    },
+    {
+     "book": "fanduel",
+     "a": 2.62,
+     "b": 1.515
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.63,
+     "b": 1.518
+    }
+   ],
+   "model_prob": 0.754,
+   "model_edge": 12.04,
+   "model_edge_txt": "+12.0%",
+   "cheat_side": "away",
+   "pinnacle_line": "N Dakota St +163 / Drake -193",
+   "fair_prob": 0.634,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.634,
+    0.6419
+   ],
+   "devig_all": {
+    "multiplicative": 0.634,
+    "additive": 0.6393,
+    "power": 0.6419
+   },
+   "ev_pct": -3.94,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -7.66,
+   "trusted_prob": 0.6392,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -2.33,
+   "pinn_dec": 1.518
+  },
+  {
+   "kind": "ml",
+   "week": "2026-11-28",
    "player": "South Alabama @ S Dakota St",
    "pkey": "401929413",
    "stat": "ml",
@@ -1966,8 +2267,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.893,
-     "b": 1.962
+     "a": 1.917,
+     "b": 1.935
     }
    ],
    "model_prob": 0.852,
@@ -1975,112 +2276,30 @@
    "model_edge_txt": "+11.5 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "S Illinois -6.5 -112 / Portland St +6.5 -104",
-   "fair_prob": 0.4905,
+   "pinnacle_line": "S Illinois -6.5 -109 / Portland St +6.5 -107",
+   "fair_prob": 0.4975,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4905,
-    0.4911
+    0.4975,
+    0.4977
    ],
    "devig_all": {
-    "multiplicative": 0.4911,
-    "additive": 0.4907,
-    "power": 0.4905
+    "multiplicative": 0.4977,
+    "additive": 0.4976,
+    "power": 0.4975
    },
-   "ev_pct": -6.36,
+   "ev_pct": -5.02,
    "min_ev": 1.76,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.99,
-   "trusted_prob": 0.4972,
+   "kelly_pct": -5.52,
+   "trusted_prob": 0.5028,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.73,
-   "pinn_dec": 1.962
-  },
-  {
-   "kind": "ml",
-   "week": "2026-11-28",
-   "player": "Drake @ N Dakota St",
-   "pkey": "401927367",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Drake Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Drake",
-   "opp": "N Dakota St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/28694016033887",
-   "game_id": "401927367",
-   "kickoff": "2026-11-28T18:00:00-05:00",
-   "home": "N Dakota St",
-   "away": "Drake",
-   "dec": 1.488,
-   "american": -205,
-   "game_model": {
-    "game_id": "401927367",
-    "home": "N Dakota St",
-    "away": "Drake",
-    "kickoff": "2026-11-28T18:00:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 69.7,
-    "proj_away": 77.3,
-    "proj_margin": -7.6,
-    "proj_total": 147.0,
-    "home_win_prob": 0.246,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": -0.971,
-    "home_em": -4.3,
-    "away_em": -1.4,
-    "home_t": 67.5,
-    "away_t": 67.5,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 2.7,
-     "b": 1.488
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.77,
-     "b": 1.474
-    }
-   ],
-   "model_prob": 0.754,
-   "model_edge": 10.93,
-   "model_edge_txt": "+10.9%",
-   "cheat_side": "away",
-   "pinnacle_line": "N Dakota St +177 / Drake -211",
-   "fair_prob": 0.6527,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6527,
-    0.6618
-   ],
-   "devig_all": {
-    "multiplicative": 0.6527,
-    "additive": 0.6587,
-    "power": 0.6618
-   },
-   "ev_pct": -2.88,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.9,
-   "trusted_prob": 0.6566,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.474
+   "pinn_dec": 1.935
   },
   {
    "kind": "spread",
@@ -2094,14 +2313,14 @@
    "side": "away",
    "team": "Saint Joseph's",
    "opp": "Monmouth",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/183873531086452",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/40566974111648",
    "game_id": "401920197",
    "kickoff": "2026-11-28T19:00:00-05:00",
    "home": "Monmouth",
    "away": "Saint Joseph's",
-   "dec": 1.926,
-   "american": -108,
+   "dec": 1.893,
+   "american": -112,
    "game_model": {
     "game_id": "401920197",
     "home": "Monmouth",
@@ -2131,13 +2350,13 @@
     },
     {
      "book": "fanduel",
-     "a": 1.893,
-     "b": 1.926
+     "a": 1.952,
+     "b": 1.87
     },
     {
      "book": "pinnacle",
-     "a": 1.926,
-     "b": 1.926
+     "a": 1.962,
+     "b": 1.885
     }
    ],
    "model_prob": 0.816,
@@ -2145,30 +2364,30 @@
    "model_edge_txt": "+9.9 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "Monmouth +4.5 -108 / Saint Joseph's -4.5 -108",
-   "fair_prob": 0.5,
+   "pinnacle_line": "Monmouth +4.5 -104 / Saint Joseph's -4.5 -113",
+   "fair_prob": 0.51,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5,
-    0.5
+    0.51,
+    0.5106
    ],
    "devig_all": {
-    "multiplicative": 0.5,
-    "additive": 0.5,
-    "power": 0.5
+    "multiplicative": 0.51,
+    "additive": 0.5104,
+    "power": 0.5106
    },
-   "ev_pct": -3.7,
-   "min_ev": 1.82,
+   "ev_pct": -3.46,
+   "min_ev": 1.71,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.0,
-   "trusted_prob": 0.5038,
+   "kelly_pct": -3.87,
+   "trusted_prob": 0.5137,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.87,
-   "pinn_dec": 1.926
+   "second_ev": -3.32,
+   "pinn_dec": 1.885
   },
   {
    "kind": "spread",
@@ -2668,93 +2887,6 @@
    "pinn_dec": 1.926
   },
   {
-   "kind": "ml",
-   "week": "2026-11-28",
-   "player": "Creighton @ Louisville",
-   "pkey": "401920536",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Creighton Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Creighton",
-   "opp": "Louisville",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/122561211134556",
-   "game_id": "401920536",
-   "kickoff": "2026-11-28T22:30:00-05:00",
-   "home": "Louisville",
-   "away": "Creighton",
-   "dec": 3.15,
-   "american": 215,
-   "game_model": {
-    "game_id": "401920536",
-    "home": "Louisville",
-    "away": "Creighton",
-    "kickoff": "2026-11-28T22:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 82.2,
-    "proj_away": 78.5,
-    "proj_margin": 3.7,
-    "proj_total": 160.8,
-    "home_win_prob": 0.631,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": 0.474,
-    "home_em": 25.6,
-    "away_em": 20.4,
-    "home_t": 68.9,
-    "away_t": 70.7,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.42,
-     "b": 2.95
-    },
-    {
-     "book": "fanduel",
-     "a": 1.377,
-     "b": 3.15
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.418,
-     "b": 3.0
-    }
-   ],
-   "model_prob": 0.369,
-   "model_edge": 6.48,
-   "model_edge_txt": "+6.5%",
-   "cheat_side": "away",
-   "pinnacle_line": "Louisville -239 / Creighton +200",
-   "fair_prob": 0.3105,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.3105,
-    0.321
-   ],
-   "devig_all": {
-    "multiplicative": 0.321,
-    "additive": 0.3141,
-    "power": 0.3105
-   },
-   "ev_pct": -2.19,
-   "min_ev": 5.8,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -1.02,
-   "trusted_prob": 0.3119,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -1.27,
-   "pinn_dec": 3.0
-  },
-  {
    "kind": "spread",
    "week": "2026-11-28",
    "player": "VMI @ Richmond",
@@ -3070,38 +3202,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.826,
-     "b": 1.98
+     "a": 1.877,
+     "b": 1.926
     }
    ],
    "model_prob": 0.643,
    "model_edge": 5.5,
    "model_edge_txt": "+5.5 pts",
    "cheat_side": "over",
-   "pinnacle_line": "141.5 o-121/u-102",
-   "fair_prob": 0.5202,
+   "pinnacle_line": "141.5 o-114/u-108",
+   "fair_prob": 0.5064,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5202,
-    0.5219
+    0.5064,
+    0.507
    ],
    "devig_all": {
-    "multiplicative": 0.5202,
-    "additive": 0.5213,
-    "power": 0.5219
+    "multiplicative": 0.5064,
+    "additive": 0.5068,
+    "power": 0.507
    },
-   "ev_pct": -2.72,
+   "ev_pct": -5.3,
    "min_ev": 1.64,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.12,
-   "trusted_prob": 0.5231,
+   "kelly_pct": -6.09,
+   "trusted_prob": 0.5121,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -4.49,
-   "pinn_dec": 1.826
+   "pinn_dec": 1.877
   },
   {
    "kind": "ml",
@@ -3189,6 +3321,93 @@
    "tier": "single",
    "second_ev": -2.92,
    "pinn_dec": 1.37
+  },
+  {
+   "kind": "ml",
+   "week": "2026-11-28",
+   "player": "Creighton @ Louisville",
+   "pkey": "401920536",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Creighton Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Creighton",
+   "opp": "Louisville",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/122561211134556",
+   "game_id": "401920536",
+   "kickoff": "2026-11-28T22:30:00-05:00",
+   "home": "Louisville",
+   "away": "Creighton",
+   "dec": 3.02,
+   "american": 202,
+   "game_model": {
+    "game_id": "401920536",
+    "home": "Louisville",
+    "away": "Creighton",
+    "kickoff": "2026-11-28T22:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 82.2,
+    "proj_away": 78.5,
+    "proj_margin": 3.7,
+    "proj_total": 160.8,
+    "home_win_prob": 0.631,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.474,
+    "home_em": 25.6,
+    "away_em": 20.4,
+    "home_t": 68.9,
+    "away_t": 70.7,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.42,
+     "b": 2.95
+    },
+    {
+     "book": "fanduel",
+     "a": 1.408,
+     "b": 3.02
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.439,
+     "b": 2.91
+    }
+   ],
+   "model_prob": 0.369,
+   "model_edge": 5.1,
+   "model_edge_txt": "+5.1%",
+   "cheat_side": "away",
+   "pinnacle_line": "Louisville -228 / Creighton +191",
+   "fair_prob": 0.321,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.321,
+    0.3309
+   ],
+   "devig_all": {
+    "multiplicative": 0.3309,
+    "additive": 0.3244,
+    "power": 0.321
+   },
+   "ev_pct": -3.05,
+   "min_ev": 5.54,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -1.51,
+   "trusted_prob": 0.323,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -5.34,
+   "pinn_dec": 2.91
   },
   {
    "kind": "spread",
@@ -3409,9 +3628,14 @@
      "b": 1.962
     },
     {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
+    },
+    {
      "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.862
+     "a": 1.87,
+     "b": 1.98
     }
    ],
    "model_prob": 0.611,
@@ -3419,30 +3643,30 @@
    "model_edge_txt": "+3.1 pts \u00b7 GOOD",
    "cheat_side": "away",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "N Dakota St +4.5 -102 / Drake -4.5 -116",
-   "fair_prob": 0.5154,
-   "fair_method": "multiplicative",
+   "pinnacle_line": "N Dakota St +4.5 -115 / Drake -4.5 -102",
+   "fair_prob": 0.4849,
+   "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5154,
-    0.5163
+    0.4849,
+    0.4857
    ],
    "devig_all": {
-    "multiplicative": 0.5154,
-    "additive": 0.516,
-    "power": 0.5163
+    "multiplicative": 0.4857,
+    "additive": 0.4851,
+    "power": 0.4849
    },
-   "ev_pct": 1.11,
+   "ev_pct": -4.87,
    "min_ev": 1.93,
-   "units": 0.23138503096857996,
-   "base_units": 0.23138503096857996,
-   "kelly_pct": 1.16,
-   "trusted_prob": 0.5142,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -5.06,
+   "trusted_prob": 0.4898,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.862
+   "second_ev": -1.9,
+   "pinn_dec": 1.98
   },
   {
    "kind": "spread",
@@ -3492,14 +3716,9 @@
      "b": 1.952
     },
     {
-     "book": "fanduel",
-     "a": 1.926,
-     "b": 1.893
-    },
-    {
      "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.855
+     "a": 2.05,
+     "b": 1.8
     }
    ],
    "model_prob": 0.6,
@@ -3507,30 +3726,30 @@
    "model_edge_txt": "+2.8 pts \u00b7 LEAN",
    "cheat_side": "away",
    "cbb_tier": "LEAN",
-   "pinnacle_line": "Louisville -6.5 -102 / Creighton +6.5 -117",
-   "fair_prob": 0.5163,
+   "pinnacle_line": "Louisville -6.5 105 / Creighton +6.5 -125",
+   "fair_prob": 0.5325,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5163,
-    0.5174
+    0.5325,
+    0.5346
    ],
    "devig_all": {
-    "multiplicative": 0.5163,
-    "additive": 0.517,
-    "power": 0.5174
+    "multiplicative": 0.5325,
+    "additive": 0.5339,
+    "power": 0.5346
    },
-   "ev_pct": 0.78,
+   "ev_pct": 3.94,
    "min_ev": 1.9,
-   "units": 0.16412301556867268,
-   "base_units": 0.16412301556867268,
-   "kelly_pct": 0.82,
-   "trusted_prob": 0.5155,
+   "units": 0.8272399869038553,
+   "base_units": 0.8272399869038553,
+   "kelly_pct": 4.14,
+   "trusted_prob": 0.5284,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.56,
-   "pinn_dec": 1.855
+   "second_ev": null,
+   "pinn_dec": 1.8
   },
   {
    "kind": "spread",
@@ -3765,8 +3984,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
-  "combined": 0
+  "ev": 0.5,
+  "combined": 0.5
  },
- "odds_as_of": "2026-11-28T16:39:06-05:00"
+ "odds_as_of": "2026-11-28T16:49:27-05:00"
 }
