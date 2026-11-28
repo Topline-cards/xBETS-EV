@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated_at": "2026-11-28T17:10:10-05:00",
+ "generated_at": "2026-11-28T17:20:32-05:00",
  "season": 2027,
  "week": "2026-11-28",
  "day": "2026-11-28",
@@ -1268,116 +1268,6 @@
     "raw": 0.39
    },
    "exp_profit_units": 0.02
-  },
-  {
-   "kind": "total",
-   "week": "2026-11-28",
-   "player": "Bucknell @ Penn",
-   "pkey": "401921186",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 147.5",
-   "line": 147.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/223520154432048",
-   "game_id": "401921186",
-   "kickoff": "2026-11-28T18:00:00-05:00",
-   "home": "Penn",
-   "away": "Bucknell",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401921186",
-    "home": "Penn",
-    "away": "Bucknell",
-    "kickoff": "2026-11-28T18:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 84.1,
-    "proj_away": 66.5,
-    "proj_margin": 17.5,
-    "proj_total": 150.6,
-    "home_win_prob": 0.945,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": 1.868,
-    "home_em": 2.2,
-    "away_em": -15.2,
-    "home_t": 71.5,
-    "away_t": 67.1,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.06,
-     "b": 1.763
-    }
-   ],
-   "model_prob": 0.418,
-   "model_edge": -3.1,
-   "model_edge_txt": "-3.1 pts",
-   "cheat_side": null,
-   "pinnacle_line": "147.5 o106/u-131",
-   "fair_prob": 0.5388,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5388,
-    0.542
-   ],
-   "devig_all": {
-    "multiplicative": 0.5388,
-    "additive": 0.5409,
-    "power": 0.542
-   },
-   "ev_pct": 2.87,
-   "min_ev": 1.76,
-   "units": 0.25,
-   "base_units": 0.6304266314677455,
-   "kelly_pct": 3.15,
-   "trusted_prob": 0.5358,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -4.55,
-   "pinn_dec": 1.763,
-   "lane": "cbb:total",
-   "lane_status": "testing",
-   "lane_info": {
-    "graded": 39,
-    "days": 2,
-    "ev_vs_close": 0.06,
-    "roi_pct": 19.2
-   },
-   "sizing": {
-    "base": 0.63,
-    "conf": 0.22,
-    "conf_why": [
-     "matchup points the other way",
-     "one sharp source only",
-     "lane still testing"
-    ],
-    "game_bets": 1,
-    "player_bets": 1,
-    "corr": 1.0,
-    "cap": 2.0,
-    "raw": 0.14
-   },
-   "exp_profit_units": 0.007
   }
  ],
  "cheat": [
@@ -2520,6 +2410,93 @@
   {
    "kind": "ml",
    "week": "2026-11-28",
+   "player": "Bucknell @ Penn",
+   "pkey": "401921186",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Penn Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Penn",
+   "opp": "Bucknell",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/193430260971933",
+   "game_id": "401921186",
+   "kickoff": "2026-11-28T18:00:00-05:00",
+   "home": "Penn",
+   "away": "Bucknell",
+   "dec": 1.083,
+   "american": -1205,
+   "game_model": {
+    "game_id": "401921186",
+    "home": "Penn",
+    "away": "Bucknell",
+    "kickoff": "2026-11-28T18:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 84.1,
+    "proj_away": 66.5,
+    "proj_margin": 17.5,
+    "proj_total": 150.6,
+    "home_win_prob": 0.945,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 1.868,
+    "home_em": 2.2,
+    "away_em": -15.2,
+    "home_t": 71.5,
+    "away_t": 67.1,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.083,
+     "b": 8.5
+    },
+    {
+     "book": "fanduel",
+     "a": 1.083,
+     "b": 8.6
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.079,
+     "b": 8.95
+    }
+   ],
+   "model_prob": 0.945,
+   "model_edge": 5.8,
+   "model_edge_txt": "+5.8%",
+   "cheat_side": "home",
+   "pinnacle_line": "Penn -1266 / Bucknell +795",
+   "fair_prob": 0.8924,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.8924,
+    0.9172
+   ],
+   "devig_all": {
+    "multiplicative": 0.8924,
+    "additive": 0.9075,
+    "power": 0.9172
+   },
+   "ev_pct": -3.35,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -40.38,
+   "trusted_prob": 0.8986,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.81,
+   "pinn_dec": 1.079
+  },
+  {
+   "kind": "ml",
+   "week": "2026-11-28",
    "player": "Bethune @ San Francisco",
    "pkey": "401921065",
    "stat": "ml",
@@ -2603,93 +2580,6 @@
    "tier": "single",
    "second_ev": -1.24,
    "pinn_dec": 1.193
-  },
-  {
-   "kind": "ml",
-   "week": "2026-11-28",
-   "player": "Bucknell @ Penn",
-   "pkey": "401921186",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Penn Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Penn",
-   "opp": "Bucknell",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/58931166795155",
-   "game_id": "401921186",
-   "kickoff": "2026-11-28T18:00:00-05:00",
-   "home": "Penn",
-   "away": "Bucknell",
-   "dec": 1.083,
-   "american": -1205,
-   "game_model": {
-    "game_id": "401921186",
-    "home": "Penn",
-    "away": "Bucknell",
-    "kickoff": "2026-11-28T18:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 84.1,
-    "proj_away": 66.5,
-    "proj_margin": 17.5,
-    "proj_total": 150.6,
-    "home_win_prob": 0.945,
-    "model": "FULL",
-    "slope": 7.78,
-    "matchup_x": 1.868,
-    "home_em": 2.2,
-    "away_em": -15.2,
-    "home_t": 71.5,
-    "away_t": 67.1,
-    "league_avg": 108.2
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.074,
-     "b": 9.0
-    },
-    {
-     "book": "fanduel",
-     "a": 1.083,
-     "b": 8.6
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.079,
-     "b": 8.95
-    }
-   ],
-   "model_prob": 0.945,
-   "model_edge": 5.68,
-   "model_edge_txt": "+5.7%",
-   "cheat_side": "home",
-   "pinnacle_line": "Penn -1266 / Bucknell +795",
-   "fair_prob": 0.8924,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.8924,
-    0.9172
-   ],
-   "devig_all": {
-    "multiplicative": 0.8924,
-    "additive": 0.9075,
-    "power": 0.9172
-   },
-   "ev_pct": -3.35,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -40.38,
-   "trusted_prob": 0.8986,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.25,
-   "pinn_dec": 1.079
   },
   {
    "kind": "total",
@@ -3052,14 +2942,14 @@
    "side": "home",
    "team": "Penn",
    "opp": "Bucknell",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/216184606153990",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/238305485845508",
    "game_id": "401921186",
    "kickoff": "2026-11-28T18:00:00-05:00",
    "home": "Penn",
    "away": "Bucknell",
-   "dec": 1.833,
-   "american": -120,
+   "dec": 1.885,
+   "american": -113,
    "game_model": {
     "game_id": "401921186",
     "home": "Penn",
@@ -3082,6 +2972,11 @@
     "league_avg": 108.2
    },
    "books": [
+    {
+     "book": "draftkings",
+     "a": 1.885,
+     "b": 1.935
+    },
     {
      "book": "fanduel",
      "a": 1.833,
@@ -3111,16 +3006,16 @@
     "additive": 0.5149,
     "power": 0.5152
    },
-   "ev_pct": -5.74,
-   "min_ev": 1.52,
+   "ev_pct": -3.07,
+   "min_ev": 1.69,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.9,
-   "trusted_prob": 0.5205,
+   "kelly_pct": -3.47,
+   "trusted_prob": 0.5175,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -2.12,
    "pinn_dec": 1.862
   },
   {
@@ -3473,8 +3368,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0.75,
+  "ev": 0.5,
   "combined": 0.5
  },
- "odds_as_of": "2026-11-28T17:10:10-05:00"
+ "odds_as_of": "2026-11-28T17:20:32-05:00"
 }
