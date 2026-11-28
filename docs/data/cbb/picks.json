@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-11-28T16:49:27-05:00",
+ "generated_at": "2026-11-28T16:59:49-05:00",
  "season": 2027,
  "week": "2026-11-28",
  "day": "2026-11-28",
  "next_kickoff": "2026-11-28T17:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 104,
-  "book_unmatched": 24,
+  "book_game_lines": 95,
+  "book_unmatched": 23,
   "book_unmatched_games": [
    "Canisius @ UIC",
    "Dartmouth @ Appalachian State",
@@ -1286,7 +1286,7 @@
    "lane_info": {
     "graded": 53,
     "days": 2,
-    "ev_vs_close": -0.71,
+    "ev_vs_close": -0.75,
     "roi_pct": -38.2
    },
    "exp_profit_units": 0.02
@@ -1380,7 +1380,7 @@
    "lane_info": {
     "graded": 53,
     "days": 2,
-    "ev_vs_close": -0.71,
+    "ev_vs_close": -0.75,
     "roi_pct": -38.2
    },
    "sizing": {
@@ -1398,6 +1398,110 @@
     "raw": 0.39
    },
    "exp_profit_units": 0.02
+  },
+  {
+   "kind": "ml",
+   "week": "2026-11-28",
+   "player": "Morehead St @ Charleston So",
+   "pkey": "401911381",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Morehead St Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Morehead St",
+   "opp": "Charleston So",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/100264903450775",
+   "game_id": "401911381",
+   "kickoff": "2026-11-28T19:00:00-05:00",
+   "home": "Charleston So",
+   "away": "Morehead St",
+   "dec": 2.3,
+   "american": 130,
+   "game_model": {
+    "game_id": "401911381",
+    "home": "Charleston So",
+    "away": "Morehead St",
+    "kickoff": "2026-11-28T19:00:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 75.2,
+    "proj_away": 73.6,
+    "proj_margin": 1.6,
+    "proj_total": 148.7,
+    "home_win_prob": 0.557,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 0.203,
+    "home_em": -11.0,
+    "away_em": -15.1,
+    "home_t": 71.0,
+    "away_t": 67.1,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.645,
+     "b": 2.3
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.781,
+     "b": 2.1
+    }
+   ],
+   "model_prob": 0.443,
+   "model_edge": 2.6,
+   "model_edge_txt": "+2.6%",
+   "cheat_side": null,
+   "pinnacle_line": "Charleston So -128 / Morehead St +110",
+   "fair_prob": 0.4566,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.4566,
+    0.4589
+   ],
+   "devig_all": {
+    "multiplicative": 0.4589,
+    "additive": 0.4574,
+    "power": 0.4566
+   },
+   "ev_pct": 5.01,
+   "min_ev": 3.0,
+   "units": 0.25,
+   "base_units": 0.7714648347341382,
+   "kelly_pct": 3.86,
+   "trusted_prob": 0.4522,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 2.1,
+   "lane": "cbb:ml",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 9,
+    "days": 2,
+    "ev_vs_close": 0.69,
+    "roi_pct": -9.6
+   },
+   "sizing": {
+    "base": 0.77,
+    "conf": 0.38,
+    "conf_why": [
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.29
+   },
+   "exp_profit_units": 0.013
   }
  ],
  "cheat": [
@@ -1766,11 +1870,6 @@
      "book": "draftkings",
      "a": 1.4,
      "b": 3.05
-    },
-    {
-     "book": "fanduel",
-     "a": 1.417,
-     "b": 2.95
     }
    ],
    "model_prob": 0.577,
@@ -1790,14 +1889,14 @@
    "side": "home",
    "team": "Bakersfield",
    "opp": "N Arizona",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/107994052722490",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/130838268822793",
    "game_id": "401920139",
    "kickoff": "2026-11-28T17:00:00-05:00",
    "home": "Bakersfield",
    "away": "N Arizona",
-   "dec": 1.377,
-   "american": -265,
+   "dec": 1.351,
+   "american": -285,
    "game_model": {
     "game_id": "401920139",
     "home": "Bakersfield",
@@ -1826,19 +1925,14 @@
      "b": 3.3
     },
     {
-     "book": "fanduel",
-     "a": 1.377,
-     "b": 3.15
-    },
-    {
      "book": "pinnacle",
      "a": 1.353,
      "b": 3.34
     }
    ],
    "model_prob": 0.93,
-   "model_edge": 23.42,
-   "model_edge_txt": "+23.4%",
+   "model_edge": 22.05,
+   "model_edge_txt": "+22.0%",
    "cheat_side": "home",
    "pinnacle_line": "Bakersfield -283 / N Arizona +234",
    "fair_prob": 0.7117,
@@ -1853,16 +1947,16 @@
     "additive": 0.7198,
     "power": 0.7241
    },
-   "ev_pct": -2.0,
+   "ev_pct": -3.85,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.3,
-   "trusted_prob": 0.7146,
+   "kelly_pct": -10.97,
+   "trusted_prob": 0.7174,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.3,
+   "second_ev": null,
    "pinn_dec": 1.353
   },
   {
@@ -2401,14 +2495,14 @@
    "side": "home",
    "team": "Bakersfield",
    "opp": "N Arizona",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/126106841710992",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/246691985279658",
    "game_id": "401920139",
    "kickoff": "2026-11-28T17:00:00-05:00",
    "home": "Bakersfield",
    "away": "N Arizona",
-   "dec": 1.909,
-   "american": -110,
+   "dec": 1.893,
+   "american": -112,
    "game_model": {
     "game_id": "401920139",
     "home": "Bakersfield",
@@ -2437,11 +2531,6 @@
      "b": 1.926
     },
     {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
      "book": "pinnacle",
      "a": 1.885,
      "b": 1.962
@@ -2465,16 +2554,16 @@
     "additive": 0.5104,
     "power": 0.5106
    },
-   "ev_pct": -2.64,
-   "min_ev": 1.76,
+   "ev_pct": -3.46,
+   "min_ev": 1.71,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.9,
-   "trusted_prob": 0.5128,
+   "kelly_pct": -3.87,
+   "trusted_prob": 0.5137,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.73,
+   "second_ev": null,
    "pinn_dec": 1.885
   },
   {
@@ -2613,11 +2702,6 @@
      "b": 1.917
     },
     {
-     "book": "fanduel",
-     "a": 1.87,
-     "b": 1.952
-    },
-    {
      "book": "pinnacle",
      "a": 1.909,
      "b": 1.909
@@ -2649,7 +2733,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.91,
+   "second_ev": null,
    "pinn_dec": 1.909
   },
   {
@@ -2752,14 +2836,14 @@
    "side": "away",
    "team": "UC Irvine",
    "opp": "Seattle U",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/198130072443404",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/226105662613574",
    "game_id": "401917548",
    "kickoff": "2026-11-28T17:00:00-05:00",
    "home": "Seattle U",
    "away": "UC Irvine",
-   "dec": 1.98,
-   "american": -102,
+   "dec": 1.952,
+   "american": -105,
    "game_model": {
     "game_id": "401917548",
     "home": "Seattle U",
@@ -2786,11 +2870,6 @@
      "book": "draftkings",
      "a": 1.87,
      "b": 1.952
-    },
-    {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
     }
    ],
    "model_prob": 0.755,
@@ -3984,8 +4063,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0.5,
+  "ev": 0.75,
   "combined": 0.5
  },
- "odds_as_of": "2026-11-28T16:49:27-05:00"
+ "odds_as_of": "2026-11-28T16:59:49-05:00"
 }
