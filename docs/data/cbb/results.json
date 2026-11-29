@@ -2,13 +2,13 @@
  "lanes": {
   "cbb:total": {
    "bets": 55,
-   "graded": 39,
-   "days": 2,
-   "ev_vs_close": 0.14,
-   "t_stat": 0.22,
-   "roi_pct": 19.2,
-   "profit_units": 2.02,
-   "expected_units": 0.32,
+   "graded": 55,
+   "days": 3,
+   "ev_vs_close": 0.16,
+   "t_stat": 0.24,
+   "roi_pct": 13.0,
+   "profit_units": 1.89,
+   "expected_units": 0.43,
    "checks": {
     "ev_vs_close": false,
     "roi": true,
@@ -18,14 +18,14 @@
    "status": "testing"
   },
   "cbb:spread": {
-   "bets": 77,
-   "graded": 53,
-   "days": 2,
-   "ev_vs_close": -0.73,
-   "t_stat": -1.1,
-   "roi_pct": -38.2,
-   "profit_units": -5.92,
-   "expected_units": 0.56,
+   "bets": 78,
+   "graded": 78,
+   "days": 3,
+   "ev_vs_close": -0.7,
+   "t_stat": -1.06,
+   "roi_pct": -29.3,
+   "profit_units": -6.51,
+   "expected_units": 0.81,
    "checks": {
     "ev_vs_close": false,
     "roi": false,
@@ -36,13 +36,13 @@
   },
   "cbb:ml": {
    "bets": 13,
-   "graded": 9,
-   "days": 2,
+   "graded": 13,
+   "days": 3,
    "ev_vs_close": 0.37,
    "t_stat": 0.23,
-   "roi_pct": -9.6,
-   "profit_units": -0.24,
-   "expected_units": 0.06,
+   "roi_pct": -4.3,
+   "profit_units": -0.15,
+   "expected_units": 0.09,
    "checks": {
     "ev_vs_close": false,
     "roi": false,
@@ -54,42 +54,42 @@
  },
  "combined": {
   "picks": 52,
-  "graded": 41,
-  "wins": 19,
-  "losses": 22,
+  "graded": 52,
+  "wins": 24,
+  "losses": 28,
   "pushes": 0,
-  "units_risked": 12.5,
-  "profit_units": -2.11,
-  "roi_pct": -16.9,
-  "avg_clv_pct": -0.64,
+  "units_risked": 15.75,
+  "profit_units": -2.75,
+  "roi_pct": -17.5,
+  "avg_clv_pct": -0.59,
   "beat_close_pct": 50.0,
-  "expected_units": 0.41
+  "expected_units": 0.54
  },
  "ev": {
-  "picks": 145,
-  "graded": 101,
-  "wins": 46,
-  "losses": 55,
+  "picks": 146,
+  "graded": 146,
+  "wins": 69,
+  "losses": 77,
   "pushes": 0,
-  "units_risked": 28.5,
-  "profit_units": -4.14,
-  "roi_pct": -14.5,
-  "avg_clv_pct": -0.3,
-  "beat_close_pct": 53.8,
-  "expected_units": 0.94
+  "units_risked": 40.25,
+  "profit_units": -4.77,
+  "roi_pct": -11.9,
+  "avg_clv_pct": -0.28,
+  "beat_close_pct": 54.1,
+  "expected_units": 1.33
  },
  "cheat": {
-  "picks": 847,
-  "graded": 573,
-  "wins": 250,
-  "losses": 323,
+  "picks": 852,
+  "graded": 852,
+  "wins": 375,
+  "losses": 477,
   "pushes": 0,
-  "units_risked": 573.0,
-  "profit_units": -99.2,
-  "roi_pct": -17.3,
-  "avg_clv_pct": -3.85,
+  "units_risked": 852.0,
+  "profit_units": -152.11,
+  "roi_pct": -17.9,
+  "avg_clv_pct": -3.87,
   "beat_close_pct": 24.3,
-  "expected_units": -11.49
+  "expected_units": -20.04
  },
  "recent": [
   {
@@ -120,9 +120,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.64,
    "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5661,
-   "clv_pct": 5.86
+   "result": "loss",
+   "close_fair_prob": 0.5523,
+   "clv_pct": 3.28,
+   "actual": "96-69",
+   "profit": -0.25
   },
   {
    "mode": "cheat",
@@ -152,9 +154,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.71,
    "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.477,
-   "clv_pct": -9.7
+   "result": "win",
+   "close_fair_prob": 0.4913,
+   "clv_pct": -7.0,
+   "actual": "96-69",
+   "profit": 0.89
   },
   {
    "mode": "combined",
@@ -184,9 +188,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5273,
-   "clv_pct": 2.93
+   "result": "win",
+   "close_fair_prob": 0.5416,
+   "clv_pct": 5.72,
+   "actual": "96-69",
+   "profit": 0.48
   },
   {
    "mode": "ev",
@@ -216,9 +222,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5273,
-   "clv_pct": 2.93
+   "result": "win",
+   "close_fair_prob": 0.5416,
+   "clv_pct": 5.72,
+   "actual": "96-69",
+   "profit": 0.48
   },
   {
    "mode": "cheat",
@@ -248,9 +256,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 5.8,
    "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.3266,
-   "clv_pct": 2.88
+   "result": "win",
+   "close_fair_prob": 0.3346,
+   "clv_pct": 5.4,
+   "actual": "96-69",
+   "profit": 2.15
   },
   {
    "mode": "cheat",
@@ -280,9 +290,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5273,
-   "clv_pct": 2.93
+   "result": "win",
+   "close_fair_prob": 0.5416,
+   "clv_pct": 5.72,
+   "actual": "96-69",
+   "profit": 0.95
   },
   {
    "mode": "cheat",
@@ -312,9 +324,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.71,
    "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5273,
-   "clv_pct": -0.18
+   "result": "win",
+   "close_fair_prob": 0.5416,
+   "clv_pct": 2.52,
+   "actual": "96-69",
+   "profit": 0.89
   },
   {
    "mode": "cheat",
@@ -344,9 +358,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 2.37,
    "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.4581,
-   "clv_pct": -3.8
+   "result": "loss",
+   "close_fair_prob": 0.43,
+   "clv_pct": -9.7,
+   "actual": "77-84",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -376,9 +392,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.99,
    "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.4792,
-   "clv_pct": -5.12
+   "result": "loss",
+   "close_fair_prob": 0.4452,
+   "clv_pct": -11.85,
+   "actual": "77-84",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -408,9 +426,113 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.99,
    "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.4792,
-   "clv_pct": -5.12
+   "result": "loss",
+   "close_fair_prob": 0.4452,
+   "clv_pct": -11.85,
+   "actual": "77-84",
+   "profit": -1.0
+  },
+  {
+   "mode": "cheat",
+   "kind": "ml",
+   "first_seen": "2026-11-28T19:46:14-05:00",
+   "week": "2026-11-28",
+   "player": "LMU @ UC San Diego",
+   "title": "LMU Moneyline",
+   "pkey": "401917551",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "side": "away",
+   "line": null,
+   "book": "draftkings",
+   "dec": 2.14,
+   "american": 114,
+   "units": 1.0,
+   "ev_pct": -2.51,
+   "fair_prob": 0.4556,
+   "kickoff": "2026-11-28T22:00:00-05:00",
+   "team": "LMU",
+   "opp": "UC San Diego",
+   "game_id": "401917551",
+   "home": "UC San Diego",
+   "away": "LMU",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 2.49,
+   "fair_method": "power",
+   "result": "loss",
+   "close_fair_prob": 0.43,
+   "clv_pct": -7.98,
+   "actual": "77-84",
+   "profit": -1.0
+  },
+  {
+   "mode": "cheat",
+   "kind": "spread",
+   "first_seen": "2026-11-28T19:46:14-05:00",
+   "week": "2026-11-28",
+   "player": "LMU @ UC San Diego",
+   "title": "LMU +2.5",
+   "pkey": "401917551",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "away",
+   "line": -2.5,
+   "book": "draftkings",
+   "dec": 1.885,
+   "american": -113,
+   "units": 1.0,
+   "ev_pct": -0.43,
+   "fair_prob": 0.5282,
+   "kickoff": "2026-11-28T22:00:00-05:00",
+   "team": "LMU",
+   "opp": "UC San Diego",
+   "game_id": "401917551",
+   "home": "UC San Diego",
+   "away": "LMU",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.69,
+   "fair_method": "multiplicative",
+   "result": "loss",
+   "close_fair_prob": 0.4934,
+   "clv_pct": -6.99,
+   "actual": "77-84",
+   "profit": -1.0
+  },
+  {
+   "mode": "ev",
+   "kind": "spread",
+   "first_seen": "2026-11-28T21:39:59-05:00",
+   "week": "2026-11-28",
+   "player": "LMU @ UC San Diego",
+   "title": "UC San Diego -1.5",
+   "pkey": "401917551",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "home",
+   "line": -1.5,
+   "book": "fanduel",
+   "dec": 1.833,
+   "american": -120,
+   "units": 0.25,
+   "ev_pct": 1.7,
+   "fair_prob": 0.5548,
+   "kickoff": "2026-11-28T22:00:00-05:00",
+   "team": "UC San Diego",
+   "opp": "LMU",
+   "game_id": "401917551",
+   "home": "UC San Diego",
+   "away": "LMU",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.52,
+   "fair_method": "multiplicative",
+   "result": "win",
+   "close_fair_prob": 0.5548,
+   "clv_pct": 1.69,
+   "actual": "77-84",
+   "profit": 0.21
   },
   {
    "mode": "cheat",
@@ -440,9 +562,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
-   "close_fair_prob": 0.5,
-   "clv_pct": -4.15
+   "result": "loss",
+   "close_fair_prob": 0.5032,
+   "clv_pct": -3.54,
+   "actual": 121.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -472,9 +596,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
-   "close_fair_prob": 0.5327,
-   "clv_pct": 1.69
+   "result": "loss",
+   "close_fair_prob": 0.5172,
+   "clv_pct": -1.27,
+   "actual": 121.0,
+   "profit": -1.0
   },
   {
    "mode": "ev",
@@ -504,9 +630,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5021,
-   "clv_pct": -4.15
+   "result": "win",
+   "close_fair_prob": 0.5064,
+   "clv_pct": -3.33,
+   "actual": 120.0,
+   "profit": 0.23
   },
   {
    "mode": "cheat",
@@ -536,9 +664,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.7044,
-   "clv_pct": -0.19
+   "result": "loss",
+   "close_fair_prob": 0.6991,
+   "clv_pct": -0.94,
+   "actual": "66-54",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -568,9 +698,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5408,
-   "clv_pct": -0.87
+   "result": "loss",
+   "close_fair_prob": 0.5345,
+   "clv_pct": -2.03,
+   "actual": "66-54",
+   "profit": -1.0
   },
   {
    "mode": "ev",
@@ -600,9 +732,113 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5367,
-   "clv_pct": 2.46
+   "clv_pct": 2.46,
+   "actual": "51-70",
+   "profit": 0.23
+  },
+  {
+   "mode": "cheat",
+   "kind": "spread",
+   "first_seen": "2026-11-28T19:15:30-05:00",
+   "week": "2026-11-28",
+   "player": "Stonehill @ Notre Dame",
+   "title": "Stonehill +28.5",
+   "pkey": "401919851",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "away",
+   "line": -28.5,
+   "book": "fanduel",
+   "dec": 1.962,
+   "american": -104,
+   "units": 1.0,
+   "ev_pct": -4.21,
+   "fair_prob": 0.4882,
+   "kickoff": "2026-11-28T20:00:00-05:00",
+   "team": "Stonehill",
+   "opp": "Notre Dame",
+   "game_id": "401919851",
+   "home": "Notre Dame",
+   "away": "Stonehill",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.93,
+   "fair_method": "power",
+   "result": "win",
+   "close_fair_prob": 0.5112,
+   "clv_pct": 0.3,
+   "actual": "51-70",
+   "profit": 0.96
+  },
+  {
+   "mode": "cheat",
+   "kind": "total",
+   "first_seen": "2026-11-28T19:25:45-05:00",
+   "week": "2026-11-28",
+   "player": "Stonehill @ Notre Dame",
+   "title": "Over 149.5",
+   "pkey": "401919851",
+   "stat": "total",
+   "stat_label": "Total",
+   "side": "over",
+   "line": 149.5,
+   "book": "fanduel",
+   "dec": 1.909,
+   "american": -110,
+   "units": 1.0,
+   "ev_pct": -6.74,
+   "fair_prob": 0.4885,
+   "kickoff": "2026-11-28T20:00:00-05:00",
+   "team": null,
+   "opp": null,
+   "game_id": "401919851",
+   "home": "Notre Dame",
+   "away": "Stonehill",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.76,
+   "fair_method": "power",
+   "result": "loss",
+   "close_fair_prob": 0.5032,
+   "clv_pct": -3.94,
+   "actual": 121.0,
+   "profit": -1.0
+  },
+  {
+   "mode": "cheat",
+   "kind": "total",
+   "first_seen": "2026-11-28T19:35:59-05:00",
+   "week": "2026-11-28",
+   "player": "Stonehill @ Notre Dame",
+   "title": "Over 148.5",
+   "pkey": "401919851",
+   "stat": "total",
+   "stat_label": "Total",
+   "side": "over",
+   "line": 148.5,
+   "book": "fanduel",
+   "dec": 1.87,
+   "american": -115,
+   "units": 1.0,
+   "ev_pct": -3.29,
+   "fair_prob": 0.5172,
+   "kickoff": "2026-11-28T20:00:00-05:00",
+   "team": null,
+   "opp": null,
+   "game_id": "401919851",
+   "home": "Notre Dame",
+   "away": "Stonehill",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.64,
+   "fair_method": "multiplicative",
+   "result": "loss",
+   "close_fair_prob": 0.5172,
+   "clv_pct": -3.28,
+   "actual": 121.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -632,9 +868,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.582,
-   "clv_pct": 15.24
+   "clv_pct": 15.24,
+   "actual": "53-79",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -664,7 +902,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "loss",
+   "actual": "53-79",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -694,7 +934,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "loss",
+   "actual": "53-79",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -724,9 +966,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.71,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.582,
-   "clv_pct": 10.17
+   "clv_pct": 10.17,
+   "actual": "53-79",
+   "profit": -1.0
   },
   {
    "mode": "ev",
@@ -756,9 +1000,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5044,
-   "clv_pct": -7.54
+   "clv_pct": -7.54,
+   "actual": "53-79",
+   "profit": 0.21
   },
   {
    "mode": "cheat",
@@ -788,9 +1034,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.69,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5436,
-   "clv_pct": 2.47
+   "clv_pct": 2.47,
+   "actual": "53-79",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -820,9 +1068,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.99,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4956,
-   "clv_pct": -1.87
+   "clv_pct": -1.87,
+   "actual": "53-79",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -852,9 +1102,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 6.4,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.2874,
-   "clv_pct": -0.85
+   "clv_pct": -0.85,
+   "actual": "85-80",
+   "profit": 2.45
   },
   {
    "mode": "cheat",
@@ -884,9 +1136,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.6513,
-   "clv_pct": 15.21
+   "clv_pct": 15.21,
+   "actual": "79-68",
+   "profit": 0.77
   },
   {
    "mode": "cheat",
@@ -916,7 +1170,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "loss",
+   "actual": "52-79",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -946,9 +1202,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.753,
-   "clv_pct": -3.77
+   "clv_pct": -3.77,
+   "actual": "64-65",
+   "profit": 0.28
   },
   {
    "mode": "cheat",
@@ -978,9 +1236,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5961,
-   "clv_pct": 18.03
+   "clv_pct": 18.03,
+   "actual": "79-68",
+   "profit": 0.98
   },
   {
    "mode": "cheat",
@@ -1010,9 +1270,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.99,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4934,
-   "clv_pct": -2.31
+   "clv_pct": -2.31,
+   "actual": "85-80",
+   "profit": 0.98
   },
   {
    "mode": "cheat",
@@ -1042,9 +1304,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.8116,
-   "clv_pct": 0.96
+   "clv_pct": 0.96,
+   "actual": "74-75",
+   "profit": 0.24
   },
   {
    "mode": "cheat",
@@ -1074,9 +1338,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4516,
-   "clv_pct": -10.99
+   "clv_pct": -10.99,
+   "actual": "64-65",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -1106,9 +1372,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5089,
-   "clv_pct": -3.26
+   "clv_pct": -3.26,
+   "actual": "74-75",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -1138,9 +1406,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4516,
-   "clv_pct": -13.79
+   "clv_pct": -13.79,
+   "actual": "64-65",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -1170,9 +1440,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.8116,
-   "clv_pct": -1.96
+   "clv_pct": -1.96,
+   "actual": "74-75",
+   "profit": 0.21
   },
   {
    "mode": "ev",
@@ -1202,9 +1474,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.49,
-   "clv_pct": -10.18
+   "clv_pct": -10.18,
+   "actual": "79-68",
+   "profit": -0.25
   },
   {
    "mode": "ev",
@@ -1234,9 +1508,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4432,
-   "clv_pct": -15.39
+   "clv_pct": -15.39,
+   "actual": "79-68",
+   "profit": -0.25
   },
   {
    "mode": "cheat",
@@ -1266,9 +1542,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.6513,
-   "clv_pct": 4.34
+   "clv_pct": 4.34,
+   "actual": "79-68",
+   "profit": 0.6
   },
   {
    "mode": "cheat",
@@ -1298,9 +1576,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.753,
-   "clv_pct": -5.12
+   "clv_pct": -5.12,
+   "actual": "64-65",
+   "profit": 0.26
   },
   {
    "mode": "cheat",
@@ -1330,9 +1610,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5568,
-   "clv_pct": 6.29
+   "clv_pct": 6.29,
+   "actual": "79-68",
+   "profit": 0.91
   },
   {
    "mode": "cheat",
@@ -1362,9 +1644,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5089,
-   "clv_pct": -6.72
+   "clv_pct": -6.72,
+   "actual": "74-75",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -1394,9 +1678,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.87,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4934,
-   "clv_pct": -4.13
+   "clv_pct": -4.13,
+   "actual": "85-80",
+   "profit": 0.94
   },
   {
    "mode": "cheat",
@@ -1426,9 +1712,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.99,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.51,
-   "clv_pct": 0.98
+   "clv_pct": 0.98,
+   "actual": "79-68",
+   "profit": 0.98
   },
   {
    "mode": "cheat",
@@ -1458,9 +1746,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.62,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5368,
-   "clv_pct": -0.05
+   "clv_pct": -0.05,
+   "actual": 147.0,
+   "profit": 0.86
   },
   {
    "mode": "combined",
@@ -1490,9 +1780,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5,
-   "clv_pct": -2.4
+   "clv_pct": -2.4,
+   "actual": "64-65",
+   "profit": -0.5
   },
   {
    "mode": "combined",
@@ -1522,9 +1814,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.753,
-   "clv_pct": -1.88
+   "clv_pct": -1.88,
+   "actual": "64-65",
+   "profit": 0.08
   },
   {
    "mode": "ev",
@@ -1554,9 +1848,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5,
-   "clv_pct": -2.4
+   "clv_pct": -2.4,
+   "actual": "64-65",
+   "profit": -0.5
   },
   {
    "mode": "ev",
@@ -1586,9 +1882,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.753,
-   "clv_pct": -1.88
+   "clv_pct": -1.88,
+   "actual": "64-65",
+   "profit": 0.08
   },
   {
    "mode": "cheat",
@@ -1618,9 +1916,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5,
-   "clv_pct": -2.4
+   "clv_pct": -2.4,
+   "actual": "64-65",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -1650,9 +1950,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.85,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.51,
-   "clv_pct": -1.31
+   "clv_pct": -1.31,
+   "actual": "79-68",
+   "profit": 0.94
   },
   {
    "mode": "cheat",
@@ -1682,9 +1984,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5463,
-   "clv_pct": 2.16
+   "clv_pct": 2.16,
+   "actual": "64-65",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -1714,9 +2018,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5463,
-   "clv_pct": 0.14
+   "clv_pct": 0.14,
+   "actual": "64-65",
+   "profit": -1.0
   },
   {
    "mode": "combined",
@@ -1746,9 +2052,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.71,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5463,
-   "clv_pct": 3.41
+   "clv_pct": 3.41,
+   "actual": "64-65",
+   "profit": -0.25
   },
   {
    "mode": "ev",
@@ -1778,9 +2086,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.71,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5463,
-   "clv_pct": 3.41
+   "clv_pct": 3.41,
+   "actual": "64-65",
+   "profit": -0.25
   },
   {
    "mode": "ev",
@@ -1810,9 +2120,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 3.0,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4173,
-   "clv_pct": -4.02
+   "clv_pct": -4.02,
+   "actual": "86-88",
+   "profit": -0.25
   },
   {
    "mode": "cheat",
@@ -1842,9 +2154,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.71,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5304,
-   "clv_pct": 0.4
+   "clv_pct": 0.4,
+   "actual": "86-88",
+   "profit": 0.89
   },
   {
    "mode": "ev",
@@ -1874,9 +2188,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4857,
-   "clv_pct": -7.28
+   "clv_pct": -7.28,
+   "actual": "87-89",
+   "profit": -0.25
   },
   {
    "mode": "cheat",
@@ -1906,9 +2222,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 10.0,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.106,
-   "clv_pct": 11.3
+   "clv_pct": 11.3,
+   "actual": "87-89",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -1938,9 +2256,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.74,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5277,
-   "clv_pct": 0.32
+   "clv_pct": 0.32,
+   "actual": "82-72",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -1970,9 +2290,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.6423,
-   "clv_pct": -6.55
+   "clv_pct": -6.55,
+   "actual": "82-70",
+   "profit": 0.46
   },
   {
    "mode": "cheat",
@@ -2002,9 +2324,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.57,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5624,
-   "clv_pct": 3.88
+   "clv_pct": 3.88,
+   "actual": "87-89",
+   "profit": 0.85
   },
   {
    "mode": "cheat",
@@ -2034,9 +2358,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.96,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4477,
-   "clv_pct": -11.76
+   "clv_pct": -11.76,
+   "actual": "82-70",
+   "profit": 0.97
   },
   {
    "mode": "cheat",
@@ -2066,9 +2392,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 2.02,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4978,
-   "clv_pct": -0.94
+   "clv_pct": -0.94,
+   "actual": "82-72",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2098,9 +2426,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4221,
-   "clv_pct": -19.42
+   "clv_pct": -19.42,
+   "actual": "68-83",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2130,9 +2460,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.87,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5143,
-   "clv_pct": -0.07
+   "clv_pct": -0.07,
+   "actual": "87-89",
+   "profit": 0.94
   },
   {
    "mode": "cheat",
@@ -2162,9 +2494,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.99,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4978,
-   "clv_pct": -1.44
+   "clv_pct": -1.44,
+   "actual": "82-72",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2194,9 +2528,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4956,
-   "clv_pct": -9.16
+   "clv_pct": -9.16,
+   "actual": "82-70",
+   "profit": 0.83
   },
   {
    "mode": "cheat",
@@ -2226,7 +2562,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "loss",
+   "actual": "82-72",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2256,9 +2594,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.82,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5277,
-   "clv_pct": 1.64
+   "clv_pct": 1.64,
+   "actual": "82-72",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2288,9 +2628,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.34,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5587,
-   "clv_pct": -0.83
+   "clv_pct": -0.83,
+   "actual": "82-72",
+   "profit": -1.0
   },
   {
    "mode": "ev",
@@ -2320,9 +2662,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5779,
-   "clv_pct": 10.32
+   "clv_pct": 10.32,
+   "actual": "68-83",
+   "profit": 0.23
   },
   {
    "mode": "cheat",
@@ -2352,9 +2696,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.8924,
-   "clv_pct": -4.42
+   "clv_pct": -4.42,
+   "actual": "68-83",
+   "profit": 0.07
   },
   {
    "mode": "cheat",
@@ -2384,9 +2730,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4655,
-   "clv_pct": -11.14
+   "clv_pct": -11.14,
+   "actual": "68-83",
+   "profit": 0.91
   },
   {
    "mode": "cheat",
@@ -2416,9 +2764,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.64,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4777,
-   "clv_pct": -10.67
+   "clv_pct": -10.67,
+   "actual": 152.0,
+   "profit": 0.87
   },
   {
    "mode": "cheat",
@@ -2448,9 +2798,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.79,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4655,
-   "clv_pct": -10.76
+   "clv_pct": -10.76,
+   "actual": "68-83",
+   "profit": 0.92
   },
   {
    "mode": "cheat",
@@ -2480,9 +2832,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 10.0,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.106,
-   "clv_pct": 1.76
+   "clv_pct": 1.76,
+   "actual": "87-89",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2512,9 +2866,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.8924,
-   "clv_pct": -4.16
+   "clv_pct": -4.16,
+   "actual": "68-83",
+   "profit": 0.07
   },
   {
    "mode": "cheat",
@@ -2544,9 +2900,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5142,
-   "clv_pct": -5.75
+   "clv_pct": -5.75,
+   "actual": "68-83",
+   "profit": 0.83
   },
   {
    "mode": "cheat",
@@ -2576,9 +2934,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.6423,
-   "clv_pct": -4.43
+   "clv_pct": -4.43,
+   "actual": "82-70",
+   "profit": 0.49
   },
   {
    "mode": "ev",
@@ -2608,9 +2968,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5388,
-   "clv_pct": 2.86
+   "clv_pct": 2.86,
+   "actual": 151.0,
+   "profit": -0.25
   },
   {
    "mode": "cheat",
@@ -2640,9 +3002,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.69,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5142,
-   "clv_pct": -3.07
+   "clv_pct": -3.07,
+   "actual": "68-83",
+   "profit": 0.89
   },
   {
    "mode": "cheat",
@@ -2672,9 +3036,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.64,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4777,
-   "clv_pct": -10.67
+   "clv_pct": -10.67,
+   "actual": 152.0,
+   "profit": 0.87
   },
   {
    "mode": "cheat",
@@ -2704,9 +3070,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4956,
-   "clv_pct": -5.39
+   "clv_pct": -5.39,
+   "actual": "82-70",
+   "profit": 0.91
   },
   {
    "mode": "ev",
@@ -2736,9 +3104,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5223,
-   "clv_pct": 1.95
+   "clv_pct": 1.95,
+   "actual": 152.0,
+   "profit": -0.25
   },
   {
    "mode": "cheat",
@@ -2768,9 +3138,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.7117,
-   "clv_pct": 3.55
+   "clv_pct": 3.55,
+   "actual": "67-61",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2800,7 +3172,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "win",
+   "actual": "83-80",
+   "profit": 1.7
   },
   {
    "mode": "cheat",
@@ -2830,9 +3204,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.82,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5568,
-   "clv_pct": 7.24
+   "clv_pct": 7.24,
+   "actual": "67-61",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2862,9 +3238,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.74,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4704,
-   "clv_pct": -10.58
+   "clv_pct": -10.58,
+   "actual": 128.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2894,7 +3272,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "win",
+   "actual": "83-80",
+   "profit": 0.91
   },
   {
    "mode": "ev",
@@ -2924,9 +3304,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.49,
-   "clv_pct": -6.46
+   "clv_pct": -6.46,
+   "actual": "67-61",
+   "profit": 0.23
   },
   {
    "mode": "cheat",
@@ -2956,9 +3338,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.7117,
-   "clv_pct": -2.0
+   "clv_pct": -2.0,
+   "actual": "67-61",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -2988,9 +3372,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.82,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.51,
-   "clv_pct": -1.77
+   "clv_pct": -1.77,
+   "actual": "67-61",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3020,7 +3406,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "loss",
+   "actual": "92-102",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3050,9 +3438,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.51,
-   "clv_pct": -2.64
+   "clv_pct": -2.64,
+   "actual": "67-61",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3082,9 +3472,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.74,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5,
-   "clv_pct": -4.95
+   "clv_pct": -4.95,
+   "actual": 128.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3114,9 +3506,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.64,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5,
-   "clv_pct": -6.5
+   "clv_pct": -6.5,
+   "actual": 128.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3146,9 +3540,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.64,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5255,
-   "clv_pct": -1.73
+   "clv_pct": -1.73,
+   "actual": 128.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3178,7 +3574,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "win",
+   "actual": "83-80",
+   "profit": 0.91
   },
   {
    "mode": "cheat",
@@ -3208,7 +3606,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "win",
+   "actual": "83-80",
+   "profit": 1.84
   },
   {
    "mode": "cheat",
@@ -3238,7 +3638,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "win",
+   "actual": "83-80",
+   "profit": 0.76
   },
   {
    "mode": "cheat",
@@ -3268,7 +3670,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "win",
+   "actual": "92-102",
+   "profit": 0.18
   },
   {
    "mode": "cheat",
@@ -3298,7 +3702,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "win",
+   "actual": "92-102",
+   "profit": 0.85
   },
   {
    "mode": "cheat",
@@ -3328,7 +3734,9 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null
+   "result": "win",
+   "actual": "83-80",
+   "profit": 0.86
   },
   {
    "mode": "cheat",
@@ -3358,9 +3766,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.7128,
-   "clv_pct": -0.78
+   "clv_pct": -0.78,
+   "actual": "82-73",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3390,9 +3800,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5131,
-   "clv_pct": -2.05
+   "clv_pct": -2.05,
+   "actual": "82-73",
+   "profit": -1.0
   },
   {
    "mode": "ev",
@@ -3422,9 +3834,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.62,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5367,
-   "clv_pct": -0.07
+   "clv_pct": -0.07,
+   "actual": "82-73",
+   "profit": 0.22
   },
   {
    "mode": "cheat",
@@ -3454,9 +3868,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5131,
-   "clv_pct": -2.05
+   "clv_pct": -2.05,
+   "actual": "82-73",
+   "profit": -1.0
   },
   {
    "mode": "combined",
@@ -3486,9 +3902,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.556,
-   "clv_pct": 6.14
+   "clv_pct": 6.14,
+   "actual": "69-74",
+   "profit": -0.25
   },
   {
    "mode": "combined",
@@ -3518,9 +3936,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.7063,
-   "clv_pct": 2.77
+   "clv_pct": 2.77,
+   "actual": "69-74",
+   "profit": 0.11
   },
   {
    "mode": "ev",
@@ -3550,9 +3970,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.556,
-   "clv_pct": 6.14
+   "clv_pct": 6.14,
+   "actual": "69-74",
+   "profit": -0.25
   },
   {
    "mode": "ev",
@@ -3582,9 +4004,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.7063,
-   "clv_pct": 2.77
+   "clv_pct": 2.77,
+   "actual": "69-74",
+   "profit": 0.11
   },
   {
    "mode": "cheat",
@@ -3614,9 +4038,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 5.02,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.3097,
-   "clv_pct": -14.52
+   "clv_pct": -14.52,
+   "actual": "95-70",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3646,9 +4072,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.1143,
-   "clv_pct": 8.58
+   "clv_pct": 8.58,
+   "actual": "66-78",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3678,9 +4106,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.715,
-   "clv_pct": -4.26
+   "clv_pct": -4.26,
+   "actual": "86-90",
+   "profit": 0.34
   },
   {
    "mode": "cheat",
@@ -3710,9 +4140,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.7063,
-   "clv_pct": 2.77
+   "clv_pct": 2.77,
+   "actual": "69-74",
+   "profit": 0.46
   },
   {
    "mode": "cheat",
@@ -3742,9 +4174,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4537,
-   "clv_pct": -16.84
+   "clv_pct": -16.84,
+   "actual": "95-70",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3774,9 +4208,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4812,
-   "clv_pct": -4.72
+   "clv_pct": -4.72,
+   "actual": "66-78",
+   "profit": 0.98
   },
   {
    "mode": "cheat",
@@ -3806,9 +4242,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.64,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5,
-   "clv_pct": -6.5
+   "clv_pct": -6.5,
+   "actual": 147.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3838,9 +4276,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5111,
-   "clv_pct": -6.32
+   "clv_pct": -6.32,
+   "actual": "86-90",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3870,9 +4310,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.252,
-   "clv_pct": -9.28
+   "clv_pct": -9.28,
+   "actual": "54-49",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3902,9 +4344,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.6595,
-   "clv_pct": -1.87
+   "clv_pct": -1.87,
+   "actual": "70-60",
+   "profit": 0.49
   },
   {
    "mode": "cheat",
@@ -3934,9 +4378,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.76,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.556,
-   "clv_pct": 6.14
+   "clv_pct": 6.14,
+   "actual": "69-74",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -3966,9 +4412,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.4846,
-   "clv_pct": -7.49
+   "clv_pct": -7.49,
+   "actual": "54-49",
+   "profit": 0.91
   },
   {
    "mode": "cheat",
@@ -3998,9 +4446,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.7063,
-   "clv_pct": -1.12
+   "clv_pct": -1.12,
+   "actual": "69-74",
+   "profit": 0.4
   },
   {
    "mode": "cheat",
@@ -4030,9 +4480,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.6595,
-   "clv_pct": -1.87
+   "clv_pct": -1.87,
+   "actual": "70-60",
+   "profit": 0.49
   },
   {
    "mode": "cheat",
@@ -4062,9 +4514,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.79,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5089,
-   "clv_pct": -2.44
+   "clv_pct": -2.44,
+   "actual": "69-74",
+   "profit": -1.0
   },
   {
    "mode": "ev",
@@ -4094,9 +4548,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.79,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5066,
-   "clv_pct": -2.88
+   "clv_pct": -2.88,
+   "actual": "81-66",
+   "profit": -0.25
   },
   {
    "mode": "ev",
@@ -4126,9 +4582,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5416,
-   "clv_pct": 5.72
+   "clv_pct": 5.72,
+   "actual": 130.0,
+   "profit": 0.24
   },
   {
    "mode": "cheat",
@@ -4158,9 +4616,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 10.0,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.1143,
-   "clv_pct": -1.7
+   "clv_pct": -1.7,
+   "actual": "66-78",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -4190,9 +4650,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.29,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5282,
-   "clv_pct": -7.14
+   "clv_pct": -7.14,
+   "actual": "66-78",
+   "profit": 0.76
   },
   {
    "mode": "cheat",
@@ -4222,9 +4684,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5541,
-   "clv_pct": 1.57
+   "clv_pct": 1.57,
+   "actual": "86-90",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -4254,9 +4718,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4724,
-   "clv_pct": -8.21
+   "clv_pct": -8.21,
+   "actual": 103.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -4286,9 +4752,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 5.1,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.3097,
-   "clv_pct": -13.28
+   "clv_pct": -13.28,
+   "actual": "95-70",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -4318,9 +4786,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.64,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5,
-   "clv_pct": -6.5
+   "clv_pct": -6.5,
+   "actual": 147.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -4350,9 +4820,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.6252,
-   "clv_pct": -6.97
+   "clv_pct": -6.97,
+   "actual": "63-60",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -4382,9 +4854,11 @@
    "fair_source": null,
    "min_ev": null,
    "fair_method": null,
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.4645,
-   "clv_pct": -11.33
+   "clv_pct": -11.33,
+   "actual": "63-60",
+   "profit": -1.0
   },
   {
    "mode": "combined",
@@ -4414,9 +4888,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5541,
-   "clv_pct": 1.57
+   "clv_pct": 1.57,
+   "actual": "86-90",
+   "profit": -0.25
   },
   {
    "mode": "ev",
@@ -4446,9 +4922,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.9,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5,
-   "clv_pct": -2.4
+   "clv_pct": -2.4,
+   "actual": 147.0,
+   "profit": 0.24
   },
   {
    "mode": "ev",
@@ -4478,9 +4956,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5541,
-   "clv_pct": 1.57
+   "clv_pct": 1.57,
+   "actual": "86-90",
+   "profit": -0.25
   },
   {
    "mode": "cheat",
@@ -4510,9 +4990,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 5.9,
    "fair_method": "power",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.322,
-   "clv_pct": 3.04
+   "clv_pct": 3.04,
+   "actual": "81-66",
+   "profit": 2.2
   },
   {
    "mode": "cheat",
@@ -4542,9 +5024,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.71,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.5396,
-   "clv_pct": 2.15
+   "clv_pct": 2.15,
+   "actual": "81-66",
+   "profit": 0.89
   },
   {
    "mode": "cheat",
@@ -4574,9 +5058,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.0,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "win",
    "close_fair_prob": 0.715,
-   "clv_pct": -3.4
+   "clv_pct": -3.4,
+   "actual": "86-90",
+   "profit": 0.35
   },
   {
    "mode": "cheat",
@@ -4606,9 +5092,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.52,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5,
-   "clv_pct": -8.35
+   "clv_pct": -8.35,
+   "actual": "95-70",
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -4638,9 +5126,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.64,
    "fair_method": "power",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5267,
-   "clv_pct": -1.51
+   "clv_pct": -1.51,
+   "actual": 147.0,
+   "profit": -1.0
   },
   {
    "mode": "cheat",
@@ -4670,201 +5160,11 @@
    "fair_source": "Pinnacle",
    "min_ev": 1.66,
    "fair_method": "multiplicative",
-   "result": null,
+   "result": "loss",
    "close_fair_prob": 0.5111,
-   "clv_pct": -4.07
-  },
-  {
-   "mode": "cheat",
-   "kind": "ml",
-   "first_seen": "2026-11-28T09:36:26-05:00",
-   "week": "2026-11-28",
-   "player": "San Jos\u00e9 St @ Utah Valley",
-   "title": "San Jos\u00e9 St Moneyline",
-   "pkey": "401920436",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "side": "away",
-   "line": null,
-   "book": "fanduel",
-   "dec": 3.2,
-   "american": 220,
-   "units": 1.0,
-   "ev_pct": -8.14,
-   "fair_prob": 0.287,
-   "kickoff": "2026-11-28T16:00:00-05:00",
-   "team": "San Jos\u00e9 St",
-   "opp": "Utah Valley",
-   "game_id": "401920436",
-   "home": "Utah Valley",
-   "away": "San Jos\u00e9 St",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 5.9,
-   "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.322,
-   "clv_pct": 3.04
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-11-28T09:36:26-05:00",
-   "week": "2026-11-28",
-   "player": "San Jos\u00e9 St @ Utah Valley",
-   "title": "San Jos\u00e9 St +6.5",
-   "pkey": "401920436",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "away",
-   "line": -6.5,
-   "book": "fanduel",
-   "dec": 1.909,
-   "american": -110,
-   "units": 1.0,
-   "ev_pct": -2.84,
-   "fair_prob": 0.5089,
-   "kickoff": "2026-11-28T16:00:00-05:00",
-   "team": "San Jos\u00e9 St",
-   "opp": "Utah Valley",
-   "game_id": "401920436",
-   "home": "Utah Valley",
-   "away": "San Jos\u00e9 St",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.76,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5396,
-   "clv_pct": 3.01
-  },
-  {
-   "mode": "combined",
-   "kind": "spread",
-   "first_seen": "2026-11-28T09:47:00-05:00",
-   "week": "2026-11-28",
-   "player": "McNeese @ Louisiana",
-   "title": "Louisiana +7.5",
-   "pkey": "401925033",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "home",
-   "line": 7.5,
-   "book": "fanduel",
-   "dec": 1.909,
-   "american": -110,
-   "units": 0.25,
-   "ev_pct": 2.54,
-   "fair_prob": 0.5372,
-   "kickoff": "2026-11-28T16:00:00-05:00",
-   "team": "Louisiana",
-   "opp": "McNeese",
-   "game_id": "401925033",
-   "home": "Louisiana",
-   "away": "McNeese",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.76,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.4846,
-   "clv_pct": -7.49
-  },
-  {
-   "mode": "ev",
-   "kind": "spread",
-   "first_seen": "2026-11-28T09:47:00-05:00",
-   "week": "2026-11-28",
-   "player": "McNeese @ Louisiana",
-   "title": "Louisiana +7.5",
-   "pkey": "401925033",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "home",
-   "line": 7.5,
-   "book": "fanduel",
-   "dec": 1.909,
-   "american": -110,
-   "units": 0.25,
-   "ev_pct": 2.54,
-   "fair_prob": 0.5372,
-   "kickoff": "2026-11-28T16:00:00-05:00",
-   "team": "Louisiana",
-   "opp": "McNeese",
-   "game_id": "401925033",
-   "home": "Louisiana",
-   "away": "McNeese",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.76,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.4846,
-   "clv_pct": -7.49
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-11-28T09:47:00-05:00",
-   "week": "2026-11-28",
-   "player": "Austin Peay @ Furman",
-   "title": "Furman -7.5",
-   "pkey": "401917954",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "home",
-   "line": -7.5,
-   "book": "draftkings",
-   "dec": 1.962,
-   "american": -104,
-   "units": 1.0,
-   "ev_pct": -5.8,
-   "fair_prob": 0.4801,
-   "kickoff": "2026-11-28T16:00:00-05:00",
-   "team": "Furman",
-   "opp": "Austin Peay",
-   "game_id": "401917954",
-   "home": "Furman",
-   "away": "Austin Peay",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.93,
-   "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.4613,
-   "clv_pct": -9.49
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-11-28T09:47:00-05:00",
-   "week": "2026-11-28",
-   "player": "Delaware @ Stony Brook",
-   "title": "Stony Brook -5.5",
-   "pkey": "401920906",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "home",
-   "line": -5.5,
-   "book": "draftkings",
-   "dec": 1.847,
-   "american": -118,
-   "units": 1.0,
-   "ev_pct": -2.84,
-   "fair_prob": 0.526,
-   "kickoff": "2026-11-28T16:00:00-05:00",
-   "team": "Stony Brook",
-   "opp": "Delaware",
-   "game_id": "401920906",
-   "home": "Stony Brook",
-   "away": "Delaware",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.57,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.556,
-   "clv_pct": 2.69
+   "clv_pct": -4.07,
+   "actual": "86-90",
+   "profit": -1.0
   }
  ]
 }
