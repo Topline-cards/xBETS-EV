@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-11-28T19:05:15-05:00",
+ "generated_at": "2026-11-28T19:15:30-05:00",
  "season": 2027,
  "week": "2026-11-28",
  "day": "2026-11-28",
  "next_kickoff": "2026-11-28T19:30:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 28,
-  "book_unmatched": 37,
+  "book_game_lines": 30,
+  "book_unmatched": 36,
   "book_unmatched_games": [
    "Canisius @ Illinois Chicago",
    "Canisius @ UIC",
@@ -26,14 +26,14 @@
    "Milwaukee @ Oregon State",
    "Morehead State @ ETSU",
    "Morehead State @ East Tennessee State",
-   "New Hampshire @ Holy Cross",
    "Niagara @ Maine",
    "North Dakota @ Green Bay",
-   "North Dakota State @ Boise State"
+   "North Dakota State @ Boise State",
+   "Portland @ Stanford"
   ],
   "pinnacle_game_lines": 85,
-  "pinnacle_unmatched": 5,
-  "pinnacle_as_of": "2026-11-28T18:54:07-05:00"
+  "pinnacle_unmatched": 0,
+  "pinnacle_as_of": "2026-11-28T19:15:30-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -809,6 +809,94 @@
   {
    "kind": "spread",
    "week": "2026-11-28",
+   "player": "Stonehill @ Notre Dame",
+   "pkey": "401919851",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Stonehill +28.5",
+   "line": -28.5,
+   "side": "away",
+   "team": "Stonehill",
+   "opp": "Notre Dame",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/237281357358600",
+   "game_id": "401919851",
+   "kickoff": "2026-11-28T20:00:00-05:00",
+   "home": "Notre Dame",
+   "away": "Stonehill",
+   "dec": 1.962,
+   "american": -104,
+   "game_model": {
+    "game_id": "401919851",
+    "home": "Notre Dame",
+    "away": "Stonehill",
+    "kickoff": "2026-11-28T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 86.8,
+    "proj_away": 70.3,
+    "proj_margin": 16.6,
+    "proj_total": 157.1,
+    "home_win_prob": 0.934,
+    "model": "FULL",
+    "slope": 7.78,
+    "matchup_x": 1.745,
+    "home_em": 15.5,
+    "away_em": -16.9,
+    "home_t": 69.2,
+    "away_t": 68.7,
+    "league_avg": 108.2
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.877,
+     "b": 1.943
+    },
+    {
+     "book": "fanduel",
+     "a": 1.847,
+     "b": 1.962
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.885,
+     "b": 1.971
+    }
+   ],
+   "model_prob": 0.86,
+   "model_edge": 11.9,
+   "model_edge_txt": "+11.9 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Notre Dame -28.5 -113 / Stonehill +28.5 -103",
+   "fair_prob": 0.4882,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.4882,
+    0.4888
+   ],
+   "devig_all": {
+    "multiplicative": 0.4888,
+    "additive": 0.4884,
+    "power": 0.4882
+   },
+   "ev_pct": -4.21,
+   "min_ev": 1.93,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -4.38,
+   "trusted_prob": 0.4925,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.72,
+   "pinn_dec": 1.971
+  },
+  {
+   "kind": "spread",
+   "week": "2026-11-28",
    "player": "LMU @ UC San Diego",
    "pkey": "401917551",
    "stat": "spread",
@@ -912,8 +1000,8 @@
    "kickoff": "2026-11-28T20:00:00-05:00",
    "home": "Notre Dame",
    "away": "Stonehill",
-   "dec": 1.909,
-   "american": -110,
+   "dec": 1.943,
+   "american": -106,
    "game_model": {
     "game_id": "401919851",
     "home": "Notre Dame",
@@ -938,8 +1026,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.909,
-     "b": 1.909
+     "a": 1.943,
+     "b": 1.877
     },
     {
      "book": "fanduel",
@@ -948,38 +1036,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.901,
-     "b": 1.901
+     "a": 1.943,
+     "b": 1.862
     }
    ],
    "model_prob": 0.694,
    "model_edge": 7.6,
    "model_edge_txt": "+7.6 pts",
    "cheat_side": "over",
-   "pinnacle_line": "149.5 o-111/u-111",
-   "fair_prob": 0.5,
-   "fair_method": "multiplicative",
+   "pinnacle_line": "149.5 o-106/u-116",
+   "fair_prob": 0.4885,
+   "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5,
-    0.5
+    0.4885,
+    0.4894
    ],
    "devig_all": {
-    "multiplicative": 0.5,
-    "additive": 0.5,
-    "power": 0.5
+    "multiplicative": 0.4894,
+    "additive": 0.4888,
+    "power": 0.4885
    },
-   "ev_pct": -4.55,
-   "min_ev": 1.76,
+   "ev_pct": -5.08,
+   "min_ev": 1.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.01,
-   "trusted_prob": 0.5048,
+   "kelly_pct": -5.39,
+   "trusted_prob": 0.4938,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -4.55,
-   "pinn_dec": 1.901
+   "second_ev": -2.85,
+   "pinn_dec": 1.943
   },
   {
    "kind": "ml",
@@ -1332,5 +1420,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-11-28T19:05:15-05:00"
+ "odds_as_of": "2026-11-28T19:15:30-05:00"
 }
