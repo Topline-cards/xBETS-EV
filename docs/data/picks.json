@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:54:29-05:00",
+ "generated_at": "2026-11-29T19:05:01-05:00",
  "season": 2026,
  "week": 12,
  "stats_mode": "current_only",
@@ -7,10 +7,10 @@
  "status": {
   "odds_checked": true,
   "book_props": 283,
-  "book_game_lines": 93,
-  "pinnacle_props": 242,
+  "book_game_lines": 95,
+  "pinnacle_props": 240,
   "pinnacle_game_lines": 80,
-  "pinnacle_as_of": "2026-11-29T18:43:55-05:00"
+  "pinnacle_as_of": "2026-11-29T19:05:01-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -89,9 +89,7 @@
    "home_win_prob": 0.551
   }
  ],
- "combined": [],
- "ev": [],
- "cheat": [
+ "combined": [
   {
    "kind": "prop",
    "week": 12,
@@ -111,7 +109,7 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 20.0,
+     "over": 21.0,
      "under": null
     },
     {
@@ -121,7 +119,7 @@
     }
    ],
    "cheat_side": "over",
-   "proj_edge_pct": 559.4,
+   "proj_edge_pct": 592.3,
    "hit_rate_over": 0.33,
    "model_prob_over": 0.33,
    "projection": 0.4,
@@ -240,20 +238,408 @@
    "league_avg": 0.5,
    "games": 6,
    "side": "over",
-   "dec": 20.0,
-   "american": 1900,
+   "dec": 21.0,
+   "american": 2000,
    "title": "Anytime TD",
    "fair_prob": 0.0545,
    "fair_method": "assumed vig",
    "fair_source": "FanDuel",
    "devig_range": null,
    "devig_all": {},
-   "ev_pct": 8.93,
+   "ev_pct": 14.38,
    "min_ev": 12.0,
-   "units": 0.016454535030386443,
-   "base_units": 0.016454535030386443,
-   "kelly_pct": 0.47,
-   "trusted_prob": 0.0516,
+   "units": 0.25,
+   "base_units": 0.025163398692810427,
+   "kelly_pct": 0.72,
+   "trusted_prob": 0.05,
+   "unit_note": null,
+   "edge_trust": 0.35,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 17.0,
+   "pinnacle_line": "FanDuel Yes +1600",
+   "sizing": {
+    "base": 0.03,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 1.5,
+    "raw": 0.01
+   },
+   "lane": "nfl:anytime_td",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 5,
+    "days": 2,
+    "ev_vs_close": null,
+    "roi_pct": -100.0
+   },
+   "exp_profit_units": 0.036
+  }
+ ],
+ "ev": [
+  {
+   "kind": "prop",
+   "week": 12,
+   "player": "Ian Thomas",
+   "pkey": "ian thomas",
+   "stat": "anytime_td",
+   "stat_label": "Anytime TD",
+   "line": 0.5,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/61512567141959",
+   "team": "LV",
+   "opp": "CLE",
+   "position": "TE",
+   "game_id": "2026_12_LV_CLE",
+   "kickoff": "2026-11-29T20:20:00-05:00",
+   "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gvpwnq0mjefjlekgzxro",
+   "books": [
+    {
+     "book": "draftkings",
+     "over": 21.0,
+     "under": null
+    },
+    {
+     "book": "fanduel",
+     "over": 17.0,
+     "under": null
+    }
+   ],
+   "cheat_side": "over",
+   "proj_edge_pct": 592.3,
+   "hit_rate_over": 0.33,
+   "model_prob_over": 0.33,
+   "projection": 0.4,
+   "baseline": 0.3,
+   "matchup_pct": 49.3,
+   "matchup_factor": 1.493,
+   "def_rank": 7,
+   "last10": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "log": [
+    {
+     "season": 2026,
+     "wk": 2,
+     "opp": "LAC",
+     "v": 0.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 4,
+     "opp": "KC",
+     "v": 1.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 5,
+     "opp": "NE",
+     "v": 0.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 7,
+     "opp": "LA",
+     "v": 0.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 10,
+     "opp": "SEA",
+     "v": 0.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 11,
+     "opp": "DEN",
+     "v": 1.0,
+     "ha": "away"
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2026,
+     "wk": 3,
+     "vs": "CAR",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 4,
+     "vs": "PIT",
+     "v": 2.0
+    },
+    {
+     "season": 2026,
+     "wk": 5,
+     "vs": "NYJ",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 6,
+     "vs": "BAL",
+     "v": 1.0
+    },
+    {
+     "season": 2026,
+     "wk": 7,
+     "vs": "TEN",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 8,
+     "vs": "PIT",
+     "v": 1.0
+    },
+    {
+     "season": 2026,
+     "wk": 9,
+     "vs": "NO",
+     "v": 1.0
+    },
+    {
+     "season": 2026,
+     "wk": 10,
+     "vs": "HOU",
+     "v": 1.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "away",
+   "player_id": "00-0034365",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 0.7,
+   "league_avg": 0.5,
+   "games": 6,
+   "side": "over",
+   "dec": 21.0,
+   "american": 2000,
+   "title": "Anytime TD",
+   "fair_prob": 0.0545,
+   "fair_method": "assumed vig",
+   "fair_source": "FanDuel",
+   "devig_range": null,
+   "devig_all": {},
+   "ev_pct": 14.38,
+   "min_ev": 12.0,
+   "units": 0.25,
+   "base_units": 0.025163398692810427,
+   "kelly_pct": 0.72,
+   "trusted_prob": 0.05,
+   "unit_note": null,
+   "edge_trust": 0.35,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 17.0,
+   "pinnacle_line": "FanDuel Yes +1600",
+   "lane": "nfl:anytime_td",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 5,
+    "days": 2,
+    "ev_vs_close": null,
+    "roi_pct": -100.0
+   },
+   "sizing": {
+    "base": 0.03,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 1.5,
+    "raw": 0.01
+   },
+   "exp_profit_units": 0.036
+  }
+ ],
+ "cheat": [
+  {
+   "kind": "prop",
+   "week": 12,
+   "player": "Ian Thomas",
+   "pkey": "ian thomas",
+   "stat": "anytime_td",
+   "stat_label": "Anytime TD",
+   "line": 0.5,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/61512567141959",
+   "team": "LV",
+   "opp": "CLE",
+   "position": "TE",
+   "game_id": "2026_12_LV_CLE",
+   "kickoff": "2026-11-29T20:20:00-05:00",
+   "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gvpwnq0mjefjlekgzxro",
+   "books": [
+    {
+     "book": "draftkings",
+     "over": 21.0,
+     "under": null
+    },
+    {
+     "book": "fanduel",
+     "over": 17.0,
+     "under": null
+    }
+   ],
+   "cheat_side": "over",
+   "proj_edge_pct": 592.3,
+   "hit_rate_over": 0.33,
+   "model_prob_over": 0.33,
+   "projection": 0.4,
+   "baseline": 0.3,
+   "matchup_pct": 49.3,
+   "matchup_factor": 1.493,
+   "def_rank": 7,
+   "last10": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "log": [
+    {
+     "season": 2026,
+     "wk": 2,
+     "opp": "LAC",
+     "v": 0.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 4,
+     "opp": "KC",
+     "v": 1.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 5,
+     "opp": "NE",
+     "v": 0.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 7,
+     "opp": "LA",
+     "v": 0.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 10,
+     "opp": "SEA",
+     "v": 0.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 11,
+     "opp": "DEN",
+     "v": 1.0,
+     "ha": "away"
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2026,
+     "wk": 3,
+     "vs": "CAR",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 4,
+     "vs": "PIT",
+     "v": 2.0
+    },
+    {
+     "season": 2026,
+     "wk": 5,
+     "vs": "NYJ",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 6,
+     "vs": "BAL",
+     "v": 1.0
+    },
+    {
+     "season": 2026,
+     "wk": 7,
+     "vs": "TEN",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 8,
+     "vs": "PIT",
+     "v": 1.0
+    },
+    {
+     "season": 2026,
+     "wk": 9,
+     "vs": "NO",
+     "v": 1.0
+    },
+    {
+     "season": 2026,
+     "wk": 10,
+     "vs": "HOU",
+     "v": 1.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "away",
+   "player_id": "00-0034365",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 0.7,
+   "league_avg": 0.5,
+   "games": 6,
+   "side": "over",
+   "dec": 21.0,
+   "american": 2000,
+   "title": "Anytime TD",
+   "fair_prob": 0.0545,
+   "fair_method": "assumed vig",
+   "fair_source": "FanDuel",
+   "devig_range": null,
+   "devig_all": {},
+   "ev_pct": 14.38,
+   "min_ev": 12.0,
+   "units": 0.025163398692810427,
+   "base_units": 0.025163398692810427,
+   "kelly_pct": 0.72,
+   "trusted_prob": 0.05,
    "unit_note": null,
    "edge_trust": 0.35,
    "tier": "single",
@@ -431,185 +817,6 @@
    "dec": 1.885,
    "american": -113,
    "title": "Over 28.5 Receiving Yards"
-  },
-  {
-   "kind": "prop",
-   "week": 12,
-   "player": "KC Concepcion",
-   "pkey": "kc concepcion",
-   "stat": "rec_yds",
-   "stat_label": "Receiving Yards",
-   "line": 43.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/223172496647543",
-   "team": "CLE",
-   "opp": "LV",
-   "position": "WR",
-   "game_id": "2026_12_LV_CLE",
-   "kickoff": "2026-11-29T20:20:00-05:00",
-   "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/evzxqxsyr1m3ohchqcan",
-   "books": [
-    {
-     "book": "draftkings",
-     "over": 1.877,
-     "under": 1.909
-    }
-   ],
-   "cheat_side": "over",
-   "proj_edge_pct": 26.4,
-   "hit_rate_over": 0.3,
-   "model_prob_over": 0.619,
-   "projection": 55.0,
-   "baseline": 52.3,
-   "matchup_pct": 10.2,
-   "matchup_factor": 1.102,
-   "def_rank": 7,
-   "last10": [
-    43.0,
-    28.0,
-    9.0,
-    64.0,
-    5.0,
-    37.0,
-    129.0,
-    37.0,
-    85.0,
-    21.0
-   ],
-   "log": [
-    {
-     "season": 2026,
-     "wk": 1,
-     "opp": "JAX",
-     "v": 43.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 2,
-     "opp": "TB",
-     "v": 28.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 3,
-     "opp": "CAR",
-     "v": 9.0,
-     "ha": "home"
-    },
-    {
-     "season": 2026,
-     "wk": 4,
-     "opp": "PIT",
-     "v": 64.0,
-     "ha": "home"
-    },
-    {
-     "season": 2026,
-     "wk": 5,
-     "opp": "NYJ",
-     "v": 5.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 6,
-     "opp": "BAL",
-     "v": 37.0,
-     "ha": "home"
-    },
-    {
-     "season": 2026,
-     "wk": 7,
-     "opp": "TEN",
-     "v": 129.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 8,
-     "opp": "PIT",
-     "v": 37.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 9,
-     "opp": "NO",
-     "v": 85.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 10,
-     "opp": "HOU",
-     "v": 21.0,
-     "ha": "home"
-    }
-   ],
-   "def_log": [
-    {
-     "season": 2026,
-     "wk": 4,
-     "vs": "KC",
-     "v": 181.0
-    },
-    {
-     "season": 2026,
-     "wk": 5,
-     "vs": "NE",
-     "v": 229.0
-    },
-    {
-     "season": 2026,
-     "wk": 6,
-     "vs": "BUF",
-     "v": 130.0
-    },
-    {
-     "season": 2026,
-     "wk": 7,
-     "vs": "LA",
-     "v": 83.0
-    },
-    {
-     "season": 2026,
-     "wk": 8,
-     "vs": "NYJ",
-     "v": 243.0
-    },
-    {
-     "season": 2026,
-     "wk": 9,
-     "vs": "SF",
-     "v": 155.0
-    },
-    {
-     "season": 2026,
-     "wk": 10,
-     "vs": "SEA",
-     "v": 213.0
-    },
-    {
-     "season": 2026,
-     "wk": 11,
-     "vs": "DEN",
-     "v": 129.0
-    }
-   ],
-   "vs_opp": [],
-   "home_away": "home",
-   "player_id": "00-0041547",
-   "injury_status": null,
-   "injury": null,
-   "def_allowed": 162.6,
-   "league_avg": 147.6,
-   "games": 6,
-   "side": "over",
-   "dec": 1.877,
-   "american": -114,
-   "title": "Over 43.5 Receiving Yards"
   },
   {
    "kind": "prop",
@@ -823,6 +1030,185 @@
   {
    "kind": "prop",
    "week": 12,
+   "player": "KC Concepcion",
+   "pkey": "kc concepcion",
+   "stat": "rec_yds",
+   "stat_label": "Receiving Yards",
+   "line": 44.5,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/198005122220565",
+   "team": "CLE",
+   "opp": "LV",
+   "position": "WR",
+   "game_id": "2026_12_LV_CLE",
+   "kickoff": "2026-11-29T20:20:00-05:00",
+   "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/evzxqxsyr1m3ohchqcan",
+   "books": [
+    {
+     "book": "draftkings",
+     "over": 1.909,
+     "under": 1.877
+    }
+   ],
+   "cheat_side": "over",
+   "proj_edge_pct": 23.6,
+   "hit_rate_over": 0.3,
+   "model_prob_over": 0.609,
+   "projection": 55.0,
+   "baseline": 52.3,
+   "matchup_pct": 10.2,
+   "matchup_factor": 1.102,
+   "def_rank": 7,
+   "last10": [
+    43.0,
+    28.0,
+    9.0,
+    64.0,
+    5.0,
+    37.0,
+    129.0,
+    37.0,
+    85.0,
+    21.0
+   ],
+   "log": [
+    {
+     "season": 2026,
+     "wk": 1,
+     "opp": "JAX",
+     "v": 43.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 2,
+     "opp": "TB",
+     "v": 28.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 3,
+     "opp": "CAR",
+     "v": 9.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 4,
+     "opp": "PIT",
+     "v": 64.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 5,
+     "opp": "NYJ",
+     "v": 5.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 6,
+     "opp": "BAL",
+     "v": 37.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 7,
+     "opp": "TEN",
+     "v": 129.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 8,
+     "opp": "PIT",
+     "v": 37.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 9,
+     "opp": "NO",
+     "v": 85.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 10,
+     "opp": "HOU",
+     "v": 21.0,
+     "ha": "home"
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2026,
+     "wk": 4,
+     "vs": "KC",
+     "v": 181.0
+    },
+    {
+     "season": 2026,
+     "wk": 5,
+     "vs": "NE",
+     "v": 229.0
+    },
+    {
+     "season": 2026,
+     "wk": 6,
+     "vs": "BUF",
+     "v": 130.0
+    },
+    {
+     "season": 2026,
+     "wk": 7,
+     "vs": "LA",
+     "v": 83.0
+    },
+    {
+     "season": 2026,
+     "wk": 8,
+     "vs": "NYJ",
+     "v": 243.0
+    },
+    {
+     "season": 2026,
+     "wk": 9,
+     "vs": "SF",
+     "v": 155.0
+    },
+    {
+     "season": 2026,
+     "wk": 10,
+     "vs": "SEA",
+     "v": 213.0
+    },
+    {
+     "season": 2026,
+     "wk": 11,
+     "vs": "DEN",
+     "v": 129.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "home",
+   "player_id": "00-0041547",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 162.6,
+   "league_avg": 147.6,
+   "games": 6,
+   "side": "over",
+   "dec": 1.909,
+   "american": -110,
+   "title": "Over 44.5 Receiving Yards"
+  },
+  {
+   "kind": "prop",
+   "week": 12,
    "player": "Dylan Sampson",
    "pkey": "dylan sampson",
    "stat": "receptions",
@@ -983,8 +1369,8 @@
     },
     {
      "book": "pinnacle",
-     "over": 2.34,
-     "under": 1.61
+     "over": 2.35,
+     "under": 1.606
     }
    ],
    "cheat_side": "under",
@@ -1142,31 +1528,31 @@
    "dec": 1.625,
    "american": -160,
    "title": "Under 4.5 Receptions",
-   "pinnacle_line": "4.5 o134/u-164",
-   "fair_prob": 0.5924,
+   "pinnacle_line": "4.5 o135/u-165",
+   "fair_prob": 0.594,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5924,
-    0.5992
+    0.594,
+    0.6009
    ],
    "devig_all": {
-    "multiplicative": 0.5924,
-    "additive": 0.5969,
-    "power": 0.5992,
-    "shin": 0.5969
+    "multiplicative": 0.594,
+    "additive": 0.5986,
+    "power": 0.6009,
+    "shin": 0.5986
    },
-   "ev_pct": -3.73,
+   "ev_pct": -3.47,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.97,
-   "trusted_prob": 0.6039,
+   "kelly_pct": -5.55,
+   "trusted_prob": 0.6047,
    "unit_note": null,
    "edge_trust": 0.5,
    "tier": "single",
    "second_ev": null,
-   "pinn_dec": 1.61
+   "pinn_dec": 1.606
   },
   {
    "kind": "prop",
@@ -1334,8 +1720,8 @@
    "stat": "anytime_td",
    "stat_label": "Anytime TD",
    "line": 0.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/248461360214405",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/203418642434538",
    "team": "CLE",
    "opp": "LV",
    "position": "QB",
@@ -1345,7 +1731,7 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 4.6,
+     "over": 4.5,
      "under": null
     },
     {
@@ -1355,8 +1741,8 @@
     },
     {
      "book": "pinnacle",
-     "over": 4.64,
-     "under": 1.202
+     "over": 4.25,
+     "under": 1.231
     }
    ],
    "cheat_side": "over",
@@ -1506,200 +1892,7 @@
    "dec": 4.6,
    "american": 360,
    "title": "Anytime TD",
-   "pinnacle_line": "FanDuel Yes +360",
-   "fair_prob": 0.2013,
-   "fair_method": "assumed vig",
-   "fair_source": "FanDuel",
-   "devig_range": null,
-   "devig_all": {},
-   "ev_pct": -7.41,
-   "min_ev": 9.6,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -2.06,
-   "trusted_prob": 0.2118,
-   "unit_note": null,
-   "edge_trust": 0.35,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 4.6
-  },
-  {
-   "kind": "prop",
-   "week": 12,
-   "player": "Blake Whiteheart",
-   "pkey": "blake whiteheart",
-   "stat": "anytime_td",
-   "stat_label": "Anytime TD",
-   "line": 0.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/134381700800345",
-   "team": "CLE",
-   "opp": "LV",
-   "position": "TE",
-   "game_id": "2026_12_LV_CLE",
-   "kickoff": "2026-11-29T20:20:00-05:00",
-   "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cupbiosaxda8p06n7mti",
-   "books": [
-    {
-     "book": "draftkings",
-     "over": 12.0,
-     "under": null
-    },
-    {
-     "book": "fanduel",
-     "over": 11.0,
-     "under": null
-    }
-   ],
-   "cheat_side": "over",
-   "proj_edge_pct": 14.2,
-   "hit_rate_over": 0.14,
-   "model_prob_over": 0.095,
-   "projection": 0.1,
-   "baseline": 0.1,
-   "matchup_pct": 60.0,
-   "matchup_factor": 1.6,
-   "def_rank": 4,
-   "last10": [
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "log": [
-    {
-     "season": 2026,
-     "wk": 1,
-     "opp": "JAX",
-     "v": 0.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 2,
-     "opp": "TB",
-     "v": 1.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 4,
-     "opp": "PIT",
-     "v": 0.0,
-     "ha": "home"
-    },
-    {
-     "season": 2026,
-     "wk": 6,
-     "opp": "BAL",
-     "v": 0.0,
-     "ha": "home"
-    },
-    {
-     "season": 2026,
-     "wk": 8,
-     "opp": "PIT",
-     "v": 0.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 9,
-     "opp": "NO",
-     "v": 0.0,
-     "ha": "away"
-    },
-    {
-     "season": 2026,
-     "wk": 10,
-     "opp": "HOU",
-     "v": 0.0,
-     "ha": "home"
-    }
-   ],
-   "def_log": [
-    {
-     "season": 2026,
-     "wk": 4,
-     "vs": "KC",
-     "v": 0.0
-    },
-    {
-     "season": 2026,
-     "wk": 5,
-     "vs": "NE",
-     "v": 1.0
-    },
-    {
-     "season": 2026,
-     "wk": 6,
-     "vs": "BUF",
-     "v": 0.0
-    },
-    {
-     "season": 2026,
-     "wk": 7,
-     "vs": "LA",
-     "v": 2.0
-    },
-    {
-     "season": 2026,
-     "wk": 8,
-     "vs": "NYJ",
-     "v": 0.0
-    },
-    {
-     "season": 2026,
-     "wk": 9,
-     "vs": "SF",
-     "v": 0.0
-    },
-    {
-     "season": 2026,
-     "wk": 10,
-     "vs": "SEA",
-     "v": 0.0
-    },
-    {
-     "season": 2026,
-     "wk": 11,
-     "vs": "DEN",
-     "v": 1.0
-    }
-   ],
-   "vs_opp": [],
-   "home_away": "home",
-   "player_id": "00-0038710",
-   "injury_status": null,
-   "injury": null,
-   "def_allowed": 0.8,
-   "league_avg": 0.5,
-   "games": 7,
-   "side": "over",
-   "dec": 12.0,
-   "american": 1100,
-   "title": "Anytime TD",
-   "fair_prob": 0.0842,
-   "fair_method": "assumed vig",
-   "fair_source": "FanDuel",
-   "devig_range": null,
-   "devig_all": {},
-   "ev_pct": 1.01,
-   "min_ev": 12.0,
-   "units": 0.003213957759412174,
-   "base_units": 0.003213957759412174,
-   "kelly_pct": 0.09,
-   "trusted_prob": 0.0836,
-   "unit_note": null,
-   "edge_trust": 0.35,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 11.0,
-   "pinnacle_line": "FanDuel Yes +1000"
+   "pinnacle_line": "FanDuel Yes +350"
   },
   {
    "kind": "prop",
@@ -1720,12 +1913,12 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 2.8,
+     "over": 2.9,
      "under": null
     },
     {
      "book": "fanduel",
-     "over": 2.85,
+     "over": 2.95,
      "under": null
     },
     {
@@ -1735,7 +1928,7 @@
     }
    ],
    "cheat_side": "over",
-   "proj_edge_pct": 12.1,
+   "proj_edge_pct": 16.1,
    "hit_rate_over": 0.3,
    "model_prob_over": 0.393,
    "projection": 0.5,
@@ -1886,10 +2079,187 @@
    "league_avg": 0.5,
    "games": 10,
    "side": "over",
-   "dec": 2.85,
-   "american": 185,
+   "dec": 2.95,
+   "american": 195,
    "title": "Anytime TD",
-   "pinnacle_line": "FanDuel Yes +180"
+   "pinnacle_line": "FanDuel Yes +190"
+  },
+  {
+   "kind": "prop",
+   "week": 12,
+   "player": "Blake Whiteheart",
+   "pkey": "blake whiteheart",
+   "stat": "anytime_td",
+   "stat_label": "Anytime TD",
+   "line": 0.5,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/134381700800345",
+   "team": "CLE",
+   "opp": "LV",
+   "position": "TE",
+   "game_id": "2026_12_LV_CLE",
+   "kickoff": "2026-11-29T20:20:00-05:00",
+   "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cupbiosaxda8p06n7mti",
+   "books": [
+    {
+     "book": "draftkings",
+     "over": 12.0,
+     "under": null
+    },
+    {
+     "book": "fanduel",
+     "over": 12.0,
+     "under": null
+    }
+   ],
+   "cheat_side": "over",
+   "proj_edge_pct": 14.2,
+   "hit_rate_over": 0.14,
+   "model_prob_over": 0.095,
+   "projection": 0.1,
+   "baseline": 0.1,
+   "matchup_pct": 60.0,
+   "matchup_factor": 1.6,
+   "def_rank": 4,
+   "last10": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "log": [
+    {
+     "season": 2026,
+     "wk": 1,
+     "opp": "JAX",
+     "v": 0.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 2,
+     "opp": "TB",
+     "v": 1.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 4,
+     "opp": "PIT",
+     "v": 0.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 6,
+     "opp": "BAL",
+     "v": 0.0,
+     "ha": "home"
+    },
+    {
+     "season": 2026,
+     "wk": 8,
+     "opp": "PIT",
+     "v": 0.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 9,
+     "opp": "NO",
+     "v": 0.0,
+     "ha": "away"
+    },
+    {
+     "season": 2026,
+     "wk": 10,
+     "opp": "HOU",
+     "v": 0.0,
+     "ha": "home"
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2026,
+     "wk": 4,
+     "vs": "KC",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 5,
+     "vs": "NE",
+     "v": 1.0
+    },
+    {
+     "season": 2026,
+     "wk": 6,
+     "vs": "BUF",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 7,
+     "vs": "LA",
+     "v": 2.0
+    },
+    {
+     "season": 2026,
+     "wk": 8,
+     "vs": "NYJ",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 9,
+     "vs": "SF",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 10,
+     "vs": "SEA",
+     "v": 0.0
+    },
+    {
+     "season": 2026,
+     "wk": 11,
+     "vs": "DEN",
+     "v": 1.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "home",
+   "player_id": "00-0038710",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 0.8,
+   "league_avg": 0.5,
+   "games": 7,
+   "side": "over",
+   "dec": 12.0,
+   "american": 1100,
+   "title": "Anytime TD",
+   "fair_prob": 0.0772,
+   "fair_method": "assumed vig",
+   "fair_source": "FanDuel",
+   "devig_range": null,
+   "devig_all": {},
+   "ev_pct": -7.41,
+   "min_ev": 12.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -0.67,
+   "trusted_prob": 0.0812,
+   "unit_note": null,
+   "edge_trust": 0.35,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 12.0,
+   "pinnacle_line": "FanDuel Yes +1100"
   },
   {
    "kind": "prop",
@@ -1910,8 +2280,8 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.826,
-     "under": 1.952
+     "over": 1.862,
+     "under": 1.909
     },
     {
      "book": "fanduel",
@@ -2076,8 +2446,8 @@
    "league_avg": 5.3,
    "games": 6,
    "side": "over",
-   "dec": 1.826,
-   "american": -121,
+   "dec": 1.862,
+   "american": -116,
    "title": "Over 4.5 Receptions",
    "pinnacle_line": "4.5 o-105/u-115",
    "fair_prob": 0.4885,
@@ -2093,16 +2463,16 @@
     "power": 0.4885,
     "shin": 0.4888
    },
-   "ev_pct": -10.8,
-   "min_ev": 1.5,
+   "ev_pct": -9.04,
+   "min_ev": 1.62,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -13.07,
-   "trusted_prob": 0.5181,
+   "kelly_pct": -10.49,
+   "trusted_prob": 0.5128,
    "unit_note": null,
    "edge_trust": 0.5,
    "tier": "single",
-   "second_ev": -6.12,
+   "second_ev": -4.27,
    "pinn_dec": 1.952
   },
   {
@@ -2124,8 +2494,8 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.99,
-     "under": 1.787
+     "over": 2.0,
+     "under": 1.781
     },
     {
      "book": "fanduel",
@@ -2282,8 +2652,8 @@
    "league_avg": 11.3,
    "games": 6,
    "side": "under",
-   "dec": 1.787,
-   "american": -127,
+   "dec": 1.781,
+   "american": -128,
    "title": "Under 2.5 Receptions",
    "pinnacle_line": "2.5 o-101/u-120",
    "fair_prob": 0.5205,
@@ -2299,16 +2669,16 @@
     "power": 0.522,
     "shin": 0.5215
    },
-   "ev_pct": -6.98,
-   "min_ev": 1.38,
+   "ev_pct": -7.29,
+   "min_ev": 1.36,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -8.87,
-   "trusted_prob": 0.5401,
+   "kelly_pct": -9.34,
+   "trusted_prob": 0.541,
    "unit_note": null,
    "edge_trust": 0.5,
    "tier": "single",
-   "second_ev": -5.62,
+   "second_ev": -5.94,
    "pinn_dec": 1.833
   },
   {
@@ -2323,14 +2693,14 @@
    "side": "away",
    "team": "LV",
    "opp": "CLE",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/133783748386481",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/133893985643426",
    "game_id": "2026_12_LV_CLE",
    "kickoff": "2026-11-29T20:20:00-05:00",
    "home": "CLE",
    "away": "LV",
-   "dec": 3.15,
-   "american": 215,
+   "dec": 3.19,
+   "american": 219,
    "game_model": {
     "game_id": "2026_12_LV_CLE",
     "home": "CLE",
@@ -2351,43 +2721,48 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.376,
+     "b": 3.19
+    },
+    {
      "book": "fanduel",
      "a": 1.385,
      "b": 3.15
     },
     {
      "book": "pinnacle",
-     "a": 1.368,
+     "a": 1.369,
      "b": 3.36
     }
    ],
    "model_prob": 0.449,
-   "model_edge": 14.36,
-   "model_edge_txt": "+14.4%",
+   "model_edge": 14.76,
+   "model_edge_txt": "+14.8%",
    "cheat_side": "away",
-   "pinnacle_line": "CLE -272 / LV +236",
-   "fair_prob": 0.2803,
+   "pinnacle_line": "CLE -271 / LV +236",
+   "fair_prob": 0.2806,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.2803,
-    0.2893
+    0.2806,
+    0.2895
    ],
    "devig_all": {
-    "multiplicative": 0.2893,
-    "additive": 0.2833,
-    "power": 0.2803
+    "multiplicative": 0.2895,
+    "additive": 0.2836,
+    "power": 0.2806
    },
-   "ev_pct": -11.72,
-   "min_ev": 5.8,
+   "ev_pct": -10.49,
+   "min_ev": 5.88,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.45,
-   "trusted_prob": 0.2877,
+   "kelly_pct": -4.79,
+   "trusted_prob": 0.2872,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -6.3,
    "pinn_dec": 3.36
   },
   {
@@ -2525,7 +2900,7 @@
     },
     {
      "book": "pinnacle",
-     "a": 2.01,
+     "a": 2.02,
      "b": 1.885
     }
    ],
@@ -2533,25 +2908,25 @@
    "model_edge": 4.8,
    "model_edge_txt": "+4.8 pts",
    "cheat_side": "away",
-   "pinnacle_line": "CLE -6.5 101 / LV +6.5 -113",
-   "fair_prob": 0.516,
+   "pinnacle_line": "CLE -6.5 102 / LV +6.5 -113",
+   "fair_prob": 0.5173,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.516,
-    0.5167
+    0.5173,
+    0.5179
    ],
    "devig_all": {
-    "multiplicative": 0.516,
-    "additive": 0.5165,
-    "power": 0.5167
+    "multiplicative": 0.5173,
+    "additive": 0.5177,
+    "power": 0.5179
    },
-   "ev_pct": -2.73,
+   "ev_pct": -2.49,
    "min_ev": 1.69,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.08,
-   "trusted_prob": 0.5189,
+   "kelly_pct": -2.82,
+   "trusted_prob": 0.5199,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
@@ -11546,8 +11921,8 @@
   }
  ],
  "slate_units": {
-  "ev": 0,
-  "combined": 0
+  "ev": 0.25,
+  "combined": 0.25
  },
- "odds_as_of": "2026-11-29T18:54:29-05:00"
+ "odds_as_of": "2026-11-29T19:05:01-05:00"
 }
