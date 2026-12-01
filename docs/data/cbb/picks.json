@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-01T11:32:34-05:00",
+ "generated_at": "2026-12-01T11:43:01-05:00",
  "season": 2027,
  "week": "2026-12-01",
  "day": "2026-12-01",
  "next_kickoff": "2026-12-01T12:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 281,
+  "book_game_lines": 286,
   "book_unmatched": 3,
   "book_unmatched_games": [
    "Mississippi Valley @ Michigan",
@@ -2893,6 +2893,11 @@
      "b": 2.9
     },
     {
+     "book": "fanduel",
+     "a": 1.444,
+     "b": 2.88
+    },
+    {
      "book": "pinnacle",
      "a": 1.433,
      "b": 2.94
@@ -2924,7 +2929,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -6.05,
    "pinn_dec": 2.94
   },
   {
@@ -3870,8 +3875,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.521,
-     "b": 2.6
+     "a": 1.541,
+     "b": 2.54
     },
     {
      "book": "fanduel",
@@ -3910,7 +3915,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.07,
+   "second_ev": -2.41,
    "pinn_dec": 1.513
   },
   {
@@ -4436,89 +4441,6 @@
   {
    "kind": "spread",
    "week": "2026-12-01",
-   "player": "Mercyhurst @ West Virginia",
-   "pkey": "401919830",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Mercyhurst +28.5",
-   "line": -28.5,
-   "side": "away",
-   "team": "Mercyhurst",
-   "opp": "West Virginia",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/173779495788320",
-   "game_id": "401919830",
-   "kickoff": "2026-12-01T19:00:00-05:00",
-   "home": "West Virginia",
-   "away": "Mercyhurst",
-   "dec": 1.971,
-   "american": -103,
-   "game_model": {
-    "game_id": "401919830",
-    "home": "West Virginia",
-    "away": "Mercyhurst",
-    "kickoff": "2026-12-01T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 74.8,
-    "proj_away": 57.6,
-    "proj_margin": 17.2,
-    "proj_total": 132.4,
-    "home_win_prob": 0.941,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.858,
-    "home_em": 20.3,
-    "away_em": -13.7,
-    "home_t": 65.5,
-    "away_t": 64.3,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.855,
-     "b": 1.971
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.813,
-     "b": 2.03
-    }
-   ],
-   "model_prob": 0.848,
-   "model_edge": 11.3,
-   "model_edge_txt": "+11.3 pts \u00b7 STRONG",
-   "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "West Virginia -28.5 -123 / Mercyhurst +28.5 103",
-   "fair_prob": 0.4699,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4699,
-    0.4718
-   ],
-   "devig_all": {
-    "multiplicative": 0.4718,
-    "additive": 0.4705,
-    "power": 0.4699
-   },
-   "ev_pct": -7.39,
-   "min_ev": 1.96,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -7.61,
-   "trusted_prob": 0.4774,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 2.03
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-01",
    "player": "Miss Valley St @ Michigan",
    "pkey": "401925734",
    "stat": "spread",
@@ -4598,6 +4520,93 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.935
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-01",
+   "player": "South Carolina @ NC State",
+   "pkey": "401918962",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "South Carolina Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "South Carolina",
+   "opp": "NC State",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/270856286439335",
+   "game_id": "401918962",
+   "kickoff": "2026-12-01T19:00:00-05:00",
+   "home": "NC State",
+   "away": "South Carolina",
+   "dec": 3.95,
+   "american": 295,
+   "game_model": {
+    "game_id": "401918962",
+    "home": "NC State",
+    "away": "South Carolina",
+    "kickoff": "2026-12-01T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 76.5,
+    "proj_away": 72.4,
+    "proj_margin": 4.1,
+    "proj_total": 148.9,
+    "home_win_prob": 0.645,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.145,
+    "home_em": 19.3,
+    "away_em": 11.5,
+    "home_t": 67.7,
+    "away_t": 67.0,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.267,
+     "b": 3.95
+    },
+    {
+     "book": "fanduel",
+     "a": 1.299,
+     "b": 3.7
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.272,
+     "b": 3.96
+    }
+   ],
+   "model_prob": 0.355,
+   "model_edge": 11.21,
+   "model_edge_txt": "+11.2%",
+   "cheat_side": "away",
+   "pinnacle_line": "NC State -368 / South Carolina +296",
+   "fair_prob": 0.2278,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.2278,
+    0.2431
+   ],
+   "devig_all": {
+    "multiplicative": 0.2431,
+    "additive": 0.2332,
+    "power": 0.2278
+   },
+   "ev_pct": -10.0,
+   "min_ev": 6.95,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.39,
+   "trusted_prob": 0.2329,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.19,
+   "pinn_dec": 3.96
   },
   {
    "kind": "ml",
@@ -5033,88 +5042,6 @@
    "pinn_dec": 1.917
   },
   {
-   "kind": "ml",
-   "week": "2026-12-01",
-   "player": "South Carolina @ NC State",
-   "pkey": "401918962",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "South Carolina Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "South Carolina",
-   "opp": "NC State",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/111319388306519",
-   "game_id": "401918962",
-   "kickoff": "2026-12-01T19:00:00-05:00",
-   "home": "NC State",
-   "away": "South Carolina",
-   "dec": 3.7,
-   "american": 270,
-   "game_model": {
-    "game_id": "401918962",
-    "home": "NC State",
-    "away": "South Carolina",
-    "kickoff": "2026-12-01T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 76.5,
-    "proj_away": 72.4,
-    "proj_margin": 4.1,
-    "proj_total": 148.9,
-    "home_win_prob": 0.645,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.145,
-    "home_em": 19.3,
-    "away_em": 11.5,
-    "home_t": 67.7,
-    "away_t": 67.0,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.299,
-     "b": 3.7
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.272,
-     "b": 3.96
-    }
-   ],
-   "model_prob": 0.355,
-   "model_edge": 9.51,
-   "model_edge_txt": "+9.5%",
-   "cheat_side": "away",
-   "pinnacle_line": "NC State -368 / South Carolina +296",
-   "fair_prob": 0.2278,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.2278,
-    0.2431
-   ],
-   "devig_all": {
-    "multiplicative": 0.2431,
-    "additive": 0.2332,
-    "power": 0.2278
-   },
-   "ev_pct": -15.7,
-   "min_ev": 6.7,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.81,
-   "trusted_prob": 0.2363,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 3.96
-  },
-  {
    "kind": "spread",
    "week": "2026-12-01",
    "player": "Alabama A&M @ Chattanooga",
@@ -5209,14 +5136,14 @@
    "side": "away",
    "team": "Florida St",
    "opp": "Tennessee",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/12084459511050",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/189277169764867",
    "game_id": "401906854",
    "kickoff": "2026-12-01T19:00:00-05:00",
    "home": "Tennessee",
    "away": "Florida St",
-   "dec": 1.877,
-   "american": -114,
+   "dec": 1.909,
+   "american": -110,
    "game_model": {
     "game_id": "401906854",
     "home": "Tennessee",
@@ -5245,6 +5172,11 @@
      "b": 1.877
     },
     {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
+    },
+    {
      "book": "pinnacle",
      "a": 1.952,
      "b": 1.901
@@ -5268,16 +5200,16 @@
     "additive": 0.5069,
     "power": 0.507
    },
-   "ev_pct": -4.91,
-   "min_ev": 1.66,
+   "ev_pct": -3.29,
+   "min_ev": 1.76,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.6,
-   "trusted_prob": 0.5118,
+   "kelly_pct": -3.62,
+   "trusted_prob": 0.5101,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -2.9,
    "pinn_dec": 1.901
   },
   {
@@ -6345,6 +6277,59 @@
    "pinn_dec": 1.962
   },
   {
+   "kind": "total",
+   "week": "2026-12-01",
+   "player": "Jacksonville @ UCF",
+   "pkey": "401920880",
+   "stat": "total",
+   "stat_label": "Total",
+   "title": "Over 150.5",
+   "line": 150.5,
+   "side": "over",
+   "team": null,
+   "opp": null,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/227569373211754",
+   "game_id": "401920880",
+   "kickoff": "2026-12-01T19:00:00-05:00",
+   "home": "UCF",
+   "away": "Jacksonville",
+   "dec": 1.901,
+   "american": -111,
+   "game_model": {
+    "game_id": "401920880",
+    "home": "UCF",
+    "away": "Jacksonville",
+    "kickoff": "2026-12-01T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 81.6,
+    "proj_away": 74.7,
+    "proj_margin": 6.9,
+    "proj_total": 156.3,
+    "home_win_prob": 0.736,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.517,
+    "home_em": 10.3,
+    "away_em": -8.0,
+    "home_t": 71.0,
+    "away_t": 66.4,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.901,
+     "b": 1.917
+    }
+   ],
+   "model_prob": 0.65,
+   "model_edge": 5.8,
+   "model_edge_txt": "+5.8 pts",
+   "cheat_side": "over"
+  },
+  {
    "kind": "spread",
    "week": "2026-12-01",
    "player": "Pepperdine @ Abilene Chrstn",
@@ -7315,14 +7300,14 @@
    "side": "home",
    "team": "Air Force",
    "opp": "Denver",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/132151380003866",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/242268863722473",
    "game_id": "401911339",
    "kickoff": "2026-12-01T21:00:00-05:00",
    "home": "Air Force",
    "away": "Denver",
-   "dec": 1.833,
-   "american": -120,
+   "dec": 1.855,
+   "american": -117,
    "game_model": {
     "game_id": "401911339",
     "home": "Air Force",
@@ -7345,6 +7330,11 @@
     "league_avg": 108.1
    },
    "books": [
+    {
+     "book": "draftkings",
+     "a": 1.855,
+     "b": 1.971
+    },
     {
      "book": "fanduel",
      "a": 1.833,
@@ -7374,16 +7364,16 @@
     "additive": 0.5434,
     "power": 0.5443
    },
-   "ev_pct": -0.73,
-   "min_ev": 1.52,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -0.87,
-   "trusted_prob": 0.5424,
+   "ev_pct": 0.47,
+   "min_ev": 1.59,
+   "units": 0.10880617800872662,
+   "base_units": 0.10880617800872662,
+   "kelly_pct": 0.54,
+   "trusted_prob": 0.5411,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.67,
    "pinn_dec": 1.769
   },
   {
@@ -7600,6 +7590,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
      "book": "fanduel",
      "a": 1.833,
      "b": 1.98
@@ -7637,7 +7632,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.27,
    "pinn_dec": 2.0
   },
   {
@@ -8423,5 +8418,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-01T11:32:34-05:00"
+ "odds_as_of": "2026-12-01T11:43:01-05:00"
 }
