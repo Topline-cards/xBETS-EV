@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-01T07:11:27-05:00",
+ "generated_at": "2026-12-01T07:21:51-05:00",
  "season": 2027,
  "week": "2026-12-01",
  "day": "2026-12-01",
@@ -16,7 +16,7 @@
   ],
   "pinnacle_game_lines": 624,
   "pinnacle_unmatched": 0,
-  "pinnacle_as_of": "2026-12-01T07:00:00-05:00"
+  "pinnacle_as_of": "2026-12-01T07:21:51-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -2526,6 +2526,93 @@
   {
    "kind": "ml",
    "week": "2026-12-01",
+   "player": "Furman @ Troy",
+   "pkey": "401926114",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Furman Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Furman",
+   "opp": "Troy",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/148275089399973",
+   "game_id": "401926114",
+   "kickoff": "2026-12-01T19:00:00-05:00",
+   "home": "Troy",
+   "away": "Furman",
+   "dec": 1.602,
+   "american": -166,
+   "game_model": {
+    "game_id": "401926114",
+    "home": "Troy",
+    "away": "Furman",
+    "kickoff": "2026-12-01T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 62.2,
+    "proj_away": 78.8,
+    "proj_margin": -16.6,
+    "proj_total": 141.0,
+    "home_win_prob": 0.066,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": -2.566,
+    "home_em": -4.4,
+    "away_em": 4.4,
+    "home_t": 63.9,
+    "away_t": 69.0,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 2.4,
+     "b": 1.602
+    },
+    {
+     "book": "fanduel",
+     "a": 2.42,
+     "b": 1.568
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.48,
+     "b": 1.575
+    }
+   ],
+   "model_prob": 0.934,
+   "model_edge": 33.43,
+   "model_edge_txt": "+33.4%",
+   "cheat_side": "away",
+   "pinnacle_line": "Troy +148 / Furman -174",
+   "fair_prob": 0.6116,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.6116,
+    0.618
+   ],
+   "devig_all": {
+    "multiplicative": 0.6116,
+    "additive": 0.6158,
+    "power": 0.618
+   },
+   "ev_pct": -2.02,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.36,
+   "trusted_prob": 0.6141,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -2.79,
+   "pinn_dec": 1.575
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-01",
    "player": "SF Austin @ SMU",
    "pkey": "401918973",
    "stat": "ml",
@@ -2667,93 +2754,6 @@
    "tier": "single",
    "second_ev": -4.35,
    "pinn_dec": 2.08
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-01",
-   "player": "Furman @ Troy",
-   "pkey": "401926114",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Furman Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Furman",
-   "opp": "Troy",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/141546119803538",
-   "game_id": "401926114",
-   "kickoff": "2026-12-01T19:00:00-05:00",
-   "home": "Troy",
-   "away": "Furman",
-   "dec": 1.568,
-   "american": -176,
-   "game_model": {
-    "game_id": "401926114",
-    "home": "Troy",
-    "away": "Furman",
-    "kickoff": "2026-12-01T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 62.2,
-    "proj_away": 78.8,
-    "proj_margin": -16.6,
-    "proj_total": 141.0,
-    "home_win_prob": 0.066,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": -2.566,
-    "home_em": -4.4,
-    "away_em": 4.4,
-    "home_t": 63.9,
-    "away_t": 69.0,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 2.45,
-     "b": 1.571
-    },
-    {
-     "book": "fanduel",
-     "a": 2.42,
-     "b": 1.568
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.48,
-     "b": 1.575
-    }
-   ],
-   "model_prob": 0.934,
-   "model_edge": 32.72,
-   "model_edge_txt": "+32.7%",
-   "cheat_side": "away",
-   "pinnacle_line": "Troy +148 / Furman -174",
-   "fair_prob": 0.6116,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6116,
-    0.618
-   ],
-   "devig_all": {
-    "multiplicative": 0.6116,
-    "additive": 0.6158,
-    "power": 0.618
-   },
-   "ev_pct": -4.1,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -7.22,
-   "trusted_prob": 0.6168,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -4.46,
-   "pinn_dec": 1.575
   },
   {
    "kind": "ml",
@@ -8056,5 +8056,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-01T07:11:27-05:00"
+ "odds_as_of": "2026-12-01T07:21:51-05:00"
 }
