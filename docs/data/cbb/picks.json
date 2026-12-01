@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-01T12:25:44-05:00",
+ "generated_at": "2026-12-01T12:36:15-05:00",
  "season": 2027,
  "week": "2026-12-01",
  "day": "2026-12-01",
  "next_kickoff": "2026-12-01T16:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 285,
+  "book_game_lines": 284,
   "book_unmatched": 3,
   "book_unmatched_games": [
    "Mississippi Valley @ Michigan",
@@ -15,8 +15,8 @@
    "SE Louisiana @ GW Revolutionaries"
   ],
   "pinnacle_game_lines": 745,
-  "pinnacle_unmatched": 2,
-  "pinnacle_as_of": "2026-12-01T12:14:19-05:00"
+  "pinnacle_unmatched": 1,
+  "pinnacle_as_of": "2026-12-01T12:36:15-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -2209,6 +2209,112 @@
  ],
  "combined": [
   {
+   "kind": "spread",
+   "week": "2026-12-01",
+   "player": "UAlbany @ Penn State",
+   "pkey": "401917178",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "UAlbany +19.5",
+   "line": -19.5,
+   "side": "away",
+   "team": "UAlbany",
+   "opp": "Penn State",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/178150717317846",
+   "game_id": "401917178",
+   "kickoff": "2026-12-01T19:00:00-05:00",
+   "home": "Penn State",
+   "away": "UAlbany",
+   "dec": 1.885,
+   "american": -113,
+   "game_model": {
+    "game_id": "401917178",
+    "home": "Penn State",
+    "away": "UAlbany",
+    "kickoff": "2026-12-01T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 84.1,
+    "proj_away": 66.9,
+    "proj_margin": 17.2,
+    "proj_total": 151.0,
+    "home_win_prob": 0.942,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.867,
+    "home_em": 8.0,
+    "away_em": -15.1,
+    "home_t": 69.3,
+    "away_t": 68.9,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.14,
+     "b": 1.735
+    }
+   ],
+   "model_prob": 0.583,
+   "model_edge": 2.3,
+   "model_edge_txt": "+2.3 pts \u00b7 LEAN",
+   "cheat_side": "away",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Penn State -19.5 114 / UAlbany +19.5 -136",
+   "fair_prob": 0.5523,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5523,
+    0.5557
+   ],
+   "devig_all": {
+    "multiplicative": 0.5523,
+    "additive": 0.5545,
+    "power": 0.5557
+   },
+   "ev_pct": 4.1,
+   "min_ev": 1.69,
+   "units": 0.5,
+   "base_units": 0.9266994714780402,
+   "kelly_pct": 4.63,
+   "trusted_prob": 0.5479,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.735,
+   "sizing": {
+    "base": 0.93,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.43
+   },
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 78,
+    "days": 3,
+    "ev_vs_close": -0.77,
+    "roi_pct": -29.3
+   },
+   "exp_profit_units": 0.02
+  },
+  {
    "kind": "total",
    "week": "2026-12-01",
    "player": "Iowa @ Purdue",
@@ -2315,123 +2421,118 @@
     "days": 3,
     "ev_vs_close": 0.05,
     "roi_pct": 13.0
-   },
-   "exp_profit_units": 0.006
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-01",
-   "player": "UAlbany @ Penn State",
-   "pkey": "401917178",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "UAlbany +19.5",
-   "line": -19.5,
-   "side": "away",
-   "team": "UAlbany",
-   "opp": "Penn State",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/203647042071210",
-   "game_id": "401917178",
-   "kickoff": "2026-12-01T19:00:00-05:00",
-   "home": "Penn State",
-   "away": "UAlbany",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401917178",
-    "home": "Penn State",
-    "away": "UAlbany",
-    "kickoff": "2026-12-01T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 84.1,
-    "proj_away": 66.9,
-    "proj_margin": 17.2,
-    "proj_total": 151.0,
-    "home_win_prob": 0.942,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.867,
-    "home_em": 8.0,
-    "away_em": -15.1,
-    "home_t": 69.3,
-    "away_t": 68.9,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.935,
-     "b": 1.885
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.07,
-     "b": 1.787
-    }
-   ],
-   "model_prob": 0.583,
-   "model_edge": 2.3,
-   "model_edge_txt": "+2.3 pts \u00b7 LEAN",
-   "cheat_side": "away",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Penn State -19.5 107 / UAlbany +19.5 -127",
-   "fair_prob": 0.5367,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5367,
-    0.539
-   ],
-   "devig_all": {
-    "multiplicative": 0.5367,
-    "additive": 0.5383,
-    "power": 0.539
-   },
-   "ev_pct": 2.45,
-   "min_ev": 1.76,
-   "units": 0.25,
-   "base_units": 0.539815454192555,
-   "kelly_pct": 2.7,
-   "trusted_prob": 0.5341,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.3,
-   "pinn_dec": 1.787,
-   "sizing": {
-    "base": 0.54,
-    "conf": 0.47,
-    "conf_why": [
-     "cheat sheet agrees",
-     "one sharp source only",
-     "lane still testing"
-    ],
-    "game_bets": 1,
-    "player_bets": 1,
-    "corr": 1.0,
-    "cap": 2.0,
-    "raw": 0.25
-   },
-   "lane": "cbb:spread",
-   "lane_status": "testing",
-   "lane_info": {
-    "graded": 78,
-    "days": 3,
-    "ev_vs_close": -0.77,
-    "roi_pct": -29.3
    },
    "exp_profit_units": 0.006
   }
  ],
  "ev": [
   {
+   "kind": "spread",
+   "week": "2026-12-01",
+   "player": "UAlbany @ Penn State",
+   "pkey": "401917178",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "UAlbany +19.5",
+   "line": -19.5,
+   "side": "away",
+   "team": "UAlbany",
+   "opp": "Penn State",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/178150717317846",
+   "game_id": "401917178",
+   "kickoff": "2026-12-01T19:00:00-05:00",
+   "home": "Penn State",
+   "away": "UAlbany",
+   "dec": 1.885,
+   "american": -113,
+   "game_model": {
+    "game_id": "401917178",
+    "home": "Penn State",
+    "away": "UAlbany",
+    "kickoff": "2026-12-01T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 84.1,
+    "proj_away": 66.9,
+    "proj_margin": 17.2,
+    "proj_total": 151.0,
+    "home_win_prob": 0.942,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.867,
+    "home_em": 8.0,
+    "away_em": -15.1,
+    "home_t": 69.3,
+    "away_t": 68.9,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.14,
+     "b": 1.735
+    }
+   ],
+   "model_prob": 0.583,
+   "model_edge": 2.3,
+   "model_edge_txt": "+2.3 pts \u00b7 LEAN",
+   "cheat_side": "away",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Penn State -19.5 114 / UAlbany +19.5 -136",
+   "fair_prob": 0.5523,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5523,
+    0.5557
+   ],
+   "devig_all": {
+    "multiplicative": 0.5523,
+    "additive": 0.5545,
+    "power": 0.5557
+   },
+   "ev_pct": 4.1,
+   "min_ev": 1.69,
+   "units": 0.5,
+   "base_units": 0.9266994714780402,
+   "kelly_pct": 4.63,
+   "trusted_prob": 0.5479,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.735,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 78,
+    "days": 3,
+    "ev_vs_close": -0.77,
+    "roi_pct": -29.3
+   },
+   "sizing": {
+    "base": 0.93,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.43
+   },
+   "exp_profit_units": 0.02
+  },
+  {
    "kind": "total",
    "week": "2026-12-01",
    "player": "Iowa @ Purdue",
@@ -2524,117 +2625,6 @@
     "days": 3,
     "ev_vs_close": 0.05,
     "roi_pct": 13.0
-   },
-   "sizing": {
-    "base": 0.54,
-    "conf": 0.47,
-    "conf_why": [
-     "cheat sheet agrees",
-     "one sharp source only",
-     "lane still testing"
-    ],
-    "game_bets": 1,
-    "player_bets": 1,
-    "corr": 1.0,
-    "cap": 2.0,
-    "raw": 0.25
-   },
-   "exp_profit_units": 0.006
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-01",
-   "player": "UAlbany @ Penn State",
-   "pkey": "401917178",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "UAlbany +19.5",
-   "line": -19.5,
-   "side": "away",
-   "team": "UAlbany",
-   "opp": "Penn State",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/203647042071210",
-   "game_id": "401917178",
-   "kickoff": "2026-12-01T19:00:00-05:00",
-   "home": "Penn State",
-   "away": "UAlbany",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401917178",
-    "home": "Penn State",
-    "away": "UAlbany",
-    "kickoff": "2026-12-01T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 84.1,
-    "proj_away": 66.9,
-    "proj_margin": 17.2,
-    "proj_total": 151.0,
-    "home_win_prob": 0.942,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.867,
-    "home_em": 8.0,
-    "away_em": -15.1,
-    "home_t": 69.3,
-    "away_t": 68.9,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.935,
-     "b": 1.885
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.07,
-     "b": 1.787
-    }
-   ],
-   "model_prob": 0.583,
-   "model_edge": 2.3,
-   "model_edge_txt": "+2.3 pts \u00b7 LEAN",
-   "cheat_side": "away",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Penn State -19.5 107 / UAlbany +19.5 -127",
-   "fair_prob": 0.5367,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5367,
-    0.539
-   ],
-   "devig_all": {
-    "multiplicative": 0.5367,
-    "additive": 0.5383,
-    "power": 0.539
-   },
-   "ev_pct": 2.45,
-   "min_ev": 1.76,
-   "units": 0.25,
-   "base_units": 0.539815454192555,
-   "kelly_pct": 2.7,
-   "trusted_prob": 0.5341,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.3,
-   "pinn_dec": 1.787,
-   "lane": "cbb:spread",
-   "lane_status": "testing",
-   "lane_info": {
-    "graded": 78,
-    "days": 3,
-    "ev_vs_close": -0.77,
-    "roi_pct": -29.3
    },
    "sizing": {
     "base": 0.54,
@@ -3230,38 +3220,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.13,
-     "b": 6.51
+     "a": 1.132,
+     "b": 6.44
     }
    ],
    "model_prob": 0.475,
    "model_edge": 32.71,
    "model_edge_txt": "+32.7%",
    "cheat_side": "away",
-   "pinnacle_line": "SMU -769 / SF Austin +551",
-   "fair_prob": 0.1263,
+   "pinnacle_line": "SMU -758 / SF Austin +544",
+   "fair_prob": 0.1279,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.1263,
-    0.1479
+    0.1279,
+    0.1495
    ],
    "devig_all": {
-    "multiplicative": 0.1479,
-    "additive": 0.1343,
-    "power": 0.1263
+    "multiplicative": 0.1495,
+    "additive": 0.1359,
+    "power": 0.1279
    },
-   "ev_pct": -17.92,
+   "ev_pct": -16.85,
    "min_ev": 9.5,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.26,
-   "trusted_prob": 0.1318,
+   "kelly_pct": -3.06,
+   "trusted_prob": 0.1331,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -15.6,
-   "pinn_dec": 6.51
+   "pinn_dec": 6.44
   },
   {
    "kind": "ml",
@@ -3955,38 +3945,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.877,
-     "b": 1.98
+     "a": 1.862,
+     "b": 1.99
     }
    ],
    "model_prob": 0.696,
    "model_edge": 18.84,
    "model_edge_txt": "+18.8%",
    "cheat_side": "home",
-   "pinnacle_line": "Georgia St -114 / Mercer -102",
-   "fair_prob": 0.5134,
+   "pinnacle_line": "Georgia St -116 / Mercer -101",
+   "fair_prob": 0.5166,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5134,
-    0.5141
+    0.5166,
+    0.5176
    ],
    "devig_all": {
-    "multiplicative": 0.5134,
-    "additive": 0.5139,
-    "power": 0.5141
+    "multiplicative": 0.5166,
+    "additive": 0.5173,
+    "power": 0.5176
    },
-   "ev_pct": -3.23,
+   "ev_pct": -2.62,
    "min_ev": 1.69,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.65,
-   "trusted_prob": 0.5168,
+   "kelly_pct": -2.96,
+   "trusted_prob": 0.5194,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.73,
-   "pinn_dec": 1.877
+   "pinn_dec": 1.862
   },
   {
    "kind": "ml",
@@ -4165,6 +4155,93 @@
   {
    "kind": "ml",
    "week": "2026-12-01",
+   "player": "Boston College @ Georgia",
+   "pkey": "401906785",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Boston College Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Boston College",
+   "opp": "Georgia",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/183474292449217",
+   "game_id": "401906785",
+   "kickoff": "2026-12-01T17:00:00-05:00",
+   "home": "Georgia",
+   "away": "Boston College",
+   "dec": 4.2,
+   "american": 320,
+   "game_model": {
+    "game_id": "401906785",
+    "home": "Georgia",
+    "away": "Boston College",
+    "kickoff": "2026-12-01T17:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 73.8,
+    "proj_away": 70.3,
+    "proj_margin": 3.5,
+    "proj_total": 144.2,
+    "home_win_prob": 0.626,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.07,
+    "home_em": 15.3,
+    "away_em": 8.8,
+    "home_t": 70.2,
+    "away_t": 61.8,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.244,
+     "b": 4.2
+    },
+    {
+     "book": "fanduel",
+     "a": 1.25,
+     "b": 4.1
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.243,
+     "b": 4.27
+    }
+   ],
+   "model_prob": 0.374,
+   "model_edge": 14.55,
+   "model_edge_txt": "+14.5%",
+   "cheat_side": "away",
+   "pinnacle_line": "Georgia -412 / Boston College +327",
+   "fair_prob": 0.2091,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.2091,
+    0.2255
+   ],
+   "devig_all": {
+    "multiplicative": 0.2255,
+    "additive": 0.2148,
+    "power": 0.2091
+   },
+   "ev_pct": -12.19,
+   "min_ev": 7.2,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.81,
+   "trusted_prob": 0.2149,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -9.49,
+   "pinn_dec": 4.27
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-01",
    "player": "Denver @ Air Force",
    "pkey": "401911339",
    "stat": "ml",
@@ -4216,120 +4293,125 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.562,
-     "b": 2.51
+     "a": 1.588,
+     "b": 2.44
     }
    ],
    "model_prob": 0.756,
    "model_edge": 14.53,
    "model_edge_txt": "+14.5%",
    "cheat_side": "home",
-   "pinnacle_line": "Air Force -178 / Denver +151",
-   "fair_prob": 0.6164,
+   "pinnacle_line": "Air Force -170 / Denver +144",
+   "fair_prob": 0.6058,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.6164,
-    0.6232
+    0.6058,
+    0.6121
    ],
    "devig_all": {
-    "multiplicative": 0.6164,
-    "additive": 0.6209,
-    "power": 0.6232
+    "multiplicative": 0.6058,
+    "additive": 0.6099,
+    "power": 0.6121
    },
-   "ev_pct": -3.35,
+   "ev_pct": -5.02,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.89,
-   "trusted_prob": 0.6207,
+   "kelly_pct": -8.83,
+   "trusted_prob": 0.6122,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -2.41,
-   "pinn_dec": 1.562
+   "pinn_dec": 1.588
   },
   {
    "kind": "ml",
    "week": "2026-12-01",
-   "player": "Boston College @ Georgia",
-   "pkey": "401906785",
+   "player": "Pitt @ Missouri",
+   "pkey": "401909710",
    "stat": "ml",
    "stat_label": "Moneyline",
-   "title": "Boston College Moneyline",
+   "title": "Missouri Moneyline",
    "line": null,
-   "side": "away",
-   "team": "Boston College",
-   "opp": "Georgia",
+   "side": "home",
+   "team": "Missouri",
+   "opp": "Pitt",
    "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/39122559447395",
-   "game_id": "401906785",
-   "kickoff": "2026-12-01T17:00:00-05:00",
-   "home": "Georgia",
-   "away": "Boston College",
-   "dec": 4.1,
-   "american": 310,
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/254629477335137",
+   "game_id": "401909710",
+   "kickoff": "2026-12-01T19:00:00-05:00",
+   "home": "Missouri",
+   "away": "Pitt",
+   "dec": 1.351,
+   "american": -285,
    "game_model": {
-    "game_id": "401906785",
-    "home": "Georgia",
-    "away": "Boston College",
-    "kickoff": "2026-12-01T17:00:00-05:00",
+    "game_id": "401909710",
+    "home": "Missouri",
+    "away": "Pitt",
+    "kickoff": "2026-12-01T19:00:00-05:00",
     "neutral": false,
     "non_d1": null,
-    "proj_home": 73.8,
-    "proj_away": 70.3,
-    "proj_margin": 3.5,
-    "proj_total": 144.2,
-    "home_win_prob": 0.626,
+    "proj_home": 81.4,
+    "proj_away": 70.1,
+    "proj_margin": 11.3,
+    "proj_total": 151.4,
+    "home_win_prob": 0.848,
     "model": "FULL",
     "slope": 7.63,
-    "matchup_x": 0.07,
-    "home_em": 15.3,
-    "away_em": 8.8,
-    "home_t": 70.2,
-    "away_t": 61.8,
+    "matchup_x": 1.087,
+    "home_em": 20.4,
+    "away_em": 15.9,
+    "home_t": 68.4,
+    "away_t": 69.5,
     "league_avg": 108.1
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.323,
+     "b": 3.5
+    },
+    {
      "book": "fanduel",
-     "a": 1.25,
-     "b": 4.1
+     "a": 1.351,
+     "b": 3.3
     },
     {
      "book": "pinnacle",
-     "a": 1.243,
-     "b": 4.27
+     "a": 1.326,
+     "b": 3.52
     }
    ],
-   "model_prob": 0.374,
-   "model_edge": 14.04,
-   "model_edge_txt": "+14.0%",
-   "cheat_side": "away",
-   "pinnacle_line": "Georgia -412 / Boston College +327",
-   "fair_prob": 0.2091,
-   "fair_method": "power",
+   "model_prob": 0.848,
+   "model_edge": 13.85,
+   "model_edge_txt": "+13.8%",
+   "cheat_side": "home",
+   "pinnacle_line": "Missouri -307 / Pitt +252",
+   "fair_prob": 0.7264,
+   "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.2091,
-    0.2255
+    0.7264,
+    0.7396
    ],
    "devig_all": {
-    "multiplicative": 0.2255,
-    "additive": 0.2148,
-    "power": 0.2091
+    "multiplicative": 0.7264,
+    "additive": 0.735,
+    "power": 0.7396
    },
-   "ev_pct": -14.28,
-   "min_ev": 7.1,
+   "ev_pct": -1.87,
+   "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.61,
-   "trusted_prob": 0.216,
+   "kelly_pct": -5.32,
+   "trusted_prob": 0.7291,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 4.27
+   "second_ev": -1.96,
+   "pinn_dec": 1.326
   },
   {
    "kind": "ml",
@@ -4504,93 +4586,6 @@
    "tier": "single",
    "second_ev": -10.86,
    "pinn_dec": 6.37
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-01",
-   "player": "Pitt @ Missouri",
-   "pkey": "401909710",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Missouri Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Missouri",
-   "opp": "Pitt",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/106389447864429",
-   "game_id": "401909710",
-   "kickoff": "2026-12-01T19:00:00-05:00",
-   "home": "Missouri",
-   "away": "Pitt",
-   "dec": 1.323,
-   "american": -310,
-   "game_model": {
-    "game_id": "401909710",
-    "home": "Missouri",
-    "away": "Pitt",
-    "kickoff": "2026-12-01T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 81.4,
-    "proj_away": 70.1,
-    "proj_margin": 11.3,
-    "proj_total": 151.4,
-    "home_win_prob": 0.848,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.087,
-    "home_em": 20.4,
-    "away_em": 15.9,
-    "home_t": 68.4,
-    "away_t": 69.5,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.323,
-     "b": 3.5
-    },
-    {
-     "book": "fanduel",
-     "a": 1.323,
-     "b": 3.5
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.321,
-     "b": 3.55
-    }
-   ],
-   "model_prob": 0.848,
-   "model_edge": 12.23,
-   "model_edge_txt": "+12.2%",
-   "cheat_side": "home",
-   "pinnacle_line": "Missouri -312 / Pitt +255",
-   "fair_prob": 0.7288,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.7288,
-    0.7423
-   ],
-   "devig_all": {
-    "multiplicative": 0.7288,
-    "additive": 0.7377,
-    "power": 0.7423
-   },
-   "ev_pct": -3.58,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -11.08,
-   "trusted_prob": 0.7342,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.99,
-   "pinn_dec": 1.321
   },
   {
    "kind": "spread",
@@ -5074,8 +5069,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.943,
-     "b": 1.909
+     "a": 1.962,
+     "b": 1.893
     }
    ],
    "model_prob": 0.837,
@@ -5083,30 +5078,30 @@
    "model_edge_txt": "+10.8 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "SMU -11.5 -106 / SF Austin +11.5 -110",
-   "fair_prob": 0.5044,
+   "pinnacle_line": "SMU -11.5 -104 / SF Austin +11.5 -112",
+   "fair_prob": 0.5089,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5044,
-    0.5047
+    0.5089,
+    0.5095
    ],
    "devig_all": {
-    "multiplicative": 0.5044,
-    "additive": 0.5046,
-    "power": 0.5047
+    "multiplicative": 0.5089,
+    "additive": 0.5093,
+    "power": 0.5095
    },
-   "ev_pct": -1.99,
+   "ev_pct": -1.11,
    "min_ev": 1.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.11,
-   "trusted_prob": 0.5065,
+   "kelly_pct": -1.18,
+   "trusted_prob": 0.5101,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -4.21,
-   "pinn_dec": 1.909
+   "pinn_dec": 1.893
   },
   {
    "kind": "spread",
@@ -6772,177 +6767,6 @@
    "pinn_dec": 1.87
   },
   {
-   "kind": "spread",
-   "week": "2026-12-01",
-   "player": "Northern Iowa @ Kansas",
-   "pkey": "401909790",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Northern Iowa +29.5",
-   "line": -29.5,
-   "side": "away",
-   "team": "Northern Iowa",
-   "opp": "Kansas",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/222276637762830",
-   "game_id": "401909790",
-   "kickoff": "2026-12-01T20:00:00-05:00",
-   "home": "Kansas",
-   "away": "Northern Iowa",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401909790",
-    "home": "Kansas",
-    "away": "Northern Iowa",
-    "kickoff": "2026-12-01T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 92.4,
-    "proj_away": 68.9,
-    "proj_margin": 23.4,
-    "proj_total": 161.3,
-    "home_win_prob": 0.983,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 2.676,
-    "home_em": 28.5,
-    "away_em": -1.9,
-    "home_t": 71.8,
-    "away_t": 69.5,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.935,
-     "b": 1.885
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.893,
-     "b": 1.962
-    }
-   ],
-   "model_prob": 0.71,
-   "model_edge": 6.1,
-   "model_edge_txt": "+6.1 pts \u00b7 STRONG",
-   "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Kansas -29.5 -112 / Northern Iowa +29.5 -104",
-   "fair_prob": 0.4905,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4905,
-    0.4911
-   ],
-   "devig_all": {
-    "multiplicative": 0.4911,
-    "additive": 0.4907,
-    "power": 0.4905
-   },
-   "ev_pct": -6.36,
-   "min_ev": 1.76,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -6.99,
-   "trusted_prob": 0.4972,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.3,
-   "pinn_dec": 1.962
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-01",
-   "player": "Boston College @ Georgia",
-   "pkey": "401906785",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Boston College +9.5",
-   "line": -9.5,
-   "side": "away",
-   "team": "Boston College",
-   "opp": "Georgia",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/134631376508178",
-   "game_id": "401906785",
-   "kickoff": "2026-12-01T17:00:00-05:00",
-   "home": "Georgia",
-   "away": "Boston College",
-   "dec": 1.763,
-   "american": -131,
-   "game_model": {
-    "game_id": "401906785",
-    "home": "Georgia",
-    "away": "Boston College",
-    "kickoff": "2026-12-01T17:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 73.8,
-    "proj_away": 70.3,
-    "proj_margin": 3.5,
-    "proj_total": 144.2,
-    "home_win_prob": 0.626,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.07,
-    "home_em": 15.3,
-    "away_em": 8.8,
-    "home_t": 70.2,
-    "away_t": 61.8,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.962,
-     "b": 1.763
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.11,
-     "b": 1.758
-    }
-   ],
-   "model_prob": 0.707,
-   "model_edge": 6.0,
-   "model_edge_txt": "+6.0 pts \u00b7 STRONG",
-   "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Georgia -9.5 111 / Boston College +9.5 -132",
-   "fair_prob": 0.5455,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5455,
-    0.5484
-   ],
-   "devig_all": {
-    "multiplicative": 0.5455,
-    "additive": 0.5474,
-    "power": 0.5484
-   },
-   "ev_pct": -3.83,
-   "min_ev": 1.3,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.02,
-   "trusted_prob": 0.5498,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.758
-  },
-  {
    "kind": "total",
    "week": "2026-12-01",
    "player": "Jacksonville @ UCF",
@@ -7219,8 +7043,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 2.04,
-     "b": 1.813
+     "a": 1.943,
+     "b": 1.893
     }
    ],
    "model_prob": 0.691,
@@ -7228,30 +7052,30 @@
    "model_edge_txt": "+5.5 pts \u00b7 GOOD",
    "cheat_side": "away",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "Iowa State -43.5 104 / Alcorn St +43.5 -123",
-   "fair_prob": 0.5295,
+   "pinnacle_line": "Iowa State -43.5 -106 / Alcorn St +43.5 -112",
+   "fair_prob": 0.5065,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5295,
-    0.5313
+    0.5065,
+    0.5069
    ],
    "devig_all": {
-    "multiplicative": 0.5295,
-    "additive": 0.5307,
-    "power": 0.5313
+    "multiplicative": 0.5065,
+    "additive": 0.5068,
+    "power": 0.5069
    },
-   "ev_pct": 1.07,
+   "ev_pct": -3.31,
    "min_ev": 1.76,
-   "units": 0.23618245551520933,
-   "base_units": 0.23618245551520933,
-   "kelly_pct": 1.18,
-   "trusted_prob": 0.5283,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.64,
+   "trusted_prob": 0.51,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.73,
-   "pinn_dec": 1.813
+   "pinn_dec": 1.893
   },
   {
    "kind": "total",
@@ -7296,6 +7120,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.952,
+     "b": 1.862
+    },
+    {
      "book": "fanduel",
      "a": 1.87,
      "b": 1.952
@@ -7332,7 +7161,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -0.1,
    "pinn_dec": 1.833
   },
   {
@@ -7506,6 +7335,177 @@
    "pinn_dec": 1.87
   },
   {
+   "kind": "spread",
+   "week": "2026-12-01",
+   "player": "Northern Iowa @ Kansas",
+   "pkey": "401909790",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Northern Iowa +28.5",
+   "line": -28.5,
+   "side": "away",
+   "team": "Northern Iowa",
+   "opp": "Kansas",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/107455443566366",
+   "game_id": "401909790",
+   "kickoff": "2026-12-01T20:00:00-05:00",
+   "home": "Kansas",
+   "away": "Northern Iowa",
+   "dec": 1.962,
+   "american": -104,
+   "game_model": {
+    "game_id": "401909790",
+    "home": "Kansas",
+    "away": "Northern Iowa",
+    "kickoff": "2026-12-01T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 92.4,
+    "proj_away": 68.9,
+    "proj_margin": 23.4,
+    "proj_total": 161.3,
+    "home_win_prob": 0.983,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 2.676,
+    "home_em": 28.5,
+    "away_em": -1.9,
+    "home_t": 71.8,
+    "away_t": 69.5,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.855,
+     "b": 1.962
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.813,
+     "b": 2.03
+    }
+   ],
+   "model_prob": 0.679,
+   "model_edge": 5.1,
+   "model_edge_txt": "+5.1 pts \u00b7 GOOD",
+   "cheat_side": "away",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Kansas -28.5 -123 / Northern Iowa +28.5 103",
+   "fair_prob": 0.4699,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.4699,
+    0.4718
+   ],
+   "devig_all": {
+    "multiplicative": 0.4718,
+    "additive": 0.4705,
+    "power": 0.4699
+   },
+   "ev_pct": -7.81,
+   "min_ev": 1.93,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -8.12,
+   "trusted_prob": 0.4778,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 2.03
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-01",
+   "player": "Boston College @ Georgia",
+   "pkey": "401906785",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Boston College +8.5",
+   "line": -8.5,
+   "side": "away",
+   "team": "Boston College",
+   "opp": "Georgia",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/23217949062181",
+   "game_id": "401906785",
+   "kickoff": "2026-12-01T17:00:00-05:00",
+   "home": "Georgia",
+   "away": "Boston College",
+   "dec": 1.943,
+   "american": -106,
+   "game_model": {
+    "game_id": "401906785",
+    "home": "Georgia",
+    "away": "Boston College",
+    "kickoff": "2026-12-01T17:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 73.8,
+    "proj_away": 70.3,
+    "proj_margin": 3.5,
+    "proj_total": 144.2,
+    "home_win_prob": 0.626,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.07,
+    "home_em": 15.3,
+    "away_em": 8.8,
+    "home_t": 70.2,
+    "away_t": 61.8,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.893,
+     "b": 1.926
+    },
+    {
+     "book": "fanduel",
+     "a": 1.877,
+     "b": 1.943
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.917,
+     "b": 1.935
+    }
+   ],
+   "model_prob": 0.675,
+   "model_edge": 5.0,
+   "model_edge_txt": "+5.0 pts \u00b7 GOOD",
+   "cheat_side": "away",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Georgia -8.5 -109 / Boston College +8.5 -107",
+   "fair_prob": 0.4975,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.4975,
+    0.4977
+   ],
+   "devig_all": {
+    "multiplicative": 0.4977,
+    "additive": 0.4976,
+    "power": 0.4975
+   },
+   "ev_pct": -3.33,
+   "min_ev": 1.87,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.53,
+   "trusted_prob": 0.501,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.75,
+   "pinn_dec": 1.935
+  },
+  {
    "kind": "total",
    "week": "2026-12-01",
    "player": "Iowa @ Purdue",
@@ -7591,6 +7591,89 @@
    "tier": "single",
    "second_ev": -0.71,
    "pinn_dec": 1.806
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-01",
+   "player": "Pitt @ Missouri",
+   "pkey": "401909710",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Missouri -6.5",
+   "line": -6.5,
+   "side": "home",
+   "team": "Missouri",
+   "opp": "Pitt",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/206778033028590",
+   "game_id": "401909710",
+   "kickoff": "2026-12-01T19:00:00-05:00",
+   "home": "Missouri",
+   "away": "Pitt",
+   "dec": 1.87,
+   "american": -115,
+   "game_model": {
+    "game_id": "401909710",
+    "home": "Missouri",
+    "away": "Pitt",
+    "kickoff": "2026-12-01T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 81.4,
+    "proj_away": 70.1,
+    "proj_margin": 11.3,
+    "proj_total": 151.4,
+    "home_win_prob": 0.848,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.087,
+    "home_em": 20.4,
+    "away_em": 15.9,
+    "home_t": 68.4,
+    "away_t": 69.5,
+    "league_avg": 108.1
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.787,
+     "b": 2.07
+    }
+   ],
+   "model_prob": 0.669,
+   "model_edge": 4.8,
+   "model_edge_txt": "+4.8 pts \u00b7 GOOD",
+   "cheat_side": "home",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Missouri -6.5 -127 / Pitt +6.5 107",
+   "fair_prob": 0.5367,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5367,
+    0.539
+   ],
+   "devig_all": {
+    "multiplicative": 0.5367,
+    "additive": 0.5383,
+    "power": 0.539
+   },
+   "ev_pct": 0.36,
+   "min_ev": 1.64,
+   "units": 0.0828468317047071,
+   "base_units": 0.0828468317047071,
+   "kelly_pct": 0.41,
+   "trusted_prob": 0.5363,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.787
   },
   {
    "kind": "spread",
@@ -7822,8 +7905,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.971,
-     "b": 1.87
+     "a": 1.952,
+     "b": 1.877
     }
    ],
    "model_prob": 0.645,
@@ -7831,30 +7914,30 @@
    "model_edge_txt": "+4.1 pts \u00b7 GOOD",
    "cheat_side": "home",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "Georgia St -1.5 -103 / Mercer +1.5 -115",
-   "fair_prob": 0.486,
+   "pinnacle_line": "Georgia St -1.5 -105 / Mercer +1.5 -114",
+   "fair_prob": 0.4895,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.486,
-    0.4869
+    0.4895,
+    0.4902
    ],
    "devig_all": {
-    "multiplicative": 0.4869,
-    "additive": 0.4863,
-    "power": 0.486
+    "multiplicative": 0.4902,
+    "additive": 0.4898,
+    "power": 0.4895
    },
-   "ev_pct": -4.64,
+   "ev_pct": -3.95,
    "min_ev": 1.93,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.83,
-   "trusted_prob": 0.4908,
+   "kelly_pct": -4.11,
+   "trusted_prob": 0.4936,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -4.15,
-   "pinn_dec": 1.971
+   "pinn_dec": 1.952
   },
   {
    "kind": "spread",
@@ -7910,8 +7993,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.855,
-     "b": 1.98
+     "a": 1.909,
+     "b": 1.926
     }
    ],
    "model_prob": 0.645,
@@ -7919,118 +8002,30 @@
    "model_edge_txt": "+4.1 pts \u00b7 GOOD",
    "cheat_side": "home",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "Air Force -3.5 -117 / Denver +3.5 -102",
-   "fair_prob": 0.5163,
+   "pinnacle_line": "Air Force -3.5 -110 / Denver +3.5 -108",
+   "fair_prob": 0.5022,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5163,
-    0.5174
+    0.5022,
+    0.5024
    ],
    "devig_all": {
-    "multiplicative": 0.5163,
-    "additive": 0.517,
-    "power": 0.5174
+    "multiplicative": 0.5022,
+    "additive": 0.5023,
+    "power": 0.5024
    },
-   "ev_pct": -4.23,
+   "ev_pct": -6.84,
    "min_ev": 1.59,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.94,
-   "trusted_prob": 0.5209,
+   "kelly_pct": -8.0,
+   "trusted_prob": 0.5096,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.67,
-   "pinn_dec": 1.855
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-01",
-   "player": "Pitt @ Missouri",
-   "pkey": "401909710",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Missouri -7.5",
-   "line": -7.5,
-   "side": "home",
-   "team": "Missouri",
-   "opp": "Pitt",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/206778033028590",
-   "game_id": "401909710",
-   "kickoff": "2026-12-01T19:00:00-05:00",
-   "home": "Missouri",
-   "away": "Pitt",
-   "dec": 1.943,
-   "american": -106,
-   "game_model": {
-    "game_id": "401909710",
-    "home": "Missouri",
-    "away": "Pitt",
-    "kickoff": "2026-12-01T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 81.4,
-    "proj_away": 70.1,
-    "proj_margin": 11.3,
-    "proj_total": 151.4,
-    "home_win_prob": 0.848,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.087,
-    "home_em": 20.4,
-    "away_em": 15.9,
-    "home_t": 68.4,
-    "away_t": 69.5,
-    "league_avg": 108.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.917,
-     "b": 1.901
-    },
-    {
-     "book": "fanduel",
-     "a": 1.943,
-     "b": 1.877
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.952,
-     "b": 1.901
-    }
-   ],
-   "model_prob": 0.635,
-   "model_edge": 3.8,
-   "model_edge_txt": "+3.8 pts \u00b7 GOOD",
-   "cheat_side": "home",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Missouri -7.5 -105 / Pitt +7.5 -111",
-   "fair_prob": 0.493,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.493,
-    0.4934
-   ],
-   "devig_all": {
-    "multiplicative": 0.4934,
-    "additive": 0.4931,
-    "power": 0.493
-   },
-   "ev_pct": -4.21,
-   "min_ev": 1.87,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.46,
-   "trusted_prob": 0.4973,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.29,
-   "pinn_dec": 1.952
+   "pinn_dec": 1.909
   },
   {
    "kind": "spread",
@@ -8567,14 +8562,14 @@
    "side": "away",
    "team": "UAlbany",
    "opp": "Penn State",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/203647042071210",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/178150717317846",
    "game_id": "401917178",
    "kickoff": "2026-12-01T19:00:00-05:00",
    "home": "Penn State",
    "away": "UAlbany",
-   "dec": 1.909,
-   "american": -110,
+   "dec": 1.885,
+   "american": -113,
    "game_model": {
     "game_id": "401917178",
     "home": "Penn State",
@@ -8603,14 +8598,9 @@
      "b": 1.885
     },
     {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
      "book": "pinnacle",
-     "a": 2.07,
-     "b": 1.787
+     "a": 2.14,
+     "b": 1.735
     }
    ],
    "model_prob": 0.583,
@@ -8618,30 +8608,30 @@
    "model_edge_txt": "+2.3 pts \u00b7 LEAN",
    "cheat_side": "away",
    "cbb_tier": "LEAN",
-   "pinnacle_line": "Penn State -19.5 107 / UAlbany +19.5 -127",
-   "fair_prob": 0.5367,
+   "pinnacle_line": "Penn State -19.5 114 / UAlbany +19.5 -136",
+   "fair_prob": 0.5523,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5367,
-    0.539
+    0.5523,
+    0.5557
    ],
    "devig_all": {
-    "multiplicative": 0.5367,
-    "additive": 0.5383,
-    "power": 0.539
+    "multiplicative": 0.5523,
+    "additive": 0.5545,
+    "power": 0.5557
    },
-   "ev_pct": 2.45,
-   "min_ev": 1.76,
-   "units": 0.539815454192555,
-   "base_units": 0.539815454192555,
-   "kelly_pct": 2.7,
-   "trusted_prob": 0.5341,
+   "ev_pct": 4.1,
+   "min_ev": 1.69,
+   "units": 0.9266994714780402,
+   "base_units": 0.9266994714780402,
+   "kelly_pct": 4.63,
+   "trusted_prob": 0.5479,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.3,
-   "pinn_dec": 1.787
+   "second_ev": null,
+   "pinn_dec": 1.735
   },
   {
    "kind": "spread",
@@ -8988,8 +8978,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0.5,
-  "combined": 0.5
+  "ev": 0.75,
+  "combined": 0.75
  },
- "odds_as_of": "2026-12-01T12:25:44-05:00"
+ "odds_as_of": "2026-12-01T12:36:15-05:00"
 }
