@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-02T14:42:09-05:00",
+ "generated_at": "2026-12-02T14:52:42-05:00",
  "season": 2027,
  "week": "2026-12-02",
  "day": "2026-12-02",
  "next_kickoff": "2026-12-02T18:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 355,
+  "book_game_lines": 350,
   "book_unmatched": 1,
   "book_unmatched_games": [
    "MD Eastern Shore @ Stony Brook"
@@ -2309,8 +2309,222 @@
    "league_avg": 108.0
   }
  ],
- "combined": [],
- "ev": [],
+ "combined": [
+  {
+   "kind": "spread",
+   "week": "2026-12-02",
+   "player": "Coastal @ Queens",
+   "pkey": "401922233",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Coastal +5.5",
+   "line": -5.5,
+   "side": "away",
+   "team": "Coastal",
+   "opp": "Queens",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/104318456223985",
+   "game_id": "401922233",
+   "kickoff": "2026-12-02T19:00:00-05:00",
+   "home": "Queens",
+   "away": "Coastal",
+   "dec": 1.893,
+   "american": -112,
+   "game_model": {
+    "game_id": "401922233",
+    "home": "Queens",
+    "away": "Coastal",
+    "kickoff": "2026-12-02T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.8,
+    "proj_away": 84.3,
+    "proj_margin": -6.5,
+    "proj_total": 162.1,
+    "home_win_prob": 0.278,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": -1.238,
+    "home_em": -4.6,
+    "away_em": -7.2,
+    "home_t": 70.6,
+    "away_t": 69.2,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.08,
+     "b": 1.781
+    }
+   ],
+   "model_prob": 0.862,
+   "model_edge": 12.0,
+   "model_edge_txt": "+12.0 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Queens -5.5 108 / Coastal +5.5 -128",
+   "fair_prob": 0.5387,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5387,
+    0.5412
+   ],
+   "devig_all": {
+    "multiplicative": 0.5387,
+    "additive": 0.5404,
+    "power": 0.5412
+   },
+   "ev_pct": 1.98,
+   "min_ev": 1.71,
+   "units": 0.25,
+   "base_units": 0.4434038028662868,
+   "kelly_pct": 2.22,
+   "trusted_prob": 0.5366,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.781,
+   "sizing": {
+    "base": 0.44,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.21
+   },
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 90,
+    "days": 4,
+    "ev_vs_close": -0.29,
+    "roi_pct": -26.0
+   },
+   "exp_profit_units": 0.005
+  }
+ ],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-02",
+   "player": "Coastal @ Queens",
+   "pkey": "401922233",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Coastal +5.5",
+   "line": -5.5,
+   "side": "away",
+   "team": "Coastal",
+   "opp": "Queens",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/104318456223985",
+   "game_id": "401922233",
+   "kickoff": "2026-12-02T19:00:00-05:00",
+   "home": "Queens",
+   "away": "Coastal",
+   "dec": 1.893,
+   "american": -112,
+   "game_model": {
+    "game_id": "401922233",
+    "home": "Queens",
+    "away": "Coastal",
+    "kickoff": "2026-12-02T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.8,
+    "proj_away": 84.3,
+    "proj_margin": -6.5,
+    "proj_total": 162.1,
+    "home_win_prob": 0.278,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": -1.238,
+    "home_em": -4.6,
+    "away_em": -7.2,
+    "home_t": 70.6,
+    "away_t": 69.2,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.08,
+     "b": 1.781
+    }
+   ],
+   "model_prob": 0.862,
+   "model_edge": 12.0,
+   "model_edge_txt": "+12.0 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Queens -5.5 108 / Coastal +5.5 -128",
+   "fair_prob": 0.5387,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5387,
+    0.5412
+   ],
+   "devig_all": {
+    "multiplicative": 0.5387,
+    "additive": 0.5404,
+    "power": 0.5412
+   },
+   "ev_pct": 1.98,
+   "min_ev": 1.71,
+   "units": 0.25,
+   "base_units": 0.4434038028662868,
+   "kelly_pct": 2.22,
+   "trusted_prob": 0.5366,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.781,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 90,
+    "days": 4,
+    "ev_vs_close": -0.29,
+    "roi_pct": -26.0
+   },
+   "sizing": {
+    "base": 0.44,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.21
+   },
+   "exp_profit_units": 0.005
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -2678,8 +2892,8 @@
    "kickoff": "2026-12-02T19:00:00-05:00",
    "home": "Queens",
    "away": "Coastal",
-   "dec": 2.76,
-   "american": 176,
+   "dec": 2.84,
+   "american": 184,
    "game_model": {
     "game_id": "401922233",
     "home": "Queens",
@@ -2709,8 +2923,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.465,
-     "b": 2.76
+     "a": 1.455,
+     "b": 2.84
     },
     {
      "book": "pinnacle",
@@ -2719,8 +2933,8 @@
     }
    ],
    "model_prob": 0.722,
-   "model_edge": 37.53,
-   "model_edge_txt": "+37.5%",
+   "model_edge": 38.32,
+   "model_edge_txt": "+38.3%",
    "cheat_side": "away",
    "pinnacle_line": "Queens -204 / Coastal +172",
    "fair_prob": 0.3454,
@@ -2735,16 +2949,16 @@
     "additive": 0.3483,
     "power": 0.3454
    },
-   "ev_pct": -4.68,
-   "min_ev": 5.02,
+   "ev_pct": -1.91,
+   "min_ev": 5.18,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.66,
-   "trusted_prob": 0.3488,
+   "kelly_pct": -1.04,
+   "trusted_prob": 0.3467,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -4.5,
+   "second_ev": -1.73,
    "pinn_dec": 2.72
   },
   {
@@ -3359,6 +3573,93 @@
   {
    "kind": "ml",
    "week": "2026-12-02",
+   "player": "Toledo @ Ohio",
+   "pkey": "401911038",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Ohio Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Ohio",
+   "opp": "Toledo",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/169367670054514",
+   "game_id": "401911038",
+   "kickoff": "2026-12-02T19:00:00-05:00",
+   "home": "Ohio",
+   "away": "Toledo",
+   "dec": 1.758,
+   "american": -132,
+   "game_model": {
+    "game_id": "401911038",
+    "home": "Ohio",
+    "away": "Toledo",
+    "kickoff": "2026-12-02T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 83.0,
+    "proj_away": 72.9,
+    "proj_margin": 10.1,
+    "proj_total": 155.9,
+    "home_win_prob": 0.821,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": 0.93,
+    "home_em": -2.9,
+    "away_em": -1.8,
+    "home_t": 70.2,
+    "away_t": 70.0,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.704,
+     "b": 2.2
+    },
+    {
+     "book": "fanduel",
+     "a": 1.758,
+     "b": 2.1
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.735,
+     "b": 2.16
+    }
+   ],
+   "model_prob": 0.821,
+   "model_edge": 27.67,
+   "model_edge_txt": "+27.7%",
+   "cheat_side": "home",
+   "pinnacle_line": "Ohio -136 / Toledo +116",
+   "fair_prob": 0.5546,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5546,
+    0.5578
+   ],
+   "devig_all": {
+    "multiplicative": 0.5546,
+    "additive": 0.5567,
+    "power": 0.5578
+   },
+   "ev_pct": -2.51,
+   "min_ev": 1.29,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.31,
+   "trusted_prob": 0.5574,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -0.93,
+   "pinn_dec": 1.735
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-02",
    "player": "GA Southern @ SC Upstate",
    "pkey": "401921032",
    "stat": "ml",
@@ -3442,93 +3743,6 @@
    "tier": "single",
    "second_ev": -3.13,
    "pinn_dec": 2.44
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
-   "player": "Toledo @ Ohio",
-   "pkey": "401911038",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Ohio Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Ohio",
-   "opp": "Toledo",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/169367670054514",
-   "game_id": "401911038",
-   "kickoff": "2026-12-02T19:00:00-05:00",
-   "home": "Ohio",
-   "away": "Toledo",
-   "dec": 1.725,
-   "american": -138,
-   "game_model": {
-    "game_id": "401911038",
-    "home": "Ohio",
-    "away": "Toledo",
-    "kickoff": "2026-12-02T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 83.0,
-    "proj_away": 72.9,
-    "proj_margin": 10.1,
-    "proj_total": 155.9,
-    "home_win_prob": 0.821,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 0.93,
-    "home_em": -2.9,
-    "away_em": -1.8,
-    "home_t": 70.2,
-    "away_t": 70.0,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.704,
-     "b": 2.2
-    },
-    {
-     "book": "fanduel",
-     "a": 1.725,
-     "b": 2.16
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.735,
-     "b": 2.16
-    }
-   ],
-   "model_prob": 0.821,
-   "model_edge": 26.5,
-   "model_edge_txt": "+26.5%",
-   "cheat_side": "home",
-   "pinnacle_line": "Ohio -136 / Toledo +116",
-   "fair_prob": 0.5546,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5546,
-    0.5578
-   ],
-   "devig_all": {
-    "multiplicative": 0.5546,
-    "additive": 0.5567,
-    "power": 0.5578
-   },
-   "ev_pct": -4.34,
-   "min_ev": 1.18,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.98,
-   "trusted_prob": 0.5596,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.79,
-   "pinn_dec": 1.735
   },
   {
    "kind": "ml",
@@ -3881,93 +4095,6 @@
   {
    "kind": "ml",
    "week": "2026-12-02",
-   "player": "California @ Utah",
-   "pkey": "401918058",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "California Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "California",
-   "opp": "Utah",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/106266220708989",
-   "game_id": "401918058",
-   "kickoff": "2026-12-02T21:00:00-05:00",
-   "home": "Utah",
-   "away": "California",
-   "dec": 1.98,
-   "american": -102,
-   "game_model": {
-    "game_id": "401918058",
-    "home": "Utah",
-    "away": "California",
-    "kickoff": "2026-12-02T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 66.0,
-    "proj_away": 71.2,
-    "proj_margin": -5.2,
-    "proj_total": 137.2,
-    "home_win_prob": 0.318,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": -1.069,
-    "home_em": 1.2,
-    "away_em": 11.7,
-    "home_t": 66.1,
-    "away_t": 68.2,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.87,
-     "b": 1.952
-    },
-    {
-     "book": "fanduel",
-     "a": 1.847,
-     "b": 1.98
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.926,
-     "b": 1.926
-    }
-   ],
-   "model_prob": 0.682,
-   "model_edge": 19.94,
-   "model_edge_txt": "+19.9%",
-   "cheat_side": "away",
-   "pinnacle_line": "Utah -108 / California -108",
-   "fair_prob": 0.5,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5,
-    0.5
-   ],
-   "devig_all": {
-    "multiplicative": 0.5,
-    "additive": 0.5,
-    "power": 0.5
-   },
-   "ev_pct": -1.0,
-   "min_ev": 1.99,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -1.02,
-   "trusted_prob": 0.501,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.27,
-   "pinn_dec": 1.926
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
    "player": "Holy Cross @ Northeastern",
    "pkey": "401920748",
    "stat": "ml",
@@ -4051,6 +4178,93 @@
    "tier": "single",
    "second_ev": -24.05,
    "pinn_dec": 9.05
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-02",
+   "player": "California @ Utah",
+   "pkey": "401918058",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "California Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "California",
+   "opp": "Utah",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/104595452699376",
+   "game_id": "401918058",
+   "kickoff": "2026-12-02T21:00:00-05:00",
+   "home": "Utah",
+   "away": "California",
+   "dec": 1.952,
+   "american": -105,
+   "game_model": {
+    "game_id": "401918058",
+    "home": "Utah",
+    "away": "California",
+    "kickoff": "2026-12-02T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 66.0,
+    "proj_away": 71.2,
+    "proj_margin": -5.2,
+    "proj_total": 137.2,
+    "home_win_prob": 0.318,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": -1.069,
+    "home_em": 1.2,
+    "away_em": 11.7,
+    "home_t": 66.1,
+    "away_t": 68.2,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
+     "book": "fanduel",
+     "a": 1.901,
+     "b": 1.926
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.926,
+     "b": 1.926
+    }
+   ],
+   "model_prob": 0.682,
+   "model_edge": 19.27,
+   "model_edge_txt": "+19.3%",
+   "cheat_side": "away",
+   "pinnacle_line": "Utah -108 / California -108",
+   "fair_prob": 0.5,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5,
+    0.5
+   ],
+   "devig_all": {
+    "multiplicative": 0.5,
+    "additive": 0.5,
+    "power": 0.5
+   },
+   "ev_pct": -2.4,
+   "min_ev": 1.9,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -2.52,
+   "trusted_prob": 0.5025,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.08,
+   "pinn_dec": 1.926
   },
   {
    "kind": "ml",
@@ -4615,14 +4829,14 @@
    "side": "away",
    "team": "UNLV",
    "opp": "San Francisco",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/185549632517897",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/121691122847634",
    "game_id": "401921066",
    "kickoff": "2026-12-02T22:00:00-05:00",
    "home": "San Francisco",
    "away": "UNLV",
-   "dec": 1.962,
-   "american": -104,
+   "dec": 1.952,
+   "american": -105,
    "game_model": {
     "game_id": "401921066",
     "home": "San Francisco",
@@ -4652,8 +4866,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.87,
-     "b": 1.962
+     "a": 1.909,
+     "b": 1.909
     },
     {
      "book": "pinnacle",
@@ -4662,8 +4876,8 @@
     }
    ],
    "model_prob": 0.626,
-   "model_edge": 13.8,
-   "model_edge_txt": "+13.8%",
+   "model_edge": 13.67,
+   "model_edge_txt": "+13.7%",
    "cheat_side": "away",
    "pinnacle_line": "San Francisco -112 / UNLV -104",
    "fair_prob": 0.4905,
@@ -4678,16 +4892,16 @@
     "additive": 0.4907,
     "power": 0.4905
    },
-   "ev_pct": -3.76,
-   "min_ev": 1.93,
+   "ev_pct": -4.25,
+   "min_ev": 1.9,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.9,
-   "trusted_prob": 0.4944,
+   "kelly_pct": -4.46,
+   "trusted_prob": 0.4949,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -4.15,
+   "second_ev": -2.4,
    "pinn_dec": 1.962
   },
   {
@@ -4838,93 +5052,6 @@
   {
    "kind": "ml",
    "week": "2026-12-02",
-   "player": "Vanderbilt @ Notre Dame",
-   "pkey": "401921647",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Vanderbilt Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Vanderbilt",
-   "opp": "Notre Dame",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/17396477552026",
-   "game_id": "401921647",
-   "kickoff": "2026-12-02T19:15:00-05:00",
-   "home": "Notre Dame",
-   "away": "Vanderbilt",
-   "dec": 1.455,
-   "american": -220,
-   "game_model": {
-    "game_id": "401921647",
-    "home": "Notre Dame",
-    "away": "Vanderbilt",
-    "kickoff": "2026-12-02T19:15:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 71.5,
-    "proj_away": 80.5,
-    "proj_margin": -9.0,
-    "proj_total": 152.0,
-    "home_win_prob": 0.207,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": -1.565,
-    "home_em": 15.4,
-    "away_em": 25.8,
-    "home_t": 68.3,
-    "away_t": 69.3,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 2.9,
-     "b": 1.435
-    },
-    {
-     "book": "fanduel",
-     "a": 2.84,
-     "b": 1.455
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.88,
-     "b": 1.446
-    }
-   ],
-   "model_prob": 0.793,
-   "model_edge": 13.18,
-   "model_edge_txt": "+13.2%",
-   "cheat_side": "away",
-   "pinnacle_line": "Notre Dame +188 / Vanderbilt -224",
-   "fair_prob": 0.6657,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6657,
-    0.6755
-   ],
-   "devig_all": {
-    "multiplicative": 0.6657,
-    "additive": 0.6722,
-    "power": 0.6755
-   },
-   "ev_pct": -3.13,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -6.89,
-   "trusted_prob": 0.6701,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.66,
-   "pinn_dec": 1.446
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
    "player": "UNC Asheville @ Lipscomb",
    "pkey": "401920710",
    "stat": "ml",
@@ -5008,6 +5135,93 @@
    "tier": "single",
    "second_ev": -5.04,
    "pinn_dec": 3.81
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-02",
+   "player": "Vanderbilt @ Notre Dame",
+   "pkey": "401921647",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Vanderbilt Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Vanderbilt",
+   "opp": "Notre Dame",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/216095354034160",
+   "game_id": "401921647",
+   "kickoff": "2026-12-02T19:15:00-05:00",
+   "home": "Notre Dame",
+   "away": "Vanderbilt",
+   "dec": 1.444,
+   "american": -225,
+   "game_model": {
+    "game_id": "401921647",
+    "home": "Notre Dame",
+    "away": "Vanderbilt",
+    "kickoff": "2026-12-02T19:15:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 71.5,
+    "proj_away": 80.5,
+    "proj_margin": -9.0,
+    "proj_total": 152.0,
+    "home_win_prob": 0.207,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": -1.565,
+    "home_em": 15.4,
+    "away_em": 25.8,
+    "home_t": 68.3,
+    "away_t": 69.3,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 2.85,
+     "b": 1.444
+    },
+    {
+     "book": "fanduel",
+     "a": 2.88,
+     "b": 1.444
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.88,
+     "b": 1.446
+    }
+   ],
+   "model_prob": 0.793,
+   "model_edge": 12.93,
+   "model_edge_txt": "+12.9%",
+   "cheat_side": "away",
+   "pinnacle_line": "Notre Dame +188 / Vanderbilt -224",
+   "fair_prob": 0.6657,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.6657,
+    0.6755
+   ],
+   "devig_all": {
+    "multiplicative": 0.6657,
+    "additive": 0.6722,
+    "power": 0.6755
+   },
+   "ev_pct": -3.87,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -8.71,
+   "trusted_prob": 0.6711,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.82,
+   "pinn_dec": 1.446
   },
   {
    "kind": "ml",
@@ -5153,6 +5367,89 @@
    "model_edge": 12.05,
    "model_edge_txt": "+12.1%",
    "cheat_side": "away"
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-02",
+   "player": "Coastal @ Queens",
+   "pkey": "401922233",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Coastal +5.5",
+   "line": -5.5,
+   "side": "away",
+   "team": "Coastal",
+   "opp": "Queens",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/104318456223985",
+   "game_id": "401922233",
+   "kickoff": "2026-12-02T19:00:00-05:00",
+   "home": "Queens",
+   "away": "Coastal",
+   "dec": 1.893,
+   "american": -112,
+   "game_model": {
+    "game_id": "401922233",
+    "home": "Queens",
+    "away": "Coastal",
+    "kickoff": "2026-12-02T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.8,
+    "proj_away": 84.3,
+    "proj_margin": -6.5,
+    "proj_total": 162.1,
+    "home_win_prob": 0.278,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": -1.238,
+    "home_em": -4.6,
+    "away_em": -7.2,
+    "home_t": 70.6,
+    "away_t": 69.2,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.08,
+     "b": 1.781
+    }
+   ],
+   "model_prob": 0.862,
+   "model_edge": 12.0,
+   "model_edge_txt": "+12.0 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Queens -5.5 108 / Coastal +5.5 -128",
+   "fair_prob": 0.5387,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5387,
+    0.5412
+   ],
+   "devig_all": {
+    "multiplicative": 0.5387,
+    "additive": 0.5404,
+    "power": 0.5412
+   },
+   "ev_pct": 1.98,
+   "min_ev": 1.71,
+   "units": 0.4434038028662868,
+   "base_units": 0.4434038028662868,
+   "kelly_pct": 2.22,
+   "trusted_prob": 0.5366,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.781
   },
   {
    "kind": "spread",
@@ -5378,6 +5675,11 @@
      "b": 3.0
     },
     {
+     "book": "fanduel",
+     "a": 1.444,
+     "b": 2.88
+    },
+    {
      "book": "pinnacle",
      "a": 1.429,
      "b": 2.95
@@ -5409,7 +5711,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -2.81,
    "pinn_dec": 2.95
   },
   {
@@ -5499,94 +5801,6 @@
    "tier": "single",
    "second_ev": -1.9,
    "pinn_dec": 1.935
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-02",
-   "player": "Coastal @ Queens",
-   "pkey": "401922233",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Coastal +4.5",
-   "line": -4.5,
-   "side": "away",
-   "team": "Coastal",
-   "opp": "Queens",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/104318456223985",
-   "game_id": "401922233",
-   "kickoff": "2026-12-02T19:00:00-05:00",
-   "home": "Queens",
-   "away": "Coastal",
-   "dec": 1.98,
-   "american": -102,
-   "game_model": {
-    "game_id": "401922233",
-    "home": "Queens",
-    "away": "Coastal",
-    "kickoff": "2026-12-02T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.8,
-    "proj_away": 84.3,
-    "proj_margin": -6.5,
-    "proj_total": 162.1,
-    "home_win_prob": 0.278,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": -1.238,
-    "home_em": -4.6,
-    "away_em": -7.2,
-    "home_t": 70.6,
-    "away_t": 69.2,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.877,
-     "b": 1.943
-    },
-    {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.893,
-     "b": 1.962
-    }
-   ],
-   "model_prob": 0.841,
-   "model_edge": 11.0,
-   "model_edge_txt": "+11.0 pts \u00b7 STRONG",
-   "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Queens -4.5 -112 / Coastal +4.5 -104",
-   "fair_prob": 0.4905,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4905,
-    0.4911
-   ],
-   "devig_all": {
-    "multiplicative": 0.4911,
-    "additive": 0.4907,
-    "power": 0.4905
-   },
-   "ev_pct": -2.87,
-   "min_ev": 1.99,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -2.93,
-   "trusted_prob": 0.4934,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.83,
-   "pinn_dec": 1.962
   },
   {
    "kind": "ml",
@@ -6462,6 +6676,89 @@
    "pinn_dec": 1.862
   },
   {
+   "kind": "spread",
+   "week": "2026-12-02",
+   "player": "Toledo @ Ohio",
+   "pkey": "401911038",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Ohio -1.5",
+   "line": -1.5,
+   "side": "home",
+   "team": "Ohio",
+   "opp": "Toledo",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/114517551894705",
+   "game_id": "401911038",
+   "kickoff": "2026-12-02T19:00:00-05:00",
+   "home": "Ohio",
+   "away": "Toledo",
+   "dec": 1.833,
+   "american": -120,
+   "game_model": {
+    "game_id": "401911038",
+    "home": "Ohio",
+    "away": "Toledo",
+    "kickoff": "2026-12-02T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 83.0,
+    "proj_away": 72.9,
+    "proj_margin": 10.1,
+    "proj_total": 155.9,
+    "home_win_prob": 0.821,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": 0.93,
+    "home_em": -2.9,
+    "away_em": -1.8,
+    "home_t": 70.2,
+    "away_t": 70.0,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.833,
+     "b": 1.98
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.769,
+     "b": 2.09
+    }
+   ],
+   "model_prob": 0.783,
+   "model_edge": 8.6,
+   "model_edge_txt": "+8.6 pts \u00b7 STRONG",
+   "cheat_side": "home",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Ohio -1.5 -130 / Toledo +1.5 109",
+   "fair_prob": 0.5416,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5416,
+    0.5443
+   ],
+   "devig_all": {
+    "multiplicative": 0.5416,
+    "additive": 0.5434,
+    "power": 0.5443
+   },
+   "ev_pct": -0.73,
+   "min_ev": 1.52,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -0.87,
+   "trusted_prob": 0.5424,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.769
+  },
+  {
    "kind": "ml",
    "week": "2026-12-02",
    "player": "UMass @ E Michigan",
@@ -6547,64 +6844,6 @@
    "tier": "single",
    "second_ev": -1.08,
    "pinn_dec": 1.752
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
-   "player": "Charleston @ Charlotte",
-   "pkey": "401925822",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Charleston Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Charleston",
-   "opp": "Charlotte",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/175024260504112",
-   "game_id": "401925822",
-   "kickoff": "2026-12-02T20:00:00-05:00",
-   "home": "Charlotte",
-   "away": "Charleston",
-   "dec": 2.8,
-   "american": 180,
-   "game_model": {
-    "game_id": "401925822",
-    "home": "Charlotte",
-    "away": "Charleston",
-    "kickoff": "2026-12-02T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 78.6,
-    "proj_away": 76.6,
-    "proj_margin": 2.0,
-    "proj_total": 155.3,
-    "home_win_prob": 0.573,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": -0.127,
-    "home_em": 8.0,
-    "away_em": 1.7,
-    "home_t": 66.1,
-    "away_t": 71.7,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.459,
-     "b": 2.8
-    },
-    {
-     "book": "fanduel",
-     "a": 1.465,
-     "b": 2.76
-    }
-   ],
-   "model_prob": 0.427,
-   "model_edge": 8.44,
-   "model_edge_txt": "+8.4%",
-   "cheat_side": "away"
   },
   {
    "kind": "spread",
@@ -6777,92 +7016,57 @@
    "pinn_dec": 1.172
   },
   {
-   "kind": "spread",
+   "kind": "ml",
    "week": "2026-12-02",
-   "player": "Toledo @ Ohio",
-   "pkey": "401911038",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Ohio -2.5",
-   "line": -2.5,
-   "side": "home",
-   "team": "Ohio",
-   "opp": "Toledo",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/162559288121604",
-   "game_id": "401911038",
-   "kickoff": "2026-12-02T19:00:00-05:00",
-   "home": "Ohio",
-   "away": "Toledo",
-   "dec": 1.917,
-   "american": -109,
+   "player": "Charleston @ Charlotte",
+   "pkey": "401925822",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Charleston Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Charleston",
+   "opp": "Charlotte",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/195098961664149",
+   "game_id": "401925822",
+   "kickoff": "2026-12-02T20:00:00-05:00",
+   "home": "Charlotte",
+   "away": "Charleston",
+   "dec": 2.76,
+   "american": 176,
    "game_model": {
-    "game_id": "401911038",
-    "home": "Ohio",
-    "away": "Toledo",
-    "kickoff": "2026-12-02T19:00:00-05:00",
+    "game_id": "401925822",
+    "home": "Charlotte",
+    "away": "Charleston",
+    "kickoff": "2026-12-02T20:00:00-05:00",
     "neutral": false,
     "non_d1": null,
-    "proj_home": 83.0,
-    "proj_away": 72.9,
-    "proj_margin": 10.1,
-    "proj_total": 155.9,
-    "home_win_prob": 0.821,
+    "proj_home": 78.6,
+    "proj_away": 76.6,
+    "proj_margin": 2.0,
+    "proj_total": 155.3,
+    "home_win_prob": 0.573,
     "model": "FULL",
     "slope": 7.67,
-    "matchup_x": 0.93,
-    "home_em": -2.9,
-    "away_em": -1.8,
-    "home_t": 70.2,
-    "away_t": 70.0,
+    "matchup_x": -0.127,
+    "home_em": 8.0,
+    "away_em": 1.7,
+    "home_t": 66.1,
+    "away_t": 71.7,
     "league_avg": 108.0
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.917,
-     "b": 1.901
-    },
-    {
      "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.943,
-     "b": 1.909
+     "a": 1.465,
+     "b": 2.76
     }
    ],
-   "model_prob": 0.755,
-   "model_edge": 7.6,
-   "model_edge_txt": "+7.6 pts \u00b7 STRONG",
-   "cheat_side": "home",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Ohio -2.5 -106 / Toledo +2.5 -110",
-   "fair_prob": 0.4953,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4953,
-    0.4956
-   ],
-   "devig_all": {
-    "multiplicative": 0.4956,
-    "additive": 0.4954,
-    "power": 0.4953
-   },
-   "ev_pct": -5.04,
-   "min_ev": 1.79,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.5,
-   "trusted_prob": 0.5006,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -4.15,
-   "pinn_dec": 1.943
+   "model_prob": 0.427,
+   "model_edge": 8.03,
+   "model_edge_txt": "+8.0%",
+   "cheat_side": "away"
   },
   {
    "kind": "total",
@@ -7482,14 +7686,14 @@
    "side": "away",
    "team": "California",
    "opp": "Utah",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/221772415437608",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/41158848895309",
    "game_id": "401918058",
    "kickoff": "2026-12-02T21:00:00-05:00",
    "home": "Utah",
    "away": "California",
-   "dec": 1.877,
-   "american": -114,
+   "dec": 1.847,
+   "american": -118,
    "game_model": {
     "game_id": "401918058",
     "home": "Utah",
@@ -7519,8 +7723,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.943,
-     "b": 1.877
+     "a": 1.98,
+     "b": 1.833
     },
     {
      "book": "pinnacle",
@@ -7546,16 +7750,16 @@
     "additive": 0.5284,
     "power": 0.529
    },
-   "ev_pct": -1.03,
-   "min_ev": 1.66,
+   "ev_pct": -2.61,
+   "min_ev": 1.57,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -1.18,
-   "trusted_prob": 0.5284,
+   "kelly_pct": -3.08,
+   "trusted_prob": 0.5301,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.89,
+   "second_ev": -4.09,
    "pinn_dec": 1.82
   },
   {
@@ -8740,64 +8944,6 @@
   {
    "kind": "ml",
    "week": "2026-12-02",
-   "player": "Illinois St @ E Illinois",
-   "pkey": "401926070",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Illinois St Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Illinois St",
-   "opp": "E Illinois",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/120282218329594",
-   "game_id": "401926070",
-   "kickoff": "2026-12-02T20:00:00-05:00",
-   "home": "E Illinois",
-   "away": "Illinois St",
-   "dec": 1.042,
-   "american": -2381,
-   "game_model": {
-    "game_id": "401926070",
-    "home": "E Illinois",
-    "away": "Illinois St",
-    "kickoff": "2026-12-02T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 61.7,
-    "proj_away": 83.6,
-    "proj_margin": -21.9,
-    "proj_total": 145.3,
-    "home_win_prob": 0.023,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": -3.245,
-    "home_em": -18.3,
-    "away_em": 8.4,
-    "home_t": 66.7,
-    "away_t": 66.0,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 13.0,
-     "b": 1.042
-    },
-    {
-     "book": "fanduel",
-     "a": 13.8,
-     "b": 1.033
-    }
-   ],
-   "model_prob": 0.977,
-   "model_edge": 5.12,
-   "model_edge_txt": "+5.1%",
-   "cheat_side": "away"
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
    "player": "Presbyterian @ Butler",
    "pkey": "401902283",
    "stat": "ml",
@@ -8990,8 +9136,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.952,
-     "b": 1.87
+     "a": 2.02,
+     "b": 1.806
     },
     {
      "book": "pinnacle",
@@ -9026,7 +9172,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -4.14,
+   "second_ev": -0.9,
    "pinn_dec": 1.862
   },
   {
@@ -10117,89 +10263,6 @@
   {
    "kind": "spread",
    "week": "2026-12-02",
-   "player": "AR-Pine Bluff @ Saint Louis",
-   "pkey": "401911256",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "AR-Pine Bluff +44.5",
-   "line": -44.5,
-   "side": "away",
-   "team": "AR-Pine Bluff",
-   "opp": "Saint Louis",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/3576010925117",
-   "game_id": "401911256",
-   "kickoff": "2026-12-02T20:00:00-05:00",
-   "home": "Saint Louis",
-   "away": "AR-Pine Bluff",
-   "dec": 1.862,
-   "american": -116,
-   "game_model": {
-    "game_id": "401911256",
-    "home": "Saint Louis",
-    "away": "AR-Pine Bluff",
-    "kickoff": "2026-12-02T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 102.1,
-    "proj_away": 60.1,
-    "proj_margin": 42.0,
-    "proj_total": 162.1,
-    "home_win_prob": 1.0,
-    "model": "BASE",
-    "slope": 11.18,
-    "matchup_x": 3.485,
-    "home_em": 13.2,
-    "away_em": -30.5,
-    "home_t": 71.8,
-    "away_t": 72.1,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.962,
-     "b": 1.862
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.855
-    }
-   ],
-   "model_prob": 0.59,
-   "model_edge": 2.5,
-   "model_edge_txt": "+2.5 pts \u00b7 LEAN",
-   "cheat_side": "away",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Saint Louis -44.5 -102 / AR-Pine Bluff +44.5 -117",
-   "fair_prob": 0.5163,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5163,
-    0.5174
-   ],
-   "devig_all": {
-    "multiplicative": 0.5163,
-    "additive": 0.517,
-    "power": 0.5174
-   },
-   "ev_pct": -3.87,
-   "min_ev": 1.62,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.48,
-   "trusted_prob": 0.5204,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.855
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-02",
    "player": "Charleston @ Charlotte",
    "pkey": "401925822",
    "stat": "spread",
@@ -10239,11 +10302,6 @@
     "league_avg": 108.0
    },
    "books": [
-    {
-     "book": "draftkings",
-     "a": 1.893,
-     "b": 1.926
-    },
     {
      "book": "fanduel",
      "a": 1.833,
@@ -10782,6 +10840,89 @@
   {
    "kind": "spread",
    "week": "2026-12-02",
+   "player": "AR-Pine Bluff @ Saint Louis",
+   "pkey": "401911256",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "AR-Pine Bluff +43.5",
+   "line": -43.5,
+   "side": "away",
+   "team": "AR-Pine Bluff",
+   "opp": "Saint Louis",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/222931413588631",
+   "game_id": "401911256",
+   "kickoff": "2026-12-02T20:00:00-05:00",
+   "home": "Saint Louis",
+   "away": "AR-Pine Bluff",
+   "dec": 1.962,
+   "american": -104,
+   "game_model": {
+    "game_id": "401911256",
+    "home": "Saint Louis",
+    "away": "AR-Pine Bluff",
+    "kickoff": "2026-12-02T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 102.1,
+    "proj_away": 60.1,
+    "proj_margin": 42.0,
+    "proj_total": 162.1,
+    "home_win_prob": 1.0,
+    "model": "BASE",
+    "slope": 11.18,
+    "matchup_x": 3.485,
+    "home_em": 13.2,
+    "away_em": -30.5,
+    "home_t": 71.8,
+    "away_t": 72.1,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.847,
+     "b": 1.962
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.813,
+     "b": 2.03
+    }
+   ],
+   "model_prob": 0.554,
+   "model_edge": 1.5,
+   "model_edge_txt": "+1.5 pts \u00b7 LEAN",
+   "cheat_side": "away",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Saint Louis -43.5 -123 / AR-Pine Bluff +43.5 103",
+   "fair_prob": 0.4699,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.4699,
+    0.4718
+   ],
+   "devig_all": {
+    "multiplicative": 0.4718,
+    "additive": 0.4705,
+    "power": 0.4699
+   },
+   "ev_pct": -7.81,
+   "min_ev": 1.93,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -8.12,
+   "trusted_prob": 0.4778,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 2.03
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-02",
    "player": "Grand Canyon @ Oklahoma St",
    "pkey": "401911401",
    "stat": "spread",
@@ -10870,8 +11011,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
-  "combined": 0
+  "ev": 0.25,
+  "combined": 0.25
  },
- "odds_as_of": "2026-12-02T14:42:09-05:00"
+ "odds_as_of": "2026-12-02T14:52:42-05:00"
 }
