@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-02T08:04:26-05:00",
+ "generated_at": "2026-12-02T08:15:00-05:00",
  "season": 2027,
  "week": "2026-12-02",
  "day": "2026-12-02",
  "next_kickoff": "2026-12-02T11:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 367,
+  "book_game_lines": 366,
   "book_unmatched": 1,
   "book_unmatched_games": [
    "MD Eastern Shore @ Stony Brook"
@@ -2476,7 +2476,7 @@
    "lane_info": {
     "graded": 78,
     "days": 3,
-    "ev_vs_close": -0.4,
+    "ev_vs_close": -0.37,
     "roi_pct": -29.3
    },
    "sizing": {
@@ -2654,14 +2654,14 @@
    "side": "home",
    "team": "Longwood",
    "opp": "Campbell",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/123971724128897",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/166652022868572",
    "game_id": "401920743",
    "kickoff": "2026-12-02T19:00:00-05:00",
    "home": "Longwood",
    "away": "Campbell",
-   "dec": 1.952,
-   "american": -105,
+   "dec": 1.87,
+   "american": -115,
    "game_model": {
     "game_id": "401920743",
     "home": "Longwood",
@@ -2685,19 +2685,14 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.952,
-     "b": 1.87
-    },
-    {
      "book": "fanduel",
      "a": 1.87,
      "b": 1.962
     }
    ],
    "model_prob": 0.869,
-   "model_edge": 37.97,
-   "model_edge_txt": "+38.0%",
+   "model_edge": 35.7,
+   "model_edge_txt": "+35.7%",
    "cheat_side": "home"
   },
   {
@@ -3486,64 +3481,6 @@
   {
    "kind": "ml",
    "week": "2026-12-02",
-   "player": "Holy Cross @ Northeastern",
-   "pkey": "401920748",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Holy Cross Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Holy Cross",
-   "opp": "Northeastern",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/175743571552476",
-   "game_id": "401920748",
-   "kickoff": "2026-12-02T19:00:00-05:00",
-   "home": "Northeastern",
-   "away": "Holy Cross",
-   "dec": 12.0,
-   "american": 1100,
-   "game_model": {
-    "game_id": "401920748",
-    "home": "Northeastern",
-    "away": "Holy Cross",
-    "kickoff": "2026-12-02T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.2,
-    "proj_away": 74.3,
-    "proj_margin": 5.9,
-    "proj_total": 154.5,
-    "home_win_prob": 0.703,
-    "model": "FULL",
-    "slope": 7.59,
-    "matchup_x": 0.377,
-    "home_em": -5.7,
-    "away_em": -19.8,
-    "home_t": 70.0,
-    "away_t": 70.7,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.048,
-     "b": 12.0
-    },
-    {
-     "book": "fanduel",
-     "a": 1.069,
-     "b": 9.6
-    }
-   ],
-   "model_prob": 0.297,
-   "model_edge": 21.67,
-   "model_edge_txt": "+21.7%",
-   "cheat_side": "away"
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
    "player": "Buffalo @ W Michigan",
    "pkey": "401911036",
    "stat": "ml",
@@ -3627,6 +3564,59 @@
    "tier": "single",
    "second_ev": -2.17,
    "pinn_dec": 1.287
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-02",
+   "player": "Holy Cross @ Northeastern",
+   "pkey": "401920748",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Holy Cross Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Holy Cross",
+   "opp": "Northeastern",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/33631297628081",
+   "game_id": "401920748",
+   "kickoff": "2026-12-02T19:00:00-05:00",
+   "home": "Northeastern",
+   "away": "Holy Cross",
+   "dec": 9.6,
+   "american": 860,
+   "game_model": {
+    "game_id": "401920748",
+    "home": "Northeastern",
+    "away": "Holy Cross",
+    "kickoff": "2026-12-02T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 80.2,
+    "proj_away": 74.3,
+    "proj_margin": 5.9,
+    "proj_total": 154.5,
+    "home_win_prob": 0.703,
+    "model": "FULL",
+    "slope": 7.59,
+    "matchup_x": 0.377,
+    "home_em": -5.7,
+    "away_em": -19.8,
+    "home_t": 70.0,
+    "away_t": 70.7,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.069,
+     "b": 9.6
+    }
+   ],
+   "model_prob": 0.297,
+   "model_edge": 19.68,
+   "model_edge_txt": "+19.7%",
+   "cheat_side": "away"
   },
   {
    "kind": "ml",
@@ -6341,14 +6331,14 @@
    "side": "home",
    "team": "New Hampshire",
    "opp": "Harvard",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/21105370523032",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/195460728085949",
    "game_id": "401920359",
    "kickoff": "2026-12-02T18:00:00-05:00",
    "home": "New Hampshire",
    "away": "Harvard",
-   "dec": 1.833,
-   "american": -120,
+   "dec": 1.909,
+   "american": -110,
    "game_model": {
     "game_id": "401920359",
     "home": "New Hampshire",
@@ -6371,6 +6361,11 @@
     "league_avg": 108.0
    },
    "books": [
+    {
+     "book": "draftkings",
+     "a": 1.909,
+     "b": 1.909
+    },
     {
      "book": "fanduel",
      "a": 1.833,
@@ -7348,88 +7343,6 @@
    "pinn_dec": 1.806
   },
   {
-   "kind": "total",
-   "week": "2026-12-02",
-   "player": "Austin Peay @ Wyoming",
-   "pkey": "401917955",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 148.5",
-   "line": 148.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/248132242201378",
-   "game_id": "401917955",
-   "kickoff": "2026-12-02T21:00:00-05:00",
-   "home": "Wyoming",
-   "away": "Austin Peay",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401917955",
-    "home": "Wyoming",
-    "away": "Austin Peay",
-    "kickoff": "2026-12-02T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 78.4,
-    "proj_away": 64.0,
-    "proj_margin": 14.4,
-    "proj_total": 142.4,
-    "home_win_prob": 0.904,
-    "model": "FULL",
-    "slope": 7.59,
-    "matchup_x": 1.498,
-    "home_em": 11.5,
-    "away_em": -2.2,
-    "home_t": 65.9,
-    "away_t": 69.1,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.826
-    }
-   ],
-   "model_prob": 0.658,
-   "model_edge": 6.1,
-   "model_edge_txt": "+6.1 pts",
-   "cheat_side": "under",
-   "pinnacle_line": "148.5 o-102/u-121",
-   "fair_prob": 0.5202,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5202,
-    0.5219
-   ],
-   "devig_all": {
-    "multiplicative": 0.5202,
-    "additive": 0.5213,
-    "power": 0.5219
-   },
-   "ev_pct": -0.69,
-   "min_ev": 1.76,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -0.76,
-   "trusted_prob": 0.521,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.826
-  },
-  {
    "kind": "ml",
    "week": "2026-12-02",
    "player": "Kentucky @ Virginia",
@@ -8303,6 +8216,93 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.794
+  },
+  {
+   "kind": "total",
+   "week": "2026-12-02",
+   "player": "Austin Peay @ Wyoming",
+   "pkey": "401917955",
+   "stat": "total",
+   "stat_label": "Total",
+   "title": "Under 147.5",
+   "line": 147.5,
+   "side": "under",
+   "team": null,
+   "opp": null,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/14773351396677",
+   "game_id": "401917955",
+   "kickoff": "2026-12-02T21:00:00-05:00",
+   "home": "Wyoming",
+   "away": "Austin Peay",
+   "dec": 1.952,
+   "american": -105,
+   "game_model": {
+    "game_id": "401917955",
+    "home": "Wyoming",
+    "away": "Austin Peay",
+    "kickoff": "2026-12-02T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 78.4,
+    "proj_away": 64.0,
+    "proj_margin": 14.4,
+    "proj_total": 142.4,
+    "home_win_prob": 0.904,
+    "model": "FULL",
+    "slope": 7.59,
+    "matchup_x": 1.498,
+    "home_em": 11.5,
+    "away_em": -2.2,
+    "home_t": 65.9,
+    "away_t": 69.1,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.885,
+     "b": 1.935
+    },
+    {
+     "book": "fanduel",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.877,
+     "b": 1.926
+    }
+   ],
+   "model_prob": 0.633,
+   "model_edge": 5.1,
+   "model_edge_txt": "+5.1 pts",
+   "cheat_side": "under",
+   "pinnacle_line": "147.5 o-114/u-108",
+   "fair_prob": 0.493,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.493,
+    0.4936
+   ],
+   "devig_all": {
+    "multiplicative": 0.4936,
+    "additive": 0.4932,
+    "power": 0.493
+   },
+   "ev_pct": -3.76,
+   "min_ev": 1.9,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.95,
+   "trusted_prob": 0.4969,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.77,
+   "pinn_dec": 1.926
   },
   {
    "kind": "spread",
@@ -10061,5 +10061,5 @@
   "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-02T08:04:26-05:00"
+ "odds_as_of": "2026-12-02T08:15:00-05:00"
 }
