@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-02T17:23:51-05:00",
+ "generated_at": "2026-12-02T17:35:35-05:00",
  "season": 2027,
  "week": "2026-12-02",
  "day": "2026-12-02",
  "next_kickoff": "2026-12-02T18:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 356,
-  "book_unmatched": 21,
+  "book_game_lines": 355,
+  "book_unmatched": 20,
   "book_unmatched_games": [
    "Cal Poly @ CSU Northridge",
    "Cal Poly @ CSUN",
@@ -28,8 +28,8 @@
    "UC Santa Barbara @ CSU Bakersfield",
    "Utah Valley @ Long Beach State",
    "Washington State @ Southern Illinois",
-   "Weber State @ Utah Tech",
-   "Western Illinois @ Indiana"
+   "Western Illinois @ Indiana",
+   "Wright State @ Milwaukee"
   ],
   "pinnacle_game_lines": 986,
   "pinnacle_unmatched": 3,
@@ -2430,7 +2430,7 @@
    "lane_info": {
     "graded": 90,
     "days": 4,
-    "ev_vs_close": -0.11,
+    "ev_vs_close": -0.18,
     "roi_pct": -26.0
    },
    "exp_profit_units": 0.008
@@ -2524,7 +2524,7 @@
    "lane_info": {
     "graded": 90,
     "days": 4,
-    "ev_vs_close": -0.11,
+    "ev_vs_close": -0.18,
     "roi_pct": -26.0
    },
    "sizing": {
@@ -3871,7 +3871,7 @@
     {
      "book": "fanduel",
      "a": 1.351,
-     "b": 3.35
+     "b": 3.3
     },
     {
      "book": "pinnacle",
@@ -3880,8 +3880,8 @@
     }
    ],
    "model_prob": 0.939,
-   "model_edge": 22.64,
-   "model_edge_txt": "+22.6%",
+   "model_edge": 22.95,
+   "model_edge_txt": "+22.9%",
    "cheat_side": "home",
    "pinnacle_line": "W Michigan -305 / Buffalo +250",
    "fair_prob": 0.7249,
@@ -3907,93 +3907,6 @@
    "tier": "single",
    "second_ev": -1.96,
    "pinn_dec": 1.328
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
-   "player": "Alabama @ Miami",
-   "pkey": "401906763",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Miami Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Miami",
-   "opp": "Alabama",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/123282118819522",
-   "game_id": "401906763",
-   "kickoff": "2026-12-02T21:15:00-05:00",
-   "home": "Miami",
-   "away": "Alabama",
-   "dec": 1.455,
-   "american": -220,
-   "game_model": {
-    "game_id": "401906763",
-    "home": "Miami",
-    "away": "Alabama",
-    "kickoff": "2026-12-02T21:15:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 91.5,
-    "proj_away": 78.8,
-    "proj_margin": 12.6,
-    "proj_total": 170.3,
-    "home_win_prob": 0.875,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 1.258,
-    "home_em": 24.2,
-    "away_em": 20.2,
-    "home_t": 71.2,
-    "away_t": 74.0,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.4,
-     "b": 3.05
-    },
-    {
-     "book": "fanduel",
-     "a": 1.455,
-     "b": 2.84
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.422,
-     "b": 3.11
-    }
-   ],
-   "model_prob": 0.875,
-   "model_edge": 21.38,
-   "model_edge_txt": "+21.4%",
-   "cheat_side": "home",
-   "pinnacle_line": "Miami -237 / Alabama +211",
-   "fair_prob": 0.6862,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6862,
-    0.6931
-   ],
-   "devig_all": {
-    "multiplicative": 0.6862,
-    "additive": 0.6908,
-    "power": 0.6931
-   },
-   "ev_pct": -0.15,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -0.34,
-   "trusted_prob": 0.6864,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -0.28,
-   "pinn_dec": 1.422
   },
   {
    "kind": "ml",
@@ -4255,6 +4168,88 @@
    "tier": "single",
    "second_ev": -3.08,
    "pinn_dec": 1.952
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-02",
+   "player": "Alabama @ Miami",
+   "pkey": "401906763",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Miami Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Miami",
+   "opp": "Alabama",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/137404197545266",
+   "game_id": "401906763",
+   "kickoff": "2026-12-02T21:15:00-05:00",
+   "home": "Miami",
+   "away": "Alabama",
+   "dec": 1.4,
+   "american": -250,
+   "game_model": {
+    "game_id": "401906763",
+    "home": "Miami",
+    "away": "Alabama",
+    "kickoff": "2026-12-02T21:15:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 91.5,
+    "proj_away": 78.8,
+    "proj_margin": 12.6,
+    "proj_total": 170.3,
+    "home_win_prob": 0.875,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": 1.258,
+    "home_em": 24.2,
+    "away_em": 20.2,
+    "home_t": 71.2,
+    "away_t": 74.0,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.4,
+     "b": 3.05
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.422,
+     "b": 3.11
+    }
+   ],
+   "model_prob": 0.875,
+   "model_edge": 18.96,
+   "model_edge_txt": "+19.0%",
+   "cheat_side": "home",
+   "pinnacle_line": "Miami -237 / Alabama +211",
+   "fair_prob": 0.6862,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.6862,
+    0.6931
+   ],
+   "devig_all": {
+    "multiplicative": 0.6862,
+    "additive": 0.6908,
+    "power": 0.6931
+   },
+   "ev_pct": -3.93,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -9.82,
+   "trusted_prob": 0.6918,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.422
   },
   {
    "kind": "ml",
@@ -4810,6 +4805,93 @@
   {
    "kind": "ml",
    "week": "2026-12-02",
+   "player": "UNC Asheville @ Lipscomb",
+   "pkey": "401920710",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "UNC Asheville Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "UNC Asheville",
+   "opp": "Lipscomb",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/261170025236676",
+   "game_id": "401920710",
+   "kickoff": "2026-12-02T20:00:00-05:00",
+   "home": "Lipscomb",
+   "away": "UNC Asheville",
+   "dec": 4.0,
+   "american": 300,
+   "game_model": {
+    "game_id": "401920710",
+    "home": "Lipscomb",
+    "away": "UNC Asheville",
+    "kickoff": "2026-12-02T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 80.7,
+    "proj_away": 77.5,
+    "proj_margin": 3.2,
+    "proj_total": 158.2,
+    "home_win_prob": 0.614,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": 0.024,
+    "home_em": -6.0,
+    "away_em": -11.2,
+    "home_t": 72.5,
+    "away_t": 68.1,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.263,
+     "b": 4.0
+    },
+    {
+     "book": "fanduel",
+     "a": 1.267,
+     "b": 3.9
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.255,
+     "b": 4.13
+    }
+   ],
+   "model_prob": 0.386,
+   "model_edge": 14.6,
+   "model_edge_txt": "+14.6%",
+   "cheat_side": "away",
+   "pinnacle_line": "Lipscomb -392 / UNC Asheville +313",
+   "fair_prob": 0.217,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.217,
+    0.2331
+   ],
+   "devig_all": {
+    "multiplicative": 0.2331,
+    "additive": 0.2227,
+    "power": 0.217
+   },
+   "ev_pct": -13.19,
+   "min_ev": 7.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -4.4,
+   "trusted_prob": 0.2236,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -9.13,
+   "pinn_dec": 4.13
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-02",
    "player": "FAU @ FIU",
    "pkey": "401923264",
    "stat": "ml",
@@ -4893,88 +4975,6 @@
    "tier": "prime",
    "second_ev": 0.37,
    "pinn_dec": 1.893
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
-   "player": "UNC Asheville @ Lipscomb",
-   "pkey": "401920710",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "UNC Asheville Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "UNC Asheville",
-   "opp": "Lipscomb",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/261170025236676",
-   "game_id": "401920710",
-   "kickoff": "2026-12-02T20:00:00-05:00",
-   "home": "Lipscomb",
-   "away": "UNC Asheville",
-   "dec": 3.85,
-   "american": 285,
-   "game_model": {
-    "game_id": "401920710",
-    "home": "Lipscomb",
-    "away": "UNC Asheville",
-    "kickoff": "2026-12-02T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.7,
-    "proj_away": 77.5,
-    "proj_margin": 3.2,
-    "proj_total": 158.2,
-    "home_win_prob": 0.614,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 0.024,
-    "home_em": -6.0,
-    "away_em": -11.2,
-    "home_t": 72.5,
-    "away_t": 68.1,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.278,
-     "b": 3.85
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.255,
-     "b": 4.13
-    }
-   ],
-   "model_prob": 0.386,
-   "model_edge": 13.68,
-   "model_edge_txt": "+13.7%",
-   "cheat_side": "away",
-   "pinnacle_line": "Lipscomb -392 / UNC Asheville +313",
-   "fair_prob": 0.217,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.217,
-    0.2331
-   ],
-   "devig_all": {
-    "multiplicative": 0.2331,
-    "additive": 0.2227,
-    "power": 0.217
-   },
-   "ev_pct": -16.44,
-   "min_ev": 6.85,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.77,
-   "trusted_prob": 0.2256,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 4.13
   },
   {
    "kind": "ml",
@@ -5975,8 +5975,8 @@
    "kickoff": "2026-12-02T19:00:00-05:00",
    "home": "W Michigan",
    "away": "Buffalo",
-   "dec": 1.87,
-   "american": -115,
+   "dec": 1.917,
+   "american": -109,
    "game_model": {
     "game_id": "401911036",
     "home": "W Michigan",
@@ -6001,8 +6001,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.87,
-     "b": 1.952
+     "a": 1.917,
+     "b": 1.901
     },
     {
      "book": "fanduel",
@@ -6033,16 +6033,16 @@
     "additive": 0.5079,
     "power": 0.5081
    },
-   "ev_pct": -5.08,
-   "min_ev": 1.64,
+   "ev_pct": -2.7,
+   "min_ev": 1.79,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.84,
-   "trusted_prob": 0.513,
+   "kelly_pct": -2.94,
+   "trusted_prob": 0.5104,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -4.49,
+   "second_ev": -2.09,
    "pinn_dec": 1.885
   },
   {
@@ -8369,6 +8369,89 @@
    "pinn_dec": 1.877
   },
   {
+   "kind": "spread",
+   "week": "2026-12-02",
+   "player": "UNC Asheville @ Lipscomb",
+   "pkey": "401920710",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "UNC Asheville +9.5",
+   "line": -9.5,
+   "side": "away",
+   "team": "UNC Asheville",
+   "opp": "Lipscomb",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/225696836156571",
+   "game_id": "401920710",
+   "kickoff": "2026-12-02T20:00:00-05:00",
+   "home": "Lipscomb",
+   "away": "UNC Asheville",
+   "dec": 1.877,
+   "american": -114,
+   "game_model": {
+    "game_id": "401920710",
+    "home": "Lipscomb",
+    "away": "UNC Asheville",
+    "kickoff": "2026-12-02T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 80.7,
+    "proj_away": 77.5,
+    "proj_margin": 3.2,
+    "proj_total": 158.2,
+    "home_win_prob": 0.614,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": 0.024,
+    "home_em": -6.0,
+    "away_em": -11.2,
+    "home_t": 72.5,
+    "away_t": 68.1,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.943,
+     "b": 1.877
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.09,
+     "b": 1.769
+    }
+   ],
+   "model_prob": 0.717,
+   "model_edge": 6.3,
+   "model_edge_txt": "+6.3 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Lipscomb -9.5 109 / UNC Asheville +9.5 -130",
+   "fair_prob": 0.5416,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5416,
+    0.5443
+   ],
+   "devig_all": {
+    "multiplicative": 0.5416,
+    "additive": 0.5434,
+    "power": 0.5443
+   },
+   "ev_pct": 1.66,
+   "min_ev": 1.66,
+   "units": 0.3777985860180255,
+   "base_units": 0.3777985860180255,
+   "kelly_pct": 1.89,
+   "trusted_prob": 0.5398,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.769
+  },
+  {
    "kind": "total",
    "week": "2026-12-02",
    "player": "Austin Peay @ Wyoming",
@@ -8681,94 +8764,6 @@
   {
    "kind": "spread",
    "week": "2026-12-02",
-   "player": "UNC Asheville @ Lipscomb",
-   "pkey": "401920710",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "UNC Asheville +8.5",
-   "line": -8.5,
-   "side": "away",
-   "team": "UNC Asheville",
-   "opp": "Lipscomb",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/27427660775985",
-   "game_id": "401920710",
-   "kickoff": "2026-12-02T20:00:00-05:00",
-   "home": "Lipscomb",
-   "away": "UNC Asheville",
-   "dec": 1.943,
-   "american": -106,
-   "game_model": {
-    "game_id": "401920710",
-    "home": "Lipscomb",
-    "away": "UNC Asheville",
-    "kickoff": "2026-12-02T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.7,
-    "proj_away": 77.5,
-    "proj_margin": 3.2,
-    "proj_total": 158.2,
-    "home_win_prob": 0.614,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 0.024,
-    "home_em": -6.0,
-    "away_em": -11.2,
-    "home_t": 72.5,
-    "away_t": 68.1,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.877,
-     "b": 1.943
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.909,
-     "b": 1.943
-    }
-   ],
-   "model_prob": 0.685,
-   "model_edge": 5.3,
-   "model_edge_txt": "+5.3 pts \u00b7 GOOD",
-   "cheat_side": "away",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Lipscomb -8.5 -110 / UNC Asheville +8.5 -106",
-   "fair_prob": 0.4953,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4953,
-    0.4956
-   ],
-   "devig_all": {
-    "multiplicative": 0.4956,
-    "additive": 0.4954,
-    "power": 0.4953
-   },
-   "ev_pct": -3.76,
-   "min_ev": 1.87,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.98,
-   "trusted_prob": 0.4992,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.85,
-   "pinn_dec": 1.943
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-02",
    "player": "Tulane @ Southern Miss",
    "pkey": "401919008",
    "stat": "spread",
@@ -8809,11 +8804,6 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.847,
-     "b": 1.971
-    },
-    {
      "book": "fanduel",
      "a": 1.877,
      "b": 1.943
@@ -8851,7 +8841,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.1,
+   "second_ev": null,
    "pinn_dec": 1.794
   },
   {
@@ -11052,5 +11042,5 @@
   "ev": 0.25,
   "combined": 0.25
  },
- "odds_as_of": "2026-12-02T17:23:51-05:00"
+ "odds_as_of": "2026-12-02T17:35:35-05:00"
 }
