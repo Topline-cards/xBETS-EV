@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-01T21:44:28-05:00",
+ "generated_at": "2026-12-01T21:55:18-05:00",
  "season": 2027,
  "week": "2026-12-01",
  "day": "2026-12-01",
  "next_kickoff": "2026-12-01T22:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 9,
-  "book_unmatched": 69,
+  "book_game_lines": 12,
+  "book_unmatched": 70,
   "book_unmatched_games": [
    "Alabama @ Miami",
    "Alabama @ Miami FL",
@@ -21,6 +21,7 @@
    "Bucknell @ Delaware",
    "Buffalo @ Western Michigan",
    "California @ Utah",
+   "Campbell @ Longwood",
    "Central Arkansas @ Houston",
    "Central Michigan @ Miami (OH)",
    "Central Michigan @ Miami OH",
@@ -28,12 +29,11 @@
    "Chicago State @ Murray State",
    "Coastal Carolina @ Queens NC",
    "Cornell @ LIU",
-   "Dartmouth @ Davidson",
-   "Detroit Mercy @ Purdue Fort Wayne"
+   "Dartmouth @ Davidson"
   ],
   "pinnacle_game_lines": 29,
-  "pinnacle_unmatched": 1,
-  "pinnacle_as_of": "2026-12-01T21:33:37-05:00"
+  "pinnacle_unmatched": 0,
+  "pinnacle_as_of": "2026-12-01T21:55:18-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -622,19 +622,19 @@
    "pkey": "401917553",
    "stat": "spread",
    "stat_label": "Spread",
-   "title": "Norfolk St +21.5",
-   "line": -21.5,
+   "title": "Norfolk St +20.5",
+   "line": -20.5,
    "side": "away",
    "team": "Norfolk St",
    "opp": "Seattle U",
    "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/44741332718136",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/148669932178079",
    "game_id": "401917553",
    "kickoff": "2026-12-01T22:00:00-05:00",
    "home": "Seattle U",
    "away": "Norfolk St",
-   "dec": 1.855,
-   "american": -117,
+   "dec": 1.971,
+   "american": -103,
    "game_model": {
     "game_id": "401917553",
     "home": "Seattle U",
@@ -658,45 +658,50 @@
    },
    "books": [
     {
+     "book": "fanduel",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
      "book": "draftkings",
-     "a": 1.962,
-     "b": 1.855
+     "a": 1.855,
+     "b": 1.971
     },
     {
      "book": "pinnacle",
-     "a": 1.971,
-     "b": 1.862
+     "a": 1.806,
+     "b": 2.04
     }
    ],
-   "model_prob": 0.607,
-   "model_edge": 3.0,
-   "model_edge_txt": "+3.0 pts \u00b7 GOOD",
+   "model_prob": 0.572,
+   "model_edge": 2.0,
+   "model_edge_txt": "+2.0 pts \u00b7 LEAN",
    "cheat_side": "away",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Seattle U -21.5 -103 / Norfolk St +21.5 -116",
-   "fair_prob": 0.5142,
-   "fair_method": "multiplicative",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Seattle U -20.5 -124 / Norfolk St +20.5 104",
+   "fair_prob": 0.4676,
+   "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5142,
-    0.5152
+    0.4676,
+    0.4696
    ],
    "devig_all": {
-    "multiplicative": 0.5142,
-    "additive": 0.5149,
-    "power": 0.5152
+    "multiplicative": 0.4696,
+    "additive": 0.4682,
+    "power": 0.4676
    },
-   "ev_pct": -4.61,
-   "min_ev": 1.59,
+   "ev_pct": -7.84,
+   "min_ev": 1.96,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.39,
-   "trusted_prob": 0.5192,
+   "kelly_pct": -8.08,
+   "trusted_prob": 0.4755,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.862
+   "second_ev": -3.71,
+   "pinn_dec": 2.04
   }
  ],
  "matchups": [],
@@ -704,5 +709,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-01T21:44:28-05:00"
+ "odds_as_of": "2026-12-01T21:55:18-05:00"
 }
