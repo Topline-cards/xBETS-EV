@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-02T20:29:53-05:00",
+ "generated_at": "2026-12-02T20:40:21-05:00",
  "season": 2027,
  "week": "2026-12-02",
  "day": "2026-12-02",
- "next_kickoff": "2026-12-02T20:30:00-05:00",
+ "next_kickoff": "2026-12-02T21:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 66,
+  "book_game_lines": 54,
   "book_unmatched": 20,
   "book_unmatched_games": [
    "Cal Poly @ CSU Northridge",
@@ -558,16 +558,6 @@
  },
  "games": [
   {
-   "game_id": "401919008",
-   "label": "Tulane @ Southern Miss",
-   "kickoff": "2026-12-02T20:30:00-05:00"
-  },
-  {
-   "game_id": "401921878",
-   "label": "Ohio State @ Nebraska",
-   "kickoff": "2026-12-02T20:30:00-05:00"
-  },
-  {
    "game_id": "401917955",
    "label": "Austin Peay @ Wyoming",
    "kickoff": "2026-12-02T21:00:00-05:00"
@@ -619,48 +609,6 @@
   }
  ],
  "game_model": [
-  {
-   "game_id": "401919008",
-   "home": "Southern Miss",
-   "away": "Tulane",
-   "kickoff": "2026-12-02T20:30:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 80.2,
-   "proj_away": 73.4,
-   "proj_margin": 6.8,
-   "proj_total": 153.7,
-   "home_win_prob": 0.732,
-   "model": "FULL",
-   "slope": 7.67,
-   "matchup_x": 0.497,
-   "home_em": -7.1,
-   "away_em": -4.1,
-   "home_t": 71.4,
-   "away_t": 67.9,
-   "league_avg": 108.0
-  },
-  {
-   "game_id": "401921878",
-   "home": "Nebraska",
-   "away": "Ohio State",
-   "kickoff": "2026-12-02T20:30:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 80.7,
-   "proj_away": 68.3,
-   "proj_margin": 12.5,
-   "proj_total": 149.0,
-   "home_win_prob": 0.871,
-   "model": "FULL",
-   "slope": 7.67,
-   "matchup_x": 1.233,
-   "home_em": 24.4,
-   "away_em": 18.0,
-   "home_t": 67.9,
-   "away_t": 68.6,
-   "league_avg": 108.0
-  },
   {
    "game_id": "401917955",
    "home": "Wyoming",
@@ -1226,64 +1174,6 @@
   {
    "kind": "ml",
    "week": "2026-12-02",
-   "player": "Tulane @ Southern Miss",
-   "pkey": "401919008",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Southern Miss Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Southern Miss",
-   "opp": "Tulane",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/164108171253130",
-   "game_id": "401919008",
-   "kickoff": "2026-12-02T20:30:00-05:00",
-   "home": "Southern Miss",
-   "away": "Tulane",
-   "dec": 1.758,
-   "american": -132,
-   "game_model": {
-    "game_id": "401919008",
-    "home": "Southern Miss",
-    "away": "Tulane",
-    "kickoff": "2026-12-02T20:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.2,
-    "proj_away": 73.4,
-    "proj_margin": 6.8,
-    "proj_total": 153.7,
-    "home_win_prob": 0.732,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 0.497,
-    "home_em": -7.1,
-    "away_em": -4.1,
-    "home_t": 71.4,
-    "away_t": 67.9,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.758,
-     "b": 2.1
-    },
-    {
-     "book": "draftkings",
-     "a": 1.704,
-     "b": 2.2
-    }
-   ],
-   "model_prob": 0.732,
-   "model_edge": 18.77,
-   "model_edge_txt": "+18.8%",
-   "cheat_side": "home"
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
    "player": "Georgia Tech @ Mississippi St",
    "pkey": "401906795",
    "stat": "ml",
@@ -1367,64 +1257,6 @@
    "tier": "single",
    "second_ev": -20.85,
    "pinn_dec": 8.8
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
-   "player": "Ohio State @ Nebraska",
-   "pkey": "401921878",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Nebraska Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Nebraska",
-   "opp": "Ohio State",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/136193555383923",
-   "game_id": "401921878",
-   "kickoff": "2026-12-02T20:30:00-05:00",
-   "home": "Nebraska",
-   "away": "Ohio State",
-   "dec": 1.308,
-   "american": -325,
-   "game_model": {
-    "game_id": "401921878",
-    "home": "Nebraska",
-    "away": "Ohio State",
-    "kickoff": "2026-12-02T20:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.7,
-    "proj_away": 68.3,
-    "proj_margin": 12.5,
-    "proj_total": 149.0,
-    "home_win_prob": 0.871,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 1.233,
-    "home_em": 24.4,
-    "away_em": 18.0,
-    "home_t": 67.9,
-    "away_t": 68.6,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.299,
-     "b": 3.65
-    },
-    {
-     "book": "draftkings",
-     "a": 1.308,
-     "b": 3.6
-    }
-   ],
-   "model_prob": 0.871,
-   "model_edge": 13.75,
-   "model_edge_txt": "+13.8%",
-   "cheat_side": "home"
   },
   {
    "kind": "ml",
@@ -2028,113 +1860,6 @@
   {
    "kind": "spread",
    "week": "2026-12-02",
-   "player": "Ohio State @ Nebraska",
-   "pkey": "401921878",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Nebraska -6.5",
-   "line": -6.5,
-   "side": "home",
-   "team": "Nebraska",
-   "opp": "Ohio State",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/19791637005924",
-   "game_id": "401921878",
-   "kickoff": "2026-12-02T20:30:00-05:00",
-   "home": "Nebraska",
-   "away": "Ohio State",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401921878",
-    "home": "Nebraska",
-    "away": "Ohio State",
-    "kickoff": "2026-12-02T20:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.7,
-    "proj_away": 68.3,
-    "proj_margin": 12.5,
-    "proj_total": 149.0,
-    "home_win_prob": 0.871,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 1.233,
-    "home_em": 24.4,
-    "away_em": 18.0,
-    "home_t": 67.9,
-    "away_t": 68.6,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.87,
-     "b": 1.943
-    }
-   ],
-   "model_prob": 0.707,
-   "model_edge": 6.0,
-   "model_edge_txt": "+6.0 pts \u00b7 STRONG",
-   "cheat_side": "home",
-   "cbb_tier": "STRONG"
-  },
-  {
-   "kind": "total",
-   "week": "2026-12-02",
-   "player": "Tulane @ Southern Miss",
-   "pkey": "401919008",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Over 148.5",
-   "line": 148.5,
-   "side": "over",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/136712669690701",
-   "game_id": "401919008",
-   "kickoff": "2026-12-02T20:30:00-05:00",
-   "home": "Southern Miss",
-   "away": "Tulane",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401919008",
-    "home": "Southern Miss",
-    "away": "Tulane",
-    "kickoff": "2026-12-02T20:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.2,
-    "proj_away": 73.4,
-    "proj_margin": 6.8,
-    "proj_total": 153.7,
-    "home_win_prob": 0.732,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 0.497,
-    "home_em": -7.1,
-    "away_em": -4.1,
-    "home_t": 71.4,
-    "away_t": 67.9,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.909,
-     "b": 1.909
-    }
-   ],
-   "model_prob": 0.636,
-   "model_edge": 5.2,
-   "model_edge_txt": "+5.2 pts",
-   "cheat_side": "over"
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-02",
    "player": "UNLV @ San Francisco",
    "pkey": "401921066",
    "stat": "spread",
@@ -2214,65 +1939,6 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.82
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-02",
-   "player": "Tulane @ Southern Miss",
-   "pkey": "401919008",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Southern Miss -2.5",
-   "line": -2.5,
-   "side": "home",
-   "team": "Southern Miss",
-   "opp": "Tulane",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/164853624785818",
-   "game_id": "401919008",
-   "kickoff": "2026-12-02T20:30:00-05:00",
-   "home": "Southern Miss",
-   "away": "Tulane",
-   "dec": 1.952,
-   "american": -105,
-   "game_model": {
-    "game_id": "401919008",
-    "home": "Southern Miss",
-    "away": "Tulane",
-    "kickoff": "2026-12-02T20:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.2,
-    "proj_away": 73.4,
-    "proj_margin": 6.8,
-    "proj_total": 153.7,
-    "home_win_prob": 0.732,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 0.497,
-    "home_em": -7.1,
-    "away_em": -4.1,
-    "home_t": 71.4,
-    "away_t": 67.9,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.952,
-     "b": 1.87
-    },
-    {
-     "book": "draftkings",
-     "a": 1.935,
-     "b": 1.885
-    }
-   ],
-   "model_prob": 0.652,
-   "model_edge": 4.3,
-   "model_edge_txt": "+4.3 pts \u00b7 GOOD",
-   "cheat_side": "home",
-   "cbb_tier": "GOOD"
   },
   {
    "kind": "spread",
@@ -2368,5 +2034,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-02T20:29:53-05:00"
+ "odds_as_of": "2026-12-02T20:40:21-05:00"
 }
