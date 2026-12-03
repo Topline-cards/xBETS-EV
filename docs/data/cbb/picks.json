@@ -1,17 +1,19 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-02T20:50:48-05:00",
+ "generated_at": "2026-12-02T21:01:18-05:00",
  "season": 2027,
  "week": "2026-12-02",
  "day": "2026-12-02",
- "next_kickoff": "2026-12-02T21:00:00-05:00",
+ "next_kickoff": "2026-12-02T21:15:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 54,
-  "book_unmatched": 20,
+  "book_game_lines": 42,
+  "book_unmatched": 22,
   "book_unmatched_games": [
+   "Austin Peay @ Wyoming",
    "Cal Poly @ CSU Northridge",
    "Cal Poly @ CSUN",
+   "California @ Utah",
    "California Baptist @ UC San Diego",
    "Eastern Washington @ Portland State",
    "Idaho @ Northern Colorado",
@@ -27,12 +29,10 @@
    "UC Santa Barbara @ CSU Bakersfield",
    "Utah Valley @ Long Beach State",
    "Washington State @ Southern Illinois",
-   "Weber State @ Utah Tech",
-   "Western Illinois @ Indiana",
-   "Wright State @ Milwaukee"
+   "Weber State @ Utah Tech"
   ],
-  "pinnacle_game_lines": 171,
-  "pinnacle_unmatched": 0,
+  "pinnacle_game_lines": 133,
+  "pinnacle_unmatched": 2,
   "pinnacle_as_of": "2026-12-02T20:50:48-05:00"
  },
  "settings": {
@@ -558,16 +558,6 @@
  },
  "games": [
   {
-   "game_id": "401917955",
-   "label": "Austin Peay @ Wyoming",
-   "kickoff": "2026-12-02T21:00:00-05:00"
-  },
-  {
-   "game_id": "401918058",
-   "label": "California @ Utah",
-   "kickoff": "2026-12-02T21:00:00-05:00"
-  },
-  {
    "game_id": "401906763",
    "label": "Alabama @ Miami",
    "kickoff": "2026-12-02T21:15:00-05:00"
@@ -609,48 +599,6 @@
   }
  ],
  "game_model": [
-  {
-   "game_id": "401917955",
-   "home": "Wyoming",
-   "away": "Austin Peay",
-   "kickoff": "2026-12-02T21:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 78.6,
-   "proj_away": 63.8,
-   "proj_margin": 14.8,
-   "proj_total": 142.4,
-   "home_win_prob": 0.91,
-   "model": "FULL",
-   "slope": 7.67,
-   "matchup_x": 1.535,
-   "home_em": 11.5,
-   "away_em": -2.2,
-   "home_t": 65.9,
-   "away_t": 69.1,
-   "league_avg": 108.0
-  },
-  {
-   "game_id": "401918058",
-   "home": "Utah",
-   "away": "California",
-   "kickoff": "2026-12-02T21:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 66.0,
-   "proj_away": 71.2,
-   "proj_margin": -5.2,
-   "proj_total": 137.2,
-   "home_win_prob": 0.318,
-   "model": "FULL",
-   "slope": 7.67,
-   "matchup_x": -1.069,
-   "home_em": 1.2,
-   "away_em": 11.7,
-   "home_t": 66.1,
-   "away_t": 68.2,
-   "league_avg": 108.0
-  },
   {
    "game_id": "401906763",
    "home": "Miami",
@@ -821,7 +769,113 @@
   }
  ],
  "combined": [],
- "ev": [],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-02",
+   "player": "Fresno St @ Santa Clara",
+   "pkey": "401917556",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Fresno St +13.5",
+   "line": -13.5,
+   "side": "away",
+   "team": "Fresno St",
+   "opp": "Santa Clara",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/119516179514169",
+   "game_id": "401917556",
+   "kickoff": "2026-12-02T22:00:00-05:00",
+   "home": "Santa Clara",
+   "away": "Fresno St",
+   "dec": 1.885,
+   "american": -113,
+   "game_model": {
+    "game_id": "401917556",
+    "home": "Santa Clara",
+    "away": "Fresno St",
+    "kickoff": "2026-12-02T22:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 82.6,
+    "proj_away": 81.2,
+    "proj_margin": 1.4,
+    "proj_total": 163.7,
+    "home_win_prob": 0.55,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": -0.21,
+    "home_em": 10.1,
+    "away_em": 0.4,
+    "home_t": 72.9,
+    "away_t": 68.7,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.1,
+     "b": 1.763
+    }
+   ],
+   "model_prob": 0.864,
+   "model_edge": 12.1,
+   "model_edge_txt": "+12.1 pts \u00b7 CHECK",
+   "cheat_side": null,
+   "cbb_tier": "CHECK",
+   "pinnacle_line": "Santa Clara -13.5 110 / Fresno St +13.5 -131",
+   "fair_prob": 0.5436,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5436,
+    0.5465
+   ],
+   "devig_all": {
+    "multiplicative": 0.5436,
+    "additive": 0.5455,
+    "power": 0.5465
+   },
+   "ev_pct": 2.47,
+   "min_ev": 1.69,
+   "units": 0.25,
+   "base_units": 0.5586829123467467,
+   "kelly_pct": 2.79,
+   "trusted_prob": 0.541,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.763,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 90,
+    "days": 4,
+    "ev_vs_close": -0.23,
+    "roi_pct": -26.0
+   },
+   "sizing": {
+    "base": 0.56,
+    "conf": 0.38,
+    "conf_why": [
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.21
+   },
+   "exp_profit_units": 0.006
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -1174,93 +1228,6 @@
   {
    "kind": "ml",
    "week": "2026-12-02",
-   "player": "California @ Utah",
-   "pkey": "401918058",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "California Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "California",
-   "opp": "Utah",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/106266220708989",
-   "game_id": "401918058",
-   "kickoff": "2026-12-02T21:00:00-05:00",
-   "home": "Utah",
-   "away": "California",
-   "dec": 1.847,
-   "american": -118,
-   "game_model": {
-    "game_id": "401918058",
-    "home": "Utah",
-    "away": "California",
-    "kickoff": "2026-12-02T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 66.0,
-    "proj_away": 71.2,
-    "proj_margin": -5.2,
-    "proj_total": 137.2,
-    "home_win_prob": 0.318,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": -1.069,
-    "home_em": 1.2,
-    "away_em": 11.7,
-    "home_t": 66.1,
-    "away_t": 68.2,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.98,
-     "b": 1.847
-    },
-    {
-     "book": "draftkings",
-     "a": 2.0,
-     "b": 1.833
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.87
-    }
-   ],
-   "model_prob": 0.682,
-   "model_edge": 16.46,
-   "model_edge_txt": "+16.5%",
-   "cheat_side": "away",
-   "pinnacle_line": "Utah -102 / California -115",
-   "fair_prob": 0.5143,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5143,
-    0.5151
-   ],
-   "devig_all": {
-    "multiplicative": 0.5143,
-    "additive": 0.5149,
-    "power": 0.5151
-   },
-   "ev_pct": -5.01,
-   "min_ev": 1.57,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.92,
-   "trusted_prob": 0.5197,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.63,
-   "pinn_dec": 1.87
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
    "player": "UNLV @ San Francisco",
    "pkey": "401921066",
    "stat": "ml",
@@ -1605,88 +1572,6 @@
    "pinn_dec": 1.952
   },
   {
-   "kind": "total",
-   "week": "2026-12-02",
-   "player": "Austin Peay @ Wyoming",
-   "pkey": "401917955",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 150.5",
-   "line": 150.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/130340803081361",
-   "game_id": "401917955",
-   "kickoff": "2026-12-02T21:00:00-05:00",
-   "home": "Wyoming",
-   "away": "Austin Peay",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401917955",
-    "home": "Wyoming",
-    "away": "Austin Peay",
-    "kickoff": "2026-12-02T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 78.6,
-    "proj_away": 63.8,
-    "proj_margin": 14.8,
-    "proj_total": 142.4,
-    "home_win_prob": 0.91,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": 1.535,
-    "home_em": 11.5,
-    "away_em": -2.2,
-    "home_t": 65.9,
-    "away_t": 69.1,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.952,
-     "b": 1.87
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.826
-    }
-   ],
-   "model_prob": 0.705,
-   "model_edge": 8.1,
-   "model_edge_txt": "+8.1 pts",
-   "cheat_side": "under",
-   "pinnacle_line": "150.5 o-102/u-121",
-   "fair_prob": 0.5202,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5202,
-    0.5219
-   ],
-   "devig_all": {
-    "multiplicative": 0.5202,
-    "additive": 0.5213,
-    "power": 0.5219
-   },
-   "ev_pct": -2.72,
-   "min_ev": 1.64,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.12,
-   "trusted_prob": 0.5231,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.826
-  },
-  {
    "kind": "spread",
    "week": "2026-12-02",
    "player": "Alabama @ Miami",
@@ -1860,94 +1745,6 @@
   {
    "kind": "spread",
    "week": "2026-12-02",
-   "player": "California @ Utah",
-   "pkey": "401918058",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "California -1.5",
-   "line": 1.5,
-   "side": "away",
-   "team": "California",
-   "opp": "Utah",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/205897264509476",
-   "game_id": "401918058",
-   "kickoff": "2026-12-02T21:00:00-05:00",
-   "home": "Utah",
-   "away": "California",
-   "dec": 1.99,
-   "american": -101,
-   "game_model": {
-    "game_id": "401918058",
-    "home": "Utah",
-    "away": "California",
-    "kickoff": "2026-12-02T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 66.0,
-    "proj_away": 71.2,
-    "proj_margin": -5.2,
-    "proj_total": 137.2,
-    "home_win_prob": 0.318,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": -1.069,
-    "home_em": 1.2,
-    "away_em": 11.7,
-    "home_t": 66.1,
-    "away_t": 68.2,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "draftkings",
-     "a": 1.84,
-     "b": 1.99
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.862,
-     "b": 1.971
-    }
-   ],
-   "model_prob": 0.632,
-   "model_edge": 3.7,
-   "model_edge_txt": "+3.7 pts \u00b7 GOOD",
-   "cheat_side": "away",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Utah +1.5 -116 / California -1.5 -103",
-   "fair_prob": 0.4848,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4848,
-    0.4858
-   ],
-   "devig_all": {
-    "multiplicative": 0.4858,
-    "additive": 0.4851,
-    "power": 0.4848
-   },
-   "ev_pct": -3.52,
-   "min_ev": 2.02,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.55,
-   "trusted_prob": 0.4884,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -0.5,
-   "pinn_dec": 1.971
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-02",
    "player": "Washington @ USC",
    "pkey": "401921879",
    "stat": "spread",
@@ -2036,8 +1833,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
+  "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-02T20:50:48-05:00"
+ "odds_as_of": "2026-12-02T21:01:18-05:00"
 }
