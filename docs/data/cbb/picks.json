@@ -1,35 +1,35 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-02T19:00:11-05:00",
+ "generated_at": "2026-12-02T19:11:51-05:00",
  "season": 2027,
  "week": "2026-12-02",
  "day": "2026-12-02",
  "next_kickoff": "2026-12-02T19:15:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 139,
-  "book_unmatched": 51,
+  "book_game_lines": 140,
+  "book_unmatched": 21,
   "book_unmatched_games": [
-   "American @ Maryland",
-   "Ball State @ Akron",
-   "Bowling Green @ Kent State",
-   "Bucknell @ Delaware",
-   "Buffalo @ Western Michigan",
    "Cal Poly @ CSU Northridge",
    "Cal Poly @ CSUN",
    "California Baptist @ UC San Diego",
-   "Campbell @ Longwood",
-   "Central Michigan @ Miami OH",
-   "Coastal Carolina @ Queens NC",
-   "Cornell @ LIU",
-   "Dartmouth @ Davidson",
-   "Detroit Mercy @ Purdue Fort Wayne",
    "Eastern Washington @ Portland State",
-   "Florida Atlantic @ FIU",
-   "George Mason @ High Point",
-   "Georgia Southern @ USC Upstate",
-   "Holy Cross @ Northeastern",
-   "Idaho @ Northern Colorado"
+   "Idaho @ Northern Colorado",
+   "Idaho State @ Southern Utah",
+   "James Madison @ Elon",
+   "Missouri State @ Arkansas State",
+   "Montana @ Northern Arizona",
+   "Navy @ NJIT",
+   "Northern Illinois @ Green Bay",
+   "Sacramento State @ CSU Fullerton",
+   "Sacramento State @ Cal State Fullerton",
+   "UC Davis @ North Dakota State",
+   "UC Riverside @ UC Irvine",
+   "UC Santa Barbara @ CSU Bakersfield",
+   "Utah Valley @ Long Beach State",
+   "Washington State @ Southern Illinois",
+   "Weber State @ Utah Tech",
+   "Western Illinois @ Indiana"
   ],
   "pinnacle_game_lines": 409,
   "pinnacle_unmatched": 1,
@@ -1351,7 +1351,7 @@
    "lane_info": {
     "graded": 90,
     "days": 4,
-    "ev_vs_close": -0.29,
+    "ev_vs_close": -0.27,
     "roi_pct": -26.0
    },
    "sizing": {
@@ -2500,6 +2500,93 @@
    "pinn_dec": 1.943
   },
   {
+   "kind": "ml",
+   "week": "2026-12-02",
+   "player": "Samford @ UAB",
+   "pkey": "401919022",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Samford Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Samford",
+   "opp": "UAB",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/146401675816825",
+   "game_id": "401919022",
+   "kickoff": "2026-12-02T19:30:00-05:00",
+   "home": "UAB",
+   "away": "Samford",
+   "dec": 2.9,
+   "american": 190,
+   "game_model": {
+    "game_id": "401919022",
+    "home": "UAB",
+    "away": "Samford",
+    "kickoff": "2026-12-02T19:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 79.0,
+    "proj_away": 77.1,
+    "proj_margin": 1.9,
+    "proj_total": 156.0,
+    "home_win_prob": 0.569,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": -0.142,
+    "home_em": 1.9,
+    "away_em": -4.7,
+    "home_t": 68.9,
+    "away_t": 68.3,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.435,
+     "b": 2.9
+    },
+    {
+     "book": "fanduel",
+     "a": 1.444,
+     "b": 2.88
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.446,
+     "b": 2.88
+    }
+   ],
+   "model_prob": 0.431,
+   "model_edge": 10.0,
+   "model_edge_txt": "+10.0%",
+   "cheat_side": "away",
+   "pinnacle_line": "UAB -224 / Samford +188",
+   "fair_prob": 0.3245,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.3245,
+    0.3343
+   ],
+   "devig_all": {
+    "multiplicative": 0.3343,
+    "additive": 0.3278,
+    "power": 0.3245
+   },
+   "ev_pct": -5.88,
+   "min_ev": 5.3,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.1,
+   "trusted_prob": 0.3286,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -6.05,
+   "pinn_dec": 2.88
+  },
+  {
    "kind": "spread",
    "week": "2026-12-02",
    "player": "Pacific @ Nevada",
@@ -2586,88 +2673,6 @@
    "tier": "single",
    "second_ev": -3.25,
    "pinn_dec": 1.952
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-02",
-   "player": "Samford @ UAB",
-   "pkey": "401919022",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Samford Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Samford",
-   "opp": "UAB",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/184234783634954",
-   "game_id": "401919022",
-   "kickoff": "2026-12-02T19:30:00-05:00",
-   "home": "UAB",
-   "away": "Samford",
-   "dec": 2.88,
-   "american": 188,
-   "game_model": {
-    "game_id": "401919022",
-    "home": "UAB",
-    "away": "Samford",
-    "kickoff": "2026-12-02T19:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 79.0,
-    "proj_away": 77.1,
-    "proj_margin": 1.9,
-    "proj_total": 156.0,
-    "home_win_prob": 0.569,
-    "model": "FULL",
-    "slope": 7.67,
-    "matchup_x": -0.142,
-    "home_em": 1.9,
-    "away_em": -4.7,
-    "home_t": 68.9,
-    "away_t": 68.3,
-    "league_avg": 108.0
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.444,
-     "b": 2.88
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.446,
-     "b": 2.88
-    }
-   ],
-   "model_prob": 0.431,
-   "model_edge": 9.7,
-   "model_edge_txt": "+9.7%",
-   "cheat_side": "away",
-   "pinnacle_line": "UAB -224 / Samford +188",
-   "fair_prob": 0.3245,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.3245,
-    0.3343
-   ],
-   "devig_all": {
-    "multiplicative": 0.3343,
-    "additive": 0.3278,
-    "power": 0.3245
-   },
-   "ev_pct": -6.53,
-   "min_ev": 5.26,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.48,
-   "trusted_prob": 0.3291,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 2.88
   },
   {
    "kind": "spread",
@@ -2945,14 +2950,14 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.111,
-     "b": 7.0
-    },
-    {
      "book": "fanduel",
      "a": 1.1,
      "b": 7.6
+    },
+    {
+     "book": "draftkings",
+     "a": 1.111,
+     "b": 7.0
     },
     {
      "book": "pinnacle",
@@ -3435,14 +3440,14 @@
    "side": "under",
    "team": null,
    "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/248132242201378",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/14773351396677",
    "game_id": "401917955",
    "kickoff": "2026-12-02T21:00:00-05:00",
    "home": "Wyoming",
    "away": "Austin Peay",
-   "dec": 1.943,
-   "american": -106,
+   "dec": 1.952,
+   "american": -105,
    "game_model": {
     "game_id": "401917955",
     "home": "Wyoming",
@@ -3472,8 +3477,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
+     "a": 1.87,
+     "b": 1.952
     },
     {
      "book": "pinnacle",
@@ -3498,16 +3503,16 @@
     "additive": 0.4978,
     "power": 0.4977
    },
-   "ev_pct": -3.29,
-   "min_ev": 1.87,
+   "ev_pct": -2.84,
+   "min_ev": 1.9,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.49,
-   "trusted_prob": 0.5011,
+   "kelly_pct": -2.99,
+   "trusted_prob": 0.5006,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.85,
+   "second_ev": -4.21,
    "pinn_dec": 1.909
   },
   {
@@ -3635,6 +3640,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.847,
+     "b": 1.971
+    },
+    {
      "book": "fanduel",
      "a": 1.877,
      "b": 1.943
@@ -3672,7 +3682,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.1,
    "pinn_dec": 1.794
   },
   {
@@ -3693,8 +3703,8 @@
    "kickoff": "2026-12-02T20:30:00-05:00",
    "home": "Southern Miss",
    "away": "Tulane",
-   "dec": 1.952,
-   "american": -105,
+   "dec": 1.909,
+   "american": -110,
    "game_model": {
     "game_id": "401919008",
     "home": "Southern Miss",
@@ -3719,8 +3729,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.952,
-     "b": 1.87
+     "a": 1.909,
+     "b": 1.909
     },
     {
      "book": "pinnacle",
@@ -3745,12 +3755,12 @@
     "additive": 0.5213,
     "power": 0.5219
    },
-   "ev_pct": 1.55,
-   "min_ev": 1.9,
-   "units": 0.3254480983144675,
-   "base_units": 0.3254480983144675,
-   "kelly_pct": 1.63,
-   "trusted_prob": 0.5186,
+   "ev_pct": -0.69,
+   "min_ev": 1.76,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -0.76,
+   "trusted_prob": 0.521,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
@@ -4745,5 +4755,5 @@
   "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-02T19:00:11-05:00"
+ "odds_as_of": "2026-12-02T19:11:51-05:00"
 }
