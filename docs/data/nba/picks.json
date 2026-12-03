@@ -1,17 +1,17 @@
 {
  "sport": "nba",
- "generated_at": "2026-12-02T21:22:10-05:00",
+ "generated_at": "2026-12-02T21:32:38-05:00",
  "season": 2027,
  "week": "2026-12-02",
  "day": "2026-12-02",
  "next_kickoff": "2026-12-02T22:30:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_props": 199,
+  "book_props": 236,
   "book_game_lines": 36,
-  "pinnacle_props": 33,
+  "pinnacle_props": 0,
   "pinnacle_game_lines": 23,
-  "pinnacle_as_of": "2026-12-02T21:11:47-05:00"
+  "pinnacle_as_of": "2026-12-02T21:32:38-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -90,110 +90,7 @@
   }
  ],
  "combined": [],
- "ev": [
-  {
-   "kind": "total",
-   "week": "2026-12-02",
-   "player": "MIN @ LAC",
-   "pkey": "401910084",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 220.5",
-   "line": 220.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/174738395359128",
-   "game_id": "401910084",
-   "kickoff": "2026-12-02T22:30:00-05:00",
-   "home": "LAC",
-   "away": "MIN",
-   "dec": 1.943,
-   "american": -106,
-   "game_model": {
-    "game_id": "401910084",
-    "home": "LAC",
-    "away": "MIN",
-    "kickoff": "2026-12-02T22:30:00-05:00",
-    "proj_home": 107.7,
-    "proj_away": 114.7,
-    "proj_margin": -7.0,
-    "proj_total": 222.3,
-    "home_pf": 109.0,
-    "home_pa": 115.0,
-    "away_pf": 115.7,
-    "away_pa": 105.7,
-    "home_games": 20,
-    "away_games": 22,
-    "league_avg": 112.7,
-    "home_win_prob": 0.288
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.87,
-     "b": 1.943
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.1,
-     "b": 1.794
-    }
-   ],
-   "model_prob": 0.46,
-   "model_edge": -1.8,
-   "model_edge_txt": "-1.8 pts",
-   "cheat_side": null,
-   "pinnacle_line": "220.5 o110/u-126",
-   "fair_prob": 0.5393,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5393,
-    0.5413
-   ],
-   "devig_all": {
-    "multiplicative": 0.5393,
-    "additive": 0.5406,
-    "power": 0.5413
-   },
-   "ev_pct": 4.78,
-   "min_ev": 1.87,
-   "units": 0.25,
-   "base_units": 1.0146942763726572,
-   "kelly_pct": 5.07,
-   "trusted_prob": 0.5344,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.794,
-   "lane": "nba:total",
-   "lane_status": "testing",
-   "lane_info": {
-    "graded": 9,
-    "days": 5,
-    "ev_vs_close": -2.78,
-    "roi_pct": -47.6
-   },
-   "sizing": {
-    "base": 1.01,
-    "conf": 0.22,
-    "conf_why": [
-     "matchup points the other way",
-     "one sharp source only",
-     "lane still testing"
-    ],
-    "game_bets": 1,
-    "player_bets": 1,
-    "corr": 1.0,
-    "cap": 2.0,
-    "raw": 0.23
-   },
-   "exp_profit_units": 0.012
-  }
- ],
+ "ev": [],
  "cheat": [
   {
    "kind": "prop",
@@ -203,13 +100,18 @@
    "stat": "fg3",
    "stat_label": "Threes Made",
    "line": 1.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/183694240709072",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/175991979598277",
    "books": [
     {
      "book": "draftkings",
      "over": 2.44,
      "under": 1.524
+    },
+    {
+     "book": "fanduel",
+     "over": 2.42,
+     "under": 1.543
     }
    ],
    "team": "LAC",
@@ -400,8 +302,8 @@
    "hit_rate_over": 0.2,
    "model_prob_over": 0.234,
    "side": "under",
-   "dec": 1.524,
-   "american": -191,
+   "dec": 1.543,
+   "american": -184,
    "title": "Under 1.5 Threes Made"
   },
   {
@@ -412,13 +314,18 @@
    "stat": "reb",
    "stat_label": "Rebounds",
    "line": 3.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/130750092865005",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/231811299799861",
    "books": [
     {
      "book": "draftkings",
-     "over": 1.758,
-     "under": 2.0
+     "over": 1.781,
+     "under": 1.971
+    },
+    {
+     "book": "fanduel",
+     "over": 1.833,
+     "under": 1.943
     }
    ],
    "team": "LAC",
@@ -609,9 +516,218 @@
    "hit_rate_over": 0.6,
    "model_prob_over": 0.748,
    "side": "over",
-   "dec": 1.758,
-   "american": -132,
+   "dec": 1.833,
+   "american": -120,
    "title": "Over 3.5 Rebounds"
+  },
+  {
+   "kind": "prop",
+   "week": "2026-12-02",
+   "player": "Derrick Jones Jr.",
+   "pkey": "derrick jones",
+   "stat": "fg3",
+   "stat_label": "Threes Made",
+   "line": 1.5,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/156469473532200",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 2.82,
+     "under": 1.426
+    }
+   ],
+   "team": "LAC",
+   "opp": "MIN",
+   "position": "SF",
+   "game_id": "401910084",
+   "kickoff": "2026-12-02T22:30:00-05:00",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png",
+   "projection": 1.0,
+   "baseline": 1.1,
+   "matchup_pct": -23.3,
+   "matchup_factor": 0.767,
+   "def_rank": 28,
+   "def_n": 30,
+   "last10": [
+    4.0,
+    3.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-13",
+     "lbl": "11/13",
+     "opp": "OKC",
+     "v": 4.0,
+     "ha": "home",
+     "min": 29
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-15",
+     "lbl": "11/15",
+     "opp": "CHA",
+     "v": 3.0,
+     "ha": "home",
+     "min": 26
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "opp": "UTAH",
+     "v": 0.0,
+     "ha": "home",
+     "min": 28
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "opp": "SA",
+     "v": 0.0,
+     "ha": "away",
+     "min": 27
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "opp": "DAL",
+     "v": 1.0,
+     "ha": "away",
+     "min": 26
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "opp": "HOU",
+     "v": 1.0,
+     "ha": "away",
+     "min": 23
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "opp": "MEM",
+     "v": 0.0,
+     "ha": "away",
+     "min": 23
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "opp": "NO",
+     "v": 1.0,
+     "ha": "home",
+     "min": 29
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "opp": "GS",
+     "v": 1.0,
+     "ha": "away",
+     "min": 26
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "opp": "PHX",
+     "v": 0.0,
+     "ha": "away",
+     "min": 28
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "vs": "POR",
+     "v": 4.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "vs": "NY",
+     "v": 5.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "vs": "MEM",
+     "v": 1.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "vs": "BKN",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "vs": "OKC",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "vs": "MEM",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "vs": "SAC",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "vs": "POR",
+     "v": 0.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "home",
+   "player_id": "3936099",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 2.2,
+   "league_avg": 2.8,
+   "games": 10,
+   "minutes": 25.8,
+   "cheat_side": "under",
+   "proj_edge_pct": -33.3,
+   "hit_rate_over": 0.2,
+   "model_prob_over": 0.338,
+   "side": "under",
+   "dec": 1.426,
+   "american": -235,
+   "title": "Under 1.5 Threes Made"
   },
   {
    "kind": "prop",
@@ -628,6 +744,11 @@
      "book": "draftkings",
      "over": 1.855,
      "under": 1.917
+    },
+    {
+     "book": "fanduel",
+     "over": 1.877,
+     "under": 1.885
     }
    ],
    "team": "LAC",
@@ -825,6 +946,424 @@
   {
    "kind": "prop",
    "week": "2026-12-02",
+   "player": "Keaton Wagler",
+   "pkey": "keaton wagler",
+   "stat": "ast",
+   "stat_label": "Assists",
+   "line": 2.5,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/21733625382961",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 2.16,
+     "under": 1.676
+    }
+   ],
+   "team": "LAC",
+   "opp": "MIN",
+   "position": "SG",
+   "game_id": "401910084",
+   "kickoff": "2026-12-02T22:30:00-05:00",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
+   "projection": 1.7,
+   "baseline": 1.8,
+   "matchup_pct": -8.0,
+   "matchup_factor": 0.92,
+   "def_rank": 20,
+   "def_n": 30,
+   "last10": [
+    1.0,
+    5.0,
+    0.0,
+    2.0,
+    3.0,
+    2.0,
+    0.0,
+    0.0,
+    4.0,
+    1.0
+   ],
+   "log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-13",
+     "lbl": "11/13",
+     "opp": "OKC",
+     "v": 1.0,
+     "ha": "home",
+     "min": 18
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-15",
+     "lbl": "11/15",
+     "opp": "CHA",
+     "v": 5.0,
+     "ha": "home",
+     "min": 28
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "opp": "UTAH",
+     "v": 0.0,
+     "ha": "home",
+     "min": 18
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "opp": "SA",
+     "v": 2.0,
+     "ha": "away",
+     "min": 17
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "opp": "DAL",
+     "v": 3.0,
+     "ha": "away",
+     "min": 19
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "opp": "HOU",
+     "v": 2.0,
+     "ha": "away",
+     "min": 17
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "opp": "MEM",
+     "v": 0.0,
+     "ha": "away",
+     "min": 21
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "opp": "NO",
+     "v": 0.0,
+     "ha": "home",
+     "min": 14
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "opp": "GS",
+     "v": 4.0,
+     "ha": "away",
+     "min": 19
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "opp": "PHX",
+     "v": 1.0,
+     "ha": "away",
+     "min": 15
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "vs": "POR",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "vs": "NY",
+     "v": 2.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "vs": "MEM",
+     "v": 8.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "vs": "BKN",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "vs": "OKC",
+     "v": 6.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "vs": "MEM",
+     "v": 9.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "vs": "SAC",
+     "v": 3.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "vs": "POR",
+     "v": 0.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "home",
+   "player_id": "5254165",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 5.4,
+   "league_avg": 5.9,
+   "games": 10,
+   "minutes": 17.2,
+   "cheat_side": "under",
+   "proj_edge_pct": -32.0,
+   "hit_rate_over": 0.3,
+   "model_prob_over": 0.328,
+   "side": "under",
+   "dec": 1.676,
+   "american": -148,
+   "title": "Under 2.5 Assists"
+  },
+  {
+   "kind": "prop",
+   "week": "2026-12-02",
+   "player": "Keaton Wagler",
+   "pkey": "keaton wagler",
+   "stat": "reb",
+   "stat_label": "Rebounds",
+   "line": 2.5,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/189266615428707",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 1.556,
+     "under": 2.36
+    }
+   ],
+   "team": "LAC",
+   "opp": "MIN",
+   "position": "SG",
+   "game_id": "401910084",
+   "kickoff": "2026-12-02T22:30:00-05:00",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
+   "projection": 3.3,
+   "baseline": 3.1,
+   "matchup_pct": 15.1,
+   "matchup_factor": 1.151,
+   "def_rank": 7,
+   "def_n": 30,
+   "last10": [
+    2.0,
+    4.0,
+    2.0,
+    5.0,
+    7.0,
+    1.0,
+    2.0,
+    4.0,
+    2.0,
+    2.0
+   ],
+   "log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-13",
+     "lbl": "11/13",
+     "opp": "OKC",
+     "v": 2.0,
+     "ha": "home",
+     "min": 18
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-15",
+     "lbl": "11/15",
+     "opp": "CHA",
+     "v": 4.0,
+     "ha": "home",
+     "min": 28
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "opp": "UTAH",
+     "v": 2.0,
+     "ha": "home",
+     "min": 18
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "opp": "SA",
+     "v": 5.0,
+     "ha": "away",
+     "min": 17
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "opp": "DAL",
+     "v": 7.0,
+     "ha": "away",
+     "min": 19
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "opp": "HOU",
+     "v": 1.0,
+     "ha": "away",
+     "min": 17
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "opp": "MEM",
+     "v": 2.0,
+     "ha": "away",
+     "min": 21
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "opp": "NO",
+     "v": 4.0,
+     "ha": "home",
+     "min": 14
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "opp": "GS",
+     "v": 2.0,
+     "ha": "away",
+     "min": 19
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "opp": "PHX",
+     "v": 2.0,
+     "ha": "away",
+     "min": 15
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "vs": "POR",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "vs": "NY",
+     "v": 1.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "vs": "MEM",
+     "v": 15.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "vs": "BKN",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "vs": "OKC",
+     "v": 15.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "vs": "MEM",
+     "v": 12.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "vs": "SAC",
+     "v": 5.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "vs": "POR",
+     "v": 0.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "home",
+   "player_id": "5254165",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 8.3,
+   "league_avg": 7.2,
+   "games": 10,
+   "minutes": 17.2,
+   "cheat_side": "over",
+   "proj_edge_pct": 32.0,
+   "hit_rate_over": 0.4,
+   "model_prob_over": 0.672,
+   "side": "over",
+   "dec": 1.556,
+   "american": -180,
+   "title": "Over 2.5 Rebounds"
+  },
+  {
+   "kind": "prop",
+   "week": "2026-12-02",
    "player": "Max Strus",
    "pkey": "max strus",
    "stat": "fg3",
@@ -837,6 +1376,11 @@
      "book": "draftkings",
      "over": 2.22,
      "under": 1.617
+    },
+    {
+     "book": "fanduel",
+     "over": 2.36,
+     "under": 1.575
     }
    ],
    "team": "LAC",
@@ -1049,8 +1593,8 @@
     },
     {
      "book": "fanduel",
-     "over": 1.943,
-     "under": 1.82
+     "over": 1.962,
+     "under": 1.8
     }
    ],
    "team": "LAC",
@@ -1253,13 +1797,18 @@
    "stat": "ast",
    "stat_label": "Assists",
    "line": 4.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/133086291659401",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/132210778469043",
    "books": [
     {
      "book": "draftkings",
-     "over": 2.19,
-     "under": 1.637
+     "over": 2.24,
+     "under": 1.61
+    },
+    {
+     "book": "fanduel",
+     "over": 2.2,
+     "under": 1.649
     }
    ],
    "team": "MIN",
@@ -1450,8 +1999,8 @@
    "hit_rate_over": 0.3,
    "model_prob_over": 0.323,
    "side": "under",
-   "dec": 1.637,
-   "american": -157,
+   "dec": 1.649,
+   "american": -154,
    "title": "Under 4.5 Assists"
   },
   {
@@ -1681,8 +2230,13 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.813,
-     "under": 1.971
+     "over": 1.84,
+     "under": 1.935
+    },
+    {
+     "book": "fanduel",
+     "over": 1.943,
+     "under": 1.82
     }
    ],
    "team": "LAC",
@@ -1873,8 +2427,8 @@
    "hit_rate_over": 0.4,
    "model_prob_over": 0.287,
    "side": "under",
-   "dec": 1.971,
-   "american": -103,
+   "dec": 1.935,
+   "american": -107,
    "title": "Under 10.5 Points"
   },
   {
@@ -1890,8 +2444,13 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.813,
-     "under": 1.971
+     "over": 1.781,
+     "under": 2.0
+    },
+    {
+     "book": "fanduel",
+     "over": 1.893,
+     "under": 1.87
     }
    ],
    "team": "MIN",
@@ -2082,8 +2641,8 @@
    "hit_rate_over": 0.5,
    "model_prob_over": 0.279,
    "side": "under",
-   "dec": 1.971,
-   "american": -103,
+   "dec": 2.0,
+   "american": 100,
    "title": "Under 8.5 Points"
   },
   {
@@ -2099,8 +2658,13 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.98,
-     "under": 1.775
+     "over": 2.02,
+     "under": 1.741
+    },
+    {
+     "book": "fanduel",
+     "over": 2.16,
+     "under": 1.676
     }
    ],
    "team": "MIN",
@@ -2291,8 +2855,8 @@
    "hit_rate_over": 0.3,
    "model_prob_over": 0.315,
    "side": "under",
-   "dec": 1.775,
-   "american": -129,
+   "dec": 1.741,
+   "american": -135,
    "title": "Under 6.5 Rebounds"
   },
   {
@@ -2303,12 +2867,17 @@
    "stat": "fg3",
    "stat_label": "Threes Made",
    "line": 2.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/182855116122669",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/28529575844830",
    "books": [
     {
      "book": "draftkings",
-     "over": 2.05,
+     "over": 2.09,
+     "under": 1.699
+    },
+    {
+     "book": "fanduel",
+     "over": 2.08,
      "under": 1.725
     }
    ],
@@ -2723,6 +3292,215 @@
    "week": "2026-12-02",
    "player": "Trey Lyles",
    "pkey": "trey lyles",
+   "stat": "fg3",
+   "stat_label": "Threes Made",
+   "line": 1.5,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/174193794579140",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 2.02,
+     "under": 1.769
+    }
+   ],
+   "team": "MIN",
+   "opp": "LAC",
+   "position": "PF",
+   "game_id": "401910084",
+   "kickoff": "2026-12-02T22:30:00-05:00",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136196.png",
+   "projection": 1.3,
+   "baseline": 1.5,
+   "matchup_pct": -30.0,
+   "matchup_factor": 0.7,
+   "def_rank": 30,
+   "def_n": 30,
+   "last10": [
+    0.0,
+    2.0,
+    2.0,
+    2.0,
+    1.0,
+    0.0,
+    3.0,
+    1.0,
+    1.0,
+    3.0
+   ],
+   "log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-14",
+     "lbl": "11/14",
+     "opp": "CHI",
+     "v": 0.0,
+     "ha": "home",
+     "min": 19
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-16",
+     "lbl": "11/16",
+     "opp": "POR",
+     "v": 2.0,
+     "ha": "home",
+     "min": 19
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "opp": "POR",
+     "v": 2.0,
+     "ha": "home",
+     "min": 31
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "opp": "NY",
+     "v": 2.0,
+     "ha": "home",
+     "min": 16
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "opp": "MEM",
+     "v": 1.0,
+     "ha": "home",
+     "min": 12
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "opp": "BKN",
+     "v": 0.0,
+     "ha": "home",
+     "min": 24
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "opp": "OKC",
+     "v": 3.0,
+     "ha": "away",
+     "min": 23
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "opp": "MEM",
+     "v": 1.0,
+     "ha": "home",
+     "min": 23
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "opp": "SAC",
+     "v": 1.0,
+     "ha": "away",
+     "min": 21
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "opp": "POR",
+     "v": 3.0,
+     "ha": "away",
+     "min": 24
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "vs": "UTAH",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "vs": "SA",
+     "v": 2.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "vs": "DAL",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "vs": "HOU",
+     "v": 3.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "vs": "MEM",
+     "v": 1.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "vs": "NO",
+     "v": 0.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "vs": "GS",
+     "v": 5.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "vs": "PHX",
+     "v": 2.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "away",
+   "player_id": "3136196",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 1.4,
+   "league_avg": 2.3,
+   "games": 10,
+   "minutes": 23.0,
+   "cheat_side": "under",
+   "proj_edge_pct": -13.3,
+   "hit_rate_over": 0.5,
+   "model_prob_over": 0.421,
+   "side": "under",
+   "dec": 1.769,
+   "american": -130,
+   "title": "Under 1.5 Threes Made"
+  },
+  {
+   "kind": "prop",
+   "week": "2026-12-02",
+   "player": "Trey Lyles",
+   "pkey": "trey lyles",
    "stat": "reb",
    "stat_label": "Rebounds",
    "line": 5.5,
@@ -2733,6 +3511,11 @@
      "book": "draftkings",
      "over": 2.15,
      "under": 1.658
+    },
+    {
+     "book": "fanduel",
+     "over": 2.22,
+     "under": 1.641
     }
    ],
    "team": "MIN",
@@ -2940,13 +3723,13 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.671,
-     "under": 2.13
+     "over": 1.813,
+     "under": 1.935
     },
     {
      "book": "fanduel",
-     "over": 1.87,
-     "under": 1.901
+     "over": 1.885,
+     "under": 1.885
     }
    ],
    "team": "MIN",
@@ -3137,9 +3920,218 @@
    "hit_rate_over": 0.5,
    "model_prob_over": 0.605,
    "side": "over",
-   "dec": 1.87,
-   "american": -115,
+   "dec": 1.885,
+   "american": -113,
    "title": "Over 3.5 Assists"
+  },
+  {
+   "kind": "prop",
+   "week": "2026-12-02",
+   "player": "Terrence Shannon Jr.",
+   "pkey": "terrence shannon",
+   "stat": "reb",
+   "stat_label": "Rebounds",
+   "line": 3.5,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/165538193049118",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 1.575,
+     "under": 2.3
+    }
+   ],
+   "team": "MIN",
+   "opp": "LAC",
+   "position": "SG",
+   "game_id": "401910084",
+   "kickoff": "2026-12-02T22:30:00-05:00",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png",
+   "projection": 3.8,
+   "baseline": 3.3,
+   "matchup_pct": 32.1,
+   "matchup_factor": 1.321,
+   "def_rank": 1,
+   "def_n": 30,
+   "last10": [
+    6.0,
+    3.0,
+    1.0,
+    4.0,
+    5.0,
+    1.0,
+    2.0,
+    6.0,
+    4.0,
+    1.0
+   ],
+   "log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-14",
+     "lbl": "11/14",
+     "opp": "CHI",
+     "v": 6.0,
+     "ha": "home",
+     "min": 22
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-16",
+     "lbl": "11/16",
+     "opp": "POR",
+     "v": 3.0,
+     "ha": "home",
+     "min": 35
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "opp": "POR",
+     "v": 1.0,
+     "ha": "home",
+     "min": 24
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "opp": "NY",
+     "v": 4.0,
+     "ha": "home",
+     "min": 21
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "opp": "MEM",
+     "v": 5.0,
+     "ha": "home",
+     "min": 26
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "opp": "BKN",
+     "v": 1.0,
+     "ha": "home",
+     "min": 24
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "opp": "OKC",
+     "v": 2.0,
+     "ha": "away",
+     "min": 20
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "opp": "MEM",
+     "v": 6.0,
+     "ha": "home",
+     "min": 30
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "opp": "SAC",
+     "v": 4.0,
+     "ha": "away",
+     "min": 30
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "opp": "POR",
+     "v": 1.0,
+     "ha": "away",
+     "min": 29
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "vs": "UTAH",
+     "v": 8.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "vs": "SA",
+     "v": 10.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "vs": "DAL",
+     "v": 8.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "vs": "HOU",
+     "v": 1.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "vs": "MEM",
+     "v": 16.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "vs": "NO",
+     "v": 5.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "vs": "GS",
+     "v": 11.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-12-01",
+     "lbl": "12/1",
+     "vs": "PHX",
+     "v": 12.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "away",
+   "player_id": "4432847",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 9.5,
+   "league_avg": 7.2,
+   "games": 10,
+   "minutes": 26.6,
+   "cheat_side": "over",
+   "proj_edge_pct": 8.6,
+   "hit_rate_over": 0.5,
+   "model_prob_over": 0.566,
+   "side": "over",
+   "dec": 1.575,
+   "american": -174,
+   "title": "Over 3.5 Rebounds"
   },
   {
    "kind": "ml",
@@ -3187,43 +4179,43 @@
     },
     {
      "book": "fanduel",
-     "a": 2.42,
-     "b": 1.595
+     "a": 2.44,
+     "b": 1.581
     },
     {
      "book": "pinnacle",
-     "a": 2.45,
-     "b": 1.621
+     "a": 2.42,
+     "b": 1.633
     }
    ],
    "model_prob": 0.712,
    "model_edge": 11.18,
    "model_edge_txt": "+11.2%",
    "cheat_side": "away",
-   "pinnacle_line": "LAC +145 / MIN -161",
-   "fair_prob": 0.6018,
+   "pinnacle_line": "LAC +142 / MIN -158",
+   "fair_prob": 0.5971,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.6018,
-    0.6056
+    0.5971,
+    0.6008
    ],
    "devig_all": {
-    "multiplicative": 0.6018,
-    "additive": 0.6044,
-    "power": 0.6056
+    "multiplicative": 0.5971,
+    "additive": 0.5996,
+    "power": 0.6008
    },
-   "ev_pct": -3.77,
+   "ev_pct": -4.53,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.29,
-   "trusted_prob": 0.6065,
+   "kelly_pct": -7.56,
+   "trusted_prob": 0.6027,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.62,
-   "pinn_dec": 1.621
+   "second_ev": -2.97,
+   "pinn_dec": 1.633
   },
   {
    "kind": "spread",
@@ -3276,38 +4268,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 2.01,
-     "b": 1.885
+     "a": 1.99,
+     "b": 1.901
     }
    ],
    "model_prob": 0.61,
    "model_edge": 3.5,
    "model_edge_txt": "+3.5 pts",
    "cheat_side": "away",
-   "pinnacle_line": "LAC +3.5 101 / MIN -3.5 -113",
-   "fair_prob": 0.516,
+   "pinnacle_line": "LAC +3.5 -101 / MIN -3.5 -111",
+   "fair_prob": 0.5114,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.516,
-    0.5167
+    0.5114,
+    0.5119
    ],
    "devig_all": {
-    "multiplicative": 0.516,
-    "additive": 0.5165,
-    "power": 0.5167
+    "multiplicative": 0.5114,
+    "additive": 0.5118,
+    "power": 0.5119
    },
-   "ev_pct": -1.9,
+   "ev_pct": -2.78,
    "min_ev": 1.74,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.11,
-   "trusted_prob": 0.518,
+   "kelly_pct": -3.08,
+   "trusted_prob": 0.5144,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.31,
-   "pinn_dec": 1.885
+   "pinn_dec": 1.901
   }
  ],
  "matchups": [
@@ -14523,8 +15515,8 @@
   }
  ],
  "slate_units": {
-  "ev": 0.25,
+  "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-02T21:22:10-05:00"
+ "odds_as_of": "2026-12-02T21:32:38-05:00"
 }
