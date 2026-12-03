@@ -1,15 +1,38 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-02T21:53:34-05:00",
+ "generated_at": "2026-12-02T22:03:52-05:00",
  "season": 2027,
  "week": "2026-12-02",
  "day": "2026-12-02",
- "next_kickoff": "2026-12-02T22:00:00-05:00",
+ "next_kickoff": "2026-12-02T22:30:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_error": "401 Client Error: Unauthorized for url: https://api.sharpapi.io/api/v1/odds?league=ncaab&sportsbook=draftkings%2Cfanduel&is_live=false&limit=200&market=moneyline%2Cpoint_spread%2Ctotal_points&is_main_",
-  "pinnacle_game_lines": 57,
-  "pinnacle_unmatched": 0,
+  "book_game_lines": 6,
+  "book_unmatched": 21,
+  "book_unmatched_games": [
+   "Cal Poly @ CSU Northridge",
+   "Cal Poly @ CSUN",
+   "California Baptist @ UC San Diego",
+   "Eastern Washington @ Portland State",
+   "Idaho @ Northern Colorado",
+   "Idaho State @ Southern Utah",
+   "James Madison @ Elon",
+   "Missouri State @ Arkansas State",
+   "Montana @ Northern Arizona",
+   "Northern Illinois @ Green Bay",
+   "Pacific @ Nevada",
+   "Sacramento State @ CSU Fullerton",
+   "Sacramento State @ Cal State Fullerton",
+   "UC Davis @ North Dakota State",
+   "UC Riverside @ UC Irvine",
+   "UC Santa Barbara @ CSU Bakersfield",
+   "Utah Valley @ Long Beach State",
+   "Washington State @ Southern Illinois",
+   "Weber State @ Utah Tech",
+   "Western Illinois @ Indiana"
+  ],
+  "pinnacle_game_lines": 19,
+  "pinnacle_unmatched": 2,
   "pinnacle_as_of": "2026-12-02T21:53:34-05:00"
  },
  "settings": {
@@ -535,116 +558,12 @@
  },
  "games": [
   {
-   "game_id": "401911460",
-   "label": "Pacific @ Nevada",
-   "kickoff": "2026-12-02T22:00:00-05:00"
-  },
-  {
-   "game_id": "401917556",
-   "label": "Fresno St @ Santa Clara",
-   "kickoff": "2026-12-02T22:00:00-05:00"
-  },
-  {
-   "game_id": "401921066",
-   "label": "UNLV @ San Francisco",
-   "kickoff": "2026-12-02T22:00:00-05:00"
-  },
-  {
-   "game_id": "401929187",
-   "label": "Eastern Oregon @ Gonzaga",
-   "kickoff": "2026-12-02T22:00:00-05:00"
-  },
-  {
    "game_id": "401921879",
    "label": "Washington @ USC",
    "kickoff": "2026-12-02T22:30:00-05:00"
   }
  ],
  "game_model": [
-  {
-   "game_id": "401911460",
-   "home": "Nevada",
-   "away": "Pacific",
-   "kickoff": "2026-12-02T22:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 69.8,
-   "proj_away": 68.1,
-   "proj_margin": 1.6,
-   "proj_total": 137.9,
-   "home_win_prob": 0.559,
-   "model": "FULL",
-   "slope": 7.67,
-   "matchup_x": -0.178,
-   "home_em": 10.8,
-   "away_em": 3.6,
-   "home_t": 68.2,
-   "away_t": 65.0,
-   "league_avg": 108.0
-  },
-  {
-   "game_id": "401917556",
-   "home": "Santa Clara",
-   "away": "Fresno St",
-   "kickoff": "2026-12-02T22:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 82.6,
-   "proj_away": 81.2,
-   "proj_margin": 1.4,
-   "proj_total": 163.7,
-   "home_win_prob": 0.55,
-   "model": "FULL",
-   "slope": 7.67,
-   "matchup_x": -0.21,
-   "home_em": 10.1,
-   "away_em": 0.4,
-   "home_t": 72.9,
-   "away_t": 68.7,
-   "league_avg": 108.0
-  },
-  {
-   "game_id": "401921066",
-   "home": "San Francisco",
-   "away": "UNLV",
-   "kickoff": "2026-12-02T22:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 74.6,
-   "proj_away": 78.1,
-   "proj_margin": -3.5,
-   "proj_total": 152.7,
-   "home_win_prob": 0.374,
-   "model": "BASE",
-   "slope": 11.18,
-   "matchup_x": -0.584,
-   "home_em": -1.5,
-   "away_em": 5.8,
-   "home_t": 67.7,
-   "away_t": 72.1,
-   "league_avg": 108.0
-  },
-  {
-   "game_id": "401929187",
-   "home": "Gonzaga",
-   "away": "Eastern Oregon",
-   "kickoff": "2026-12-02T22:00:00-05:00",
-   "neutral": false,
-   "non_d1": "away",
-   "proj_home": 99.1,
-   "proj_away": 54.7,
-   "proj_margin": 44.4,
-   "proj_total": 153.7,
-   "home_win_prob": 1.0,
-   "model": "FULL",
-   "slope": 7.67,
-   "matchup_x": 5.399,
-   "home_em": 26.1,
-   "away_em": -29.1,
-   "home_t": 69.8,
-   "away_t": 68.2,
-   "league_avg": 108.0
-  },
   {
    "game_id": "401921879",
    "home": "USC",
@@ -669,11 +588,95 @@
  ],
  "combined": [],
  "ev": [],
- "cheat": [],
+ "cheat": [
+  {
+   "kind": "spread",
+   "week": "2026-12-02",
+   "player": "Washington @ USC",
+   "pkey": "401921879",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Washington +14.5",
+   "line": -14.5,
+   "side": "away",
+   "team": "Washington",
+   "opp": "USC",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/118755728417450",
+   "game_id": "401921879",
+   "kickoff": "2026-12-02T22:30:00-05:00",
+   "home": "USC",
+   "away": "Washington",
+   "dec": 1.885,
+   "american": -113,
+   "game_model": {
+    "game_id": "401921879",
+    "home": "USC",
+    "away": "Washington",
+    "kickoff": "2026-12-02T22:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 81.4,
+    "proj_away": 69.4,
+    "proj_margin": 12.0,
+    "proj_total": 150.8,
+    "home_win_prob": 0.862,
+    "model": "FULL",
+    "slope": 7.67,
+    "matchup_x": 1.174,
+    "home_em": 21.5,
+    "away_em": 9.4,
+    "home_t": 70.7,
+    "away_t": 67.5,
+    "league_avg": 108.0
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.03,
+     "b": 1.813
+    }
+   ],
+   "model_prob": 0.59,
+   "model_edge": 2.5,
+   "model_edge_txt": "+2.5 pts \u00b7 LEAN",
+   "cheat_side": "away",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "USC -14.5 103 / Washington +14.5 -123",
+   "fair_prob": 0.5282,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5282,
+    0.5301
+   ],
+   "devig_all": {
+    "multiplicative": 0.5282,
+    "additive": 0.5295,
+    "power": 0.5301
+   },
+   "ev_pct": -0.43,
+   "min_ev": 1.69,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -0.48,
+   "trusted_prob": 0.5287,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.813
+  }
+ ],
  "matchups": [],
  "slate_units": {
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-02T21:53:34-05:00"
+ "odds_as_of": "2026-12-02T22:03:52-05:00"
 }
