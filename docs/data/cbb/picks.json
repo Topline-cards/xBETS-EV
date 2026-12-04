@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-04T16:54:57-05:00",
+ "generated_at": "2026-12-04T17:05:50-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
@@ -8,7 +8,7 @@
  "status": {
   "odds_checked": true,
   "book_game_lines": 107,
-  "book_unmatched": 61,
+  "book_unmatched": 66,
   "book_unmatched_games": [
    "Appalachian State @ Kentucky",
    "Arizona @ St. John's",
@@ -18,6 +18,7 @@
    "Cleveland State @ Purdue Fort Wayne",
    "Colorado State @ Colorado",
    "Dayton @ Florida State",
+   "Denver @ SIU-Edwardsville",
    "Drake @ Michigan State",
    "ETSU @ VMI",
    "East Tennessee State @ VMI",
@@ -28,8 +29,7 @@
    "Furman @ UNC Greensboro",
    "Georgia State @ UL Monroe",
    "Georgia State @ ULM",
-   "Gonzaga @ UCLA",
-   "Hofstra @ LSU"
+   "Gonzaga @ UCLA"
   ],
   "pinnacle_game_lines": 324,
   "pinnacle_unmatched": 1,
@@ -1132,8 +1132,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.532,
-     "b": 2.58
+     "a": 1.5,
+     "b": 2.64
     },
     {
      "book": "pinnacle",
@@ -1167,7 +1167,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.31,
+   "second_ev": -1.73,
    "pinn_dec": 1.541
   },
   {
@@ -1915,8 +1915,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.926,
-     "b": 1.893
+     "a": 1.893,
+     "b": 1.926
     },
     {
      "book": "pinnacle",
@@ -1951,7 +1951,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.3,
+   "second_ev": -1.56,
    "pinn_dec": 1.99
   },
   {
@@ -3085,6 +3085,89 @@
   {
    "kind": "spread",
    "week": "2026-12-04",
+   "player": "Florida A&M @ Norfolk St",
+   "pkey": "401925899",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Florida A&M +7.5",
+   "line": -7.5,
+   "side": "away",
+   "team": "Florida A&M",
+   "opp": "Norfolk St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/102794184137481",
+   "game_id": "401925899",
+   "kickoff": "2026-12-04T20:30:00-05:00",
+   "home": "Norfolk St",
+   "away": "Florida A&M",
+   "dec": 1.855,
+   "american": -117,
+   "game_model": {
+    "game_id": "401925899",
+    "home": "Norfolk St",
+    "away": "Florida A&M",
+    "kickoff": "2026-12-04T20:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 71.9,
+    "proj_away": 68.0,
+    "proj_margin": 3.9,
+    "proj_total": 140.0,
+    "home_win_prob": 0.638,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 0.512,
+    "home_em": -19.0,
+    "away_em": -22.2,
+    "home_t": 67.0,
+    "away_t": 70.0,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.971,
+     "b": 1.855
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.98,
+     "b": 1.862
+    }
+   ],
+   "model_prob": 0.628,
+   "model_edge": 3.6,
+   "model_edge_txt": "+3.6 pts \u00b7 GOOD",
+   "cheat_side": "away",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Norfolk St -7.5 -102 / Florida A&M +7.5 -116",
+   "fair_prob": 0.5154,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5154,
+    0.5163
+   ],
+   "devig_all": {
+    "multiplicative": 0.5154,
+    "additive": 0.516,
+    "power": 0.5163
+   },
+   "ev_pct": -4.4,
+   "min_ev": 1.59,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -5.15,
+   "trusted_prob": 0.5201,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.862
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-04",
    "player": "Sacred Heart @ Marist",
    "pkey": "401924797",
    "stat": "spread",
@@ -3257,94 +3340,6 @@
    "tier": "single",
    "second_ev": -3.3,
    "pinn_dec": 1.917
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
-   "player": "Florida A&M @ Norfolk St",
-   "pkey": "401925899",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Florida A&M +6.5",
-   "line": -6.5,
-   "side": "away",
-   "team": "Florida A&M",
-   "opp": "Norfolk St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/231876726113272",
-   "game_id": "401925899",
-   "kickoff": "2026-12-04T20:30:00-05:00",
-   "home": "Norfolk St",
-   "away": "Florida A&M",
-   "dec": 1.98,
-   "american": -102,
-   "game_model": {
-    "game_id": "401925899",
-    "home": "Norfolk St",
-    "away": "Florida A&M",
-    "kickoff": "2026-12-04T20:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 71.9,
-    "proj_away": 68.0,
-    "proj_margin": 3.9,
-    "proj_total": 140.0,
-    "home_win_prob": 0.638,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.512,
-    "home_em": -19.0,
-    "away_em": -22.2,
-    "home_t": 67.0,
-    "away_t": 70.0,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.855,
-     "b": 1.971
-    },
-    {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.794,
-     "b": 2.06
-    }
-   ],
-   "model_prob": 0.593,
-   "model_edge": 2.6,
-   "model_edge_txt": "+2.6 pts \u00b7 LEAN",
-   "cheat_side": "away",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Norfolk St -6.5 -126 / Florida A&M +6.5 106",
-   "fair_prob": 0.4633,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4633,
-    0.4655
-   ],
-   "devig_all": {
-    "multiplicative": 0.4655,
-    "additive": 0.464,
-    "power": 0.4633
-   },
-   "ev_pct": -8.27,
-   "min_ev": 1.99,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -8.44,
-   "trusted_prob": 0.4716,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -4.21,
-   "pinn_dec": 2.06
   },
   {
    "kind": "spread",
@@ -3699,5 +3694,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T16:54:57-05:00"
+ "odds_as_of": "2026-12-04T17:05:50-05:00"
 }
