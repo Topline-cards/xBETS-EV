@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-04T15:50:29-05:00",
+ "generated_at": "2026-12-04T16:01:11-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
- "next_kickoff": "2026-12-04T16:00:00-05:00",
+ "next_kickoff": "2026-12-04T18:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 106,
-  "book_unmatched": 13,
+  "book_game_lines": 107,
+  "book_unmatched": 18,
   "book_unmatched_games": [
    "Appalachian State @ Kentucky",
    "Arizona @ St. John's",
@@ -16,13 +16,18 @@
    "Arizona State @ Oklahoma",
    "Citadel @ Western Carolina",
    "Dayton @ Florida State",
+   "East Tennessee State @ VMI",
+   "Eastern Michigan @ Ball State",
    "Florida Atlantic @ St. Bonaventure",
    "Gonzaga @ UCLA",
    "Louisville @ Michigan",
    "Memphis @ Baylor",
    "Nebraska @ Creighton",
+   "Northern Kentucky @ Detroit Mercy",
    "Providence @ Rhode Island",
-   "Purdue @ Iowa State"
+   "Purdue @ Iowa State",
+   "TCU @ Notre Dame",
+   "Youngstown St @ Robert Morris"
   ],
   "pinnacle_game_lines": 324,
   "pinnacle_unmatched": 1,
@@ -551,11 +556,6 @@
  },
  "games": [
   {
-   "game_id": "401926079",
-   "label": "Jarvis Chrstn @ Prairie View",
-   "kickoff": "2026-12-04T16:00:00-05:00"
-  },
-  {
    "game_id": "401911314",
    "label": "Brown @ Bryant",
    "kickoff": "2026-12-04T18:00:00-05:00"
@@ -657,27 +657,6 @@
   }
  ],
  "game_model": [
-  {
-   "game_id": "401926079",
-   "home": "Prairie View",
-   "away": "Jarvis Chrstn",
-   "kickoff": "2026-12-04T16:00:00-05:00",
-   "neutral": false,
-   "non_d1": "away",
-   "proj_home": 79.6,
-   "proj_away": 61.2,
-   "proj_margin": 18.4,
-   "proj_total": 140.8,
-   "home_win_prob": 0.953,
-   "model": "FULL",
-   "slope": 7.57,
-   "matchup_x": 2.033,
-   "home_em": -11.2,
-   "away_em": -29.0,
-   "home_t": 68.6,
-   "away_t": 68.4,
-   "league_avg": 107.6
-  },
   {
    "game_id": "401911314",
    "home": "Bryant",
@@ -2072,14 +2051,14 @@
    "side": "away",
    "team": "Grambling",
    "opp": "Tennessee St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/10624331844033",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/167868406714214",
    "game_id": "401911708",
    "kickoff": "2026-12-04T18:00:00-05:00",
    "home": "Tennessee St",
    "away": "Grambling",
-   "dec": 1.877,
-   "american": -114,
+   "dec": 1.893,
+   "american": -112,
    "game_model": {
     "game_id": "401911708",
     "home": "Tennessee St",
@@ -2104,8 +2083,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.971,
-     "b": 1.855
+     "a": 1.926,
+     "b": 1.893
     },
     {
      "book": "fanduel",
@@ -2136,16 +2115,16 @@
     "additive": 0.5023,
     "power": 0.5024
    },
-   "ev_pct": -5.73,
-   "min_ev": 1.66,
+   "ev_pct": -4.93,
+   "min_ev": 1.71,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.54,
-   "trusted_prob": 0.5083,
+   "kelly_pct": -5.52,
+   "trusted_prob": 0.5074,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.3,
+   "second_ev": -3.71,
    "pinn_dec": 1.909
   },
   {
@@ -2325,93 +2304,6 @@
    "pinn_dec": 1.893
   },
   {
-   "kind": "ml",
-   "week": "2026-12-04",
-   "player": "Mount St Marys @ Niagara",
-   "pkey": "401920925",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Niagara Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Niagara",
-   "opp": "Mount St Marys",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/18337165983484",
-   "game_id": "401920925",
-   "kickoff": "2026-12-04T18:30:00-05:00",
-   "home": "Niagara",
-   "away": "Mount St Marys",
-   "dec": 1.769,
-   "american": -130,
-   "game_model": {
-    "game_id": "401920925",
-    "home": "Niagara",
-    "away": "Mount St Marys",
-    "kickoff": "2026-12-04T18:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 75.6,
-    "proj_away": 72.5,
-    "proj_margin": 3.1,
-    "proj_total": 148.1,
-    "home_win_prob": 0.61,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.009,
-    "home_em": -17.2,
-    "away_em": -17.2,
-    "home_t": 69.1,
-    "away_t": 69.2,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.741,
-     "b": 2.14
-    },
-    {
-     "book": "fanduel",
-     "a": 1.769,
-     "b": 2.08
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.8,
-     "b": 2.07
-    }
-   ],
-   "model_prob": 0.61,
-   "model_edge": 6.96,
-   "model_edge_txt": "+7.0%",
-   "cheat_side": "home",
-   "pinnacle_line": "Niagara -125 / Mount St Marys +107",
-   "fair_prob": 0.5349,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5349,
-    0.5369
-   ],
-   "devig_all": {
-    "multiplicative": 0.5349,
-    "additive": 0.5362,
-    "power": 0.5369
-   },
-   "ev_pct": -5.38,
-   "min_ev": 1.32,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -6.99,
-   "trusted_prob": 0.541,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.46,
-   "pinn_dec": 1.8
-  },
-  {
    "kind": "total",
    "week": "2026-12-04",
    "player": "Brown @ Bryant",
@@ -2574,6 +2466,93 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.794
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-04",
+   "player": "Mount St Marys @ Niagara",
+   "pkey": "401920925",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Niagara Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Niagara",
+   "opp": "Mount St Marys",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/18337165983484",
+   "game_id": "401920925",
+   "kickoff": "2026-12-04T18:30:00-05:00",
+   "home": "Niagara",
+   "away": "Mount St Marys",
+   "dec": 1.758,
+   "american": -132,
+   "game_model": {
+    "game_id": "401920925",
+    "home": "Niagara",
+    "away": "Mount St Marys",
+    "kickoff": "2026-12-04T18:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 75.6,
+    "proj_away": 72.5,
+    "proj_margin": 3.1,
+    "proj_total": 148.1,
+    "home_win_prob": 0.61,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 0.009,
+    "home_em": -17.2,
+    "away_em": -17.2,
+    "home_t": 69.1,
+    "away_t": 69.2,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.741,
+     "b": 2.14
+    },
+    {
+     "book": "fanduel",
+     "a": 1.758,
+     "b": 2.1
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.8,
+     "b": 2.07
+    }
+   ],
+   "model_prob": 0.61,
+   "model_edge": 6.57,
+   "model_edge_txt": "+6.6%",
+   "cheat_side": "home",
+   "pinnacle_line": "Niagara -125 / Mount St Marys +107",
+   "fair_prob": 0.5349,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5349,
+    0.5369
+   ],
+   "devig_all": {
+    "multiplicative": 0.5349,
+    "additive": 0.5362,
+    "power": 0.5369
+   },
+   "ev_pct": -5.97,
+   "min_ev": 1.29,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -7.87,
+   "trusted_prob": 0.5417,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.06,
+   "pinn_dec": 1.8
   },
   {
    "kind": "spread",
@@ -3708,5 +3687,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T15:50:29-05:00"
+ "odds_as_of": "2026-12-04T16:01:11-05:00"
 }
