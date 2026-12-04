@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-04T17:50:56-05:00",
+ "generated_at": "2026-12-04T18:01:56-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
- "next_kickoff": "2026-12-04T18:00:00-05:00",
+ "next_kickoff": "2026-12-04T18:30:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 106,
-  "book_unmatched": 85,
+  "book_game_lines": 86,
+  "book_unmatched": 92,
   "book_unmatched_games": [
    "Appalachian State @ Kentucky",
    "Arizona @ St. John's",
@@ -21,6 +21,7 @@
    "Citadel @ Western Carolina",
    "Cleveland State @ Purdue Fort Wayne",
    "Colorado State @ Colorado",
+   "Columbia @ New Haven",
    "Dayton @ Florida State",
    "Denver @ SIU Edwardsville",
    "Denver @ SIU-Edwardsville",
@@ -28,12 +29,11 @@
    "ETSU @ VMI",
    "East Tennessee State @ VMI",
    "Eastern Michigan @ Ball State",
-   "Eastern Washington @ Northern Colorado",
-   "Florida Atlantic @ Saint Bonaventure"
+   "Eastern Washington @ Northern Colorado"
   ],
-  "pinnacle_game_lines": 324,
+  "pinnacle_game_lines": 267,
   "pinnacle_unmatched": 1,
-  "pinnacle_as_of": "2026-12-04T17:39:59-05:00"
+  "pinnacle_as_of": "2026-12-04T18:01:56-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -558,21 +558,6 @@
  },
  "games": [
   {
-   "game_id": "401911314",
-   "label": "Brown @ Bryant",
-   "kickoff": "2026-12-04T18:00:00-05:00"
-  },
-  {
-   "game_id": "401911708",
-   "label": "Grambling @ Tennessee St",
-   "kickoff": "2026-12-04T18:00:00-05:00"
-  },
-  {
-   "game_id": "401924706",
-   "label": "Columbia @ New Haven",
-   "kickoff": "2026-12-04T18:00:00-05:00"
-  },
-  {
    "game_id": "401920925",
    "label": "Mount St Marys @ Niagara",
    "kickoff": "2026-12-04T18:30:00-05:00"
@@ -659,69 +644,6 @@
   }
  ],
  "game_model": [
-  {
-   "game_id": "401911314",
-   "home": "Bryant",
-   "away": "Brown",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 66.5,
-   "proj_away": 64.3,
-   "proj_margin": 2.2,
-   "proj_total": 130.8,
-   "home_win_prob": 0.578,
-   "model": "FULL",
-   "slope": 7.57,
-   "matchup_x": -0.111,
-   "home_em": -11.4,
-   "away_em": -9.6,
-   "home_t": 66.7,
-   "away_t": 66.8,
-   "league_avg": 107.6
-  },
-  {
-   "game_id": "401911708",
-   "home": "Tennessee St",
-   "away": "Grambling",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "neutral": true,
-   "non_d1": null,
-   "proj_home": 75.9,
-   "proj_away": 75.3,
-   "proj_margin": 0.6,
-   "proj_total": 151.2,
-   "home_win_prob": 0.52,
-   "model": "FULL",
-   "slope": 7.57,
-   "matchup_x": 0.074,
-   "home_em": -2.6,
-   "away_em": -10.6,
-   "home_t": 71.6,
-   "away_t": 69.5,
-   "league_avg": 107.6
-  },
-  {
-   "game_id": "401924706",
-   "home": "New Haven",
-   "away": "Columbia",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 61.4,
-   "proj_away": 65.5,
-   "proj_margin": -4.1,
-   "proj_total": 126.9,
-   "home_win_prob": 0.355,
-   "model": "FULL",
-   "slope": 7.57,
-   "matchup_x": -0.935,
-   "home_em": -14.8,
-   "away_em": -1.1,
-   "home_t": 64.3,
-   "away_t": 67.3,
-   "league_avg": 107.6
-  },
   {
    "game_id": "401920925",
    "home": "Niagara",
@@ -1137,38 +1059,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.541,
-     "b": 2.67
+     "a": 1.526,
+     "b": 2.71
     }
    ],
    "model_prob": 0.884,
    "model_edge": 25.31,
    "model_edge_txt": "+25.3%",
    "cheat_side": "home",
-   "pinnacle_line": "Illinois -185 / UConn +167",
-   "fair_prob": 0.6341,
+   "pinnacle_line": "Illinois -190 / UConn +171",
+   "fair_prob": 0.6398,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.6341,
-    0.6387
+    0.6398,
+    0.6448
    ],
    "devig_all": {
-    "multiplicative": 0.6341,
-    "additive": 0.6372,
-    "power": 0.6387
+    "multiplicative": 0.6398,
+    "additive": 0.6432,
+    "power": 0.6448
    },
-   "ev_pct": -3.56,
+   "ev_pct": -2.69,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.83,
-   "trusted_prob": 0.6387,
+   "kelly_pct": -5.17,
+   "trusted_prob": 0.6433,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.01,
-   "pinn_dec": 1.541
+   "pinn_dec": 1.526
   },
   {
    "kind": "ml",
@@ -1256,93 +1178,6 @@
    "tier": "single",
    "second_ev": -3.55,
    "pinn_dec": 1.73
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-04",
-   "player": "Grambling @ Tennessee St",
-   "pkey": "401911708",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Grambling Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Grambling",
-   "opp": "Tennessee St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/185229635406749",
-   "game_id": "401911708",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "home": "Tennessee St",
-   "away": "Grambling",
-   "dec": 3.95,
-   "american": 295,
-   "game_model": {
-    "game_id": "401911708",
-    "home": "Tennessee St",
-    "away": "Grambling",
-    "kickoff": "2026-12-04T18:00:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 75.9,
-    "proj_away": 75.3,
-    "proj_margin": 0.6,
-    "proj_total": 151.2,
-    "home_win_prob": 0.52,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.074,
-    "home_em": -2.6,
-    "away_em": -10.6,
-    "home_t": 71.6,
-    "away_t": 69.5,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.267,
-     "b": 3.95
-    },
-    {
-     "book": "fanduel",
-     "a": 1.286,
-     "b": 3.8
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.273,
-     "b": 3.95
-    }
-   ],
-   "model_prob": 0.48,
-   "model_edge": 23.71,
-   "model_edge_txt": "+23.7%",
-   "cheat_side": "away",
-   "pinnacle_line": "Tennessee St -366 / Grambling +295",
-   "fair_prob": 0.2285,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.2285,
-    0.2437
-   ],
-   "devig_all": {
-    "multiplicative": 0.2437,
-    "additive": 0.2338,
-    "power": 0.2285
-   },
-   "ev_pct": -9.75,
-   "min_ev": 6.95,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.3,
-   "trusted_prob": 0.2334,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -6.24,
-   "pinn_dec": 3.95
   },
   {
    "kind": "ml",
@@ -1608,89 +1443,89 @@
   {
    "kind": "ml",
    "week": "2026-12-04",
-   "player": "Columbia @ New Haven",
-   "pkey": "401924706",
+   "player": "Florida A&M @ Norfolk St",
+   "pkey": "401925899",
    "stat": "ml",
    "stat_label": "Moneyline",
-   "title": "New Haven Moneyline",
+   "title": "Florida A&M Moneyline",
    "line": null,
-   "side": "home",
-   "team": "New Haven",
-   "opp": "Columbia",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/236897511382833",
-   "game_id": "401924706",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "home": "New Haven",
-   "away": "Columbia",
-   "dec": 4.3,
-   "american": 330,
+   "side": "away",
+   "team": "Florida A&M",
+   "opp": "Norfolk St",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/121254154183372",
+   "game_id": "401925899",
+   "kickoff": "2026-12-04T20:30:00-05:00",
+   "home": "Norfolk St",
+   "away": "Florida A&M",
+   "dec": 3.6,
+   "american": 260,
    "game_model": {
-    "game_id": "401924706",
-    "home": "New Haven",
-    "away": "Columbia",
-    "kickoff": "2026-12-04T18:00:00-05:00",
-    "neutral": false,
+    "game_id": "401925899",
+    "home": "Norfolk St",
+    "away": "Florida A&M",
+    "kickoff": "2026-12-04T20:30:00-05:00",
+    "neutral": true,
     "non_d1": null,
-    "proj_home": 61.4,
-    "proj_away": 65.5,
-    "proj_margin": -4.1,
-    "proj_total": 126.9,
-    "home_win_prob": 0.355,
+    "proj_home": 71.9,
+    "proj_away": 68.0,
+    "proj_margin": 3.9,
+    "proj_total": 140.0,
+    "home_win_prob": 0.638,
     "model": "FULL",
     "slope": 7.57,
-    "matchup_x": -0.935,
-    "home_em": -14.8,
-    "away_em": -1.1,
-    "home_t": 64.3,
-    "away_t": 67.3,
+    "matchup_x": 0.512,
+    "home_em": -19.0,
+    "away_em": -22.2,
+    "home_t": 67.0,
+    "away_t": 70.0,
     "league_avg": 107.6
    },
    "books": [
     {
      "book": "draftkings",
-     "a": 4.3,
-     "b": 1.235
+     "a": 1.328,
+     "b": 3.45
     },
     {
      "book": "fanduel",
-     "a": 4.1,
-     "b": 1.26
+     "a": 1.313,
+     "b": 3.6
     },
     {
      "book": "pinnacle",
-     "a": 4.2,
-     "b": 1.249
+     "a": 1.29,
+     "b": 3.8
     }
    ],
-   "model_prob": 0.355,
-   "model_edge": 13.19,
-   "model_edge_txt": "+13.2%",
-   "cheat_side": "home",
-   "pinnacle_line": "New Haven +320 / Columbia -402",
-   "fair_prob": 0.213,
+   "model_prob": 0.362,
+   "model_edge": 9.47,
+   "model_edge_txt": "+9.5%",
+   "cheat_side": "away",
+   "pinnacle_line": "Norfolk St -345 / Florida A&M +280",
+   "fair_prob": 0.2389,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.213,
-    0.2292
+    0.2389,
+    0.2534
    ],
    "devig_all": {
-    "multiplicative": 0.2292,
-    "additive": 0.2187,
-    "power": 0.213
+    "multiplicative": 0.2534,
+    "additive": 0.244,
+    "power": 0.2389
    },
-   "ev_pct": -8.39,
-   "min_ev": 7.3,
+   "ev_pct": -13.98,
+   "min_ev": 6.6,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.54,
-   "trusted_prob": 0.2169,
+   "kelly_pct": -5.38,
+   "trusted_prob": 0.2467,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -5.5,
-   "pinn_dec": 4.2
+   "second_ev": -5.19,
+   "pinn_dec": 3.8
   },
   {
    "kind": "ml",
@@ -1920,8 +1755,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.99,
-     "b": 1.877
+     "a": 1.962,
+     "b": 1.909
     }
    ],
    "model_prob": 0.783,
@@ -1929,205 +1764,30 @@
    "model_edge_txt": "+8.6 pts \u00b7 STRONG",
    "cheat_side": "home",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "Illinois -4.5 -101 / UConn +4.5 -114",
-   "fair_prob": 0.4846,
+   "pinnacle_line": "Illinois -4.5 -104 / UConn +4.5 -110",
+   "fair_prob": 0.4928,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4846,
-    0.4854
+    0.4928,
+    0.4932
    ],
    "devig_all": {
-    "multiplicative": 0.4854,
-    "additive": 0.4849,
-    "power": 0.4846
+    "multiplicative": 0.4932,
+    "additive": 0.4929,
+    "power": 0.4928
    },
-   "ev_pct": -6.66,
+   "ev_pct": -5.08,
    "min_ev": 1.82,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -7.19,
-   "trusted_prob": 0.4915,
+   "kelly_pct": -5.49,
+   "trusted_prob": 0.4981,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -2.87,
-   "pinn_dec": 1.99
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-04",
-   "player": "Florida A&M @ Norfolk St",
-   "pkey": "401925899",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Florida A&M Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Florida A&M",
-   "opp": "Norfolk St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/158153446415341",
-   "game_id": "401925899",
-   "kickoff": "2026-12-04T20:30:00-05:00",
-   "home": "Norfolk St",
-   "away": "Florida A&M",
-   "dec": 3.45,
-   "american": 245,
-   "game_model": {
-    "game_id": "401925899",
-    "home": "Norfolk St",
-    "away": "Florida A&M",
-    "kickoff": "2026-12-04T20:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 71.9,
-    "proj_away": 68.0,
-    "proj_margin": 3.9,
-    "proj_total": 140.0,
-    "home_win_prob": 0.638,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.512,
-    "home_em": -19.0,
-    "away_em": -22.2,
-    "home_t": 67.0,
-    "away_t": 70.0,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.328,
-     "b": 3.45
-    },
-    {
-     "book": "fanduel",
-     "a": 1.351,
-     "b": 3.35
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.321,
-     "b": 3.56
-    }
-   ],
-   "model_prob": 0.362,
-   "model_edge": 8.41,
-   "model_edge_txt": "+8.4%",
-   "cheat_side": "away",
-   "pinnacle_line": "Norfolk St -312 / Florida A&M +256",
-   "fair_prob": 0.2574,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.2574,
-    0.2706
-   ],
-   "devig_all": {
-    "multiplicative": 0.2706,
-    "additive": 0.2619,
-    "power": 0.2574
-   },
-   "ev_pct": -11.21,
-   "min_ev": 6.4,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.57,
-   "trusted_prob": 0.2639,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -5.17,
-   "pinn_dec": 3.56
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
-   "player": "Grambling @ Tennessee St",
-   "pkey": "401911708",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Grambling +8.5",
-   "line": -8.5,
-   "side": "away",
-   "team": "Grambling",
-   "opp": "Tennessee St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/167868406714214",
-   "game_id": "401911708",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "home": "Tennessee St",
-   "away": "Grambling",
-   "dec": 1.893,
-   "american": -112,
-   "game_model": {
-    "game_id": "401911708",
-    "home": "Tennessee St",
-    "away": "Grambling",
-    "kickoff": "2026-12-04T18:00:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 75.9,
-    "proj_away": 75.3,
-    "proj_margin": 0.6,
-    "proj_total": 151.2,
-    "home_win_prob": 0.52,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.074,
-    "home_em": -2.6,
-    "away_em": -10.6,
-    "home_t": 71.6,
-    "away_t": 69.5,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.926,
-     "b": 1.893
-    },
-    {
-     "book": "fanduel",
-     "a": 1.943,
-     "b": 1.877
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.971,
-     "b": 1.87
-    }
-   ],
-   "model_prob": 0.764,
-   "model_edge": 7.9,
-   "model_edge_txt": "+7.9 pts \u00b7 STRONG",
-   "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Tennessee St -8.5 -103 / Grambling +8.5 -115",
-   "fair_prob": 0.5131,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5131,
-    0.514
-   ],
-   "devig_all": {
-    "multiplicative": 0.5131,
-    "additive": 0.5137,
-    "power": 0.514
-   },
-   "ev_pct": -2.86,
-   "min_ev": 1.71,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.2,
-   "trusted_prob": 0.5162,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.71,
-   "pinn_dec": 1.87
+   "pinn_dec": 1.962
   },
   {
    "kind": "spread",
@@ -2650,93 +2310,6 @@
    "pinn_dec": 1.676
   },
   {
-   "kind": "total",
-   "week": "2026-12-04",
-   "player": "Brown @ Bryant",
-   "pkey": "401911314",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 136.5",
-   "line": 136.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/228410287904876",
-   "game_id": "401911314",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "home": "Bryant",
-   "away": "Brown",
-   "dec": 1.952,
-   "american": -105,
-   "game_model": {
-    "game_id": "401911314",
-    "home": "Bryant",
-    "away": "Brown",
-    "kickoff": "2026-12-04T18:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 66.5,
-    "proj_away": 64.3,
-    "proj_margin": 2.2,
-    "proj_total": 130.8,
-    "home_win_prob": 0.578,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": -0.111,
-    "home_em": -11.4,
-    "away_em": -9.6,
-    "home_t": 66.7,
-    "away_t": 66.8,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.87,
-     "b": 1.952
-    },
-    {
-     "book": "draftkings",
-     "a": 1.87,
-     "b": 1.952
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.8,
-     "b": 2.01
-    }
-   ],
-   "model_prob": 0.648,
-   "model_edge": 5.7,
-   "model_edge_txt": "+5.7 pts",
-   "cheat_side": "under",
-   "pinnacle_line": "136.5 o-125/u101",
-   "fair_prob": 0.4702,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4702,
-    0.4724
-   ],
-   "devig_all": {
-    "multiplicative": 0.4724,
-    "additive": 0.471,
-    "power": 0.4702
-   },
-   "ev_pct": -8.21,
-   "min_ev": 1.9,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -8.63,
-   "trusted_prob": 0.4786,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -4.64,
-   "pinn_dec": 2.01
-  },
-  {
    "kind": "spread",
    "week": "2026-12-04",
    "player": "Manhattan @ Fairfield",
@@ -2914,94 +2487,6 @@
   {
    "kind": "spread",
    "week": "2026-12-04",
-   "player": "Columbia @ New Haven",
-   "pkey": "401924706",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "New Haven +8.5",
-   "line": 8.5,
-   "side": "home",
-   "team": "New Haven",
-   "opp": "Columbia",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/130553468437849",
-   "game_id": "401924706",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "home": "New Haven",
-   "away": "Columbia",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401924706",
-    "home": "New Haven",
-    "away": "Columbia",
-    "kickoff": "2026-12-04T18:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 61.4,
-    "proj_away": 65.5,
-    "proj_margin": -4.1,
-    "proj_total": 126.9,
-    "home_win_prob": 0.355,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": -0.935,
-    "home_em": -14.8,
-    "away_em": -1.1,
-    "home_t": 64.3,
-    "away_t": 67.3,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.87,
-     "b": 1.952
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.909,
-     "b": 1.943
-    }
-   ],
-   "model_prob": 0.655,
-   "model_edge": 4.4,
-   "model_edge_txt": "+4.4 pts \u00b7 GOOD",
-   "cheat_side": "home",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "New Haven +8.5 -110 / Columbia -8.5 -106",
-   "fair_prob": 0.5044,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5044,
-    0.5047
-   ],
-   "devig_all": {
-    "multiplicative": 0.5044,
-    "additive": 0.5046,
-    "power": 0.5047
-   },
-   "ev_pct": -3.71,
-   "min_ev": 1.76,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.08,
-   "trusted_prob": 0.5083,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.5,
-   "pinn_dec": 1.909
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
    "player": "Merrimack @ Siena",
    "pkey": "401924812",
    "stat": "spread",
@@ -3100,8 +2585,8 @@
    "kickoff": "2026-12-04T20:30:00-05:00",
    "home": "Norfolk St",
    "away": "Florida A&M",
-   "dec": 1.855,
-   "american": -117,
+   "dec": 1.926,
+   "american": -108,
    "game_model": {
     "game_id": "401925899",
     "home": "Norfolk St",
@@ -3126,13 +2611,18 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.971,
-     "b": 1.855
+     "a": 1.893,
+     "b": 1.926
+    },
+    {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
     },
     {
      "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.862
+     "a": 1.862,
+     "b": 2.0
     }
    ],
    "model_prob": 0.628,
@@ -3140,30 +2630,30 @@
    "model_edge_txt": "+3.6 pts \u00b7 GOOD",
    "cheat_side": "away",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "Norfolk St -7.5 -102 / Florida A&M +7.5 -116",
-   "fair_prob": 0.5154,
-   "fair_method": "multiplicative",
+   "pinnacle_line": "Norfolk St -7.5 -116 / Florida A&M +7.5 100",
+   "fair_prob": 0.4811,
+   "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5154,
-    0.5163
+    0.4811,
+    0.4821
    ],
    "devig_all": {
-    "multiplicative": 0.5154,
-    "additive": 0.516,
-    "power": 0.5163
+    "multiplicative": 0.4821,
+    "additive": 0.4815,
+    "power": 0.4811
    },
-   "ev_pct": -4.4,
-   "min_ev": 1.59,
+   "ev_pct": -7.33,
+   "min_ev": 1.82,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.15,
-   "trusted_prob": 0.5201,
+   "kelly_pct": -7.92,
+   "trusted_prob": 0.4888,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.862
+   "second_ev": -3.7,
+   "pinn_dec": 2.0
   },
   {
    "kind": "spread",
@@ -3689,5 +3179,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T17:50:56-05:00"
+ "odds_as_of": "2026-12-04T18:01:56-05:00"
 }
