@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-04T18:24:00-05:00",
+ "generated_at": "2026-12-04T18:35:02-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
- "next_kickoff": "2026-12-04T18:30:00-05:00",
+ "next_kickoff": "2026-12-04T19:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 87,
-  "book_unmatched": 94,
+  "book_game_lines": 83,
+  "book_unmatched": 100,
   "book_unmatched_games": [
    "Appalachian State @ Kentucky",
    "Arizona @ St. John's",
@@ -31,8 +31,8 @@
    "East Tennessee State @ VMI",
    "Eastern Michigan @ Ball State"
   ],
-  "pinnacle_game_lines": 267,
-  "pinnacle_unmatched": 1,
+  "pinnacle_game_lines": 248,
+  "pinnacle_unmatched": 2,
   "pinnacle_as_of": "2026-12-04T18:24:00-05:00"
  },
  "settings": {
@@ -558,11 +558,6 @@
  },
  "games": [
   {
-   "game_id": "401920925",
-   "label": "Mount St Marys @ Niagara",
-   "kickoff": "2026-12-04T18:30:00-05:00"
-  },
-  {
    "game_id": "401913532",
    "label": "UConn @ Illinois",
    "kickoff": "2026-12-04T19:00:00-05:00"
@@ -644,27 +639,6 @@
   }
  ],
  "game_model": [
-  {
-   "game_id": "401920925",
-   "home": "Niagara",
-   "away": "Mount St Marys",
-   "kickoff": "2026-12-04T18:30:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 75.6,
-   "proj_away": 72.5,
-   "proj_margin": 3.1,
-   "proj_total": 148.1,
-   "home_win_prob": 0.61,
-   "model": "FULL",
-   "slope": 7.57,
-   "matchup_x": 0.009,
-   "home_em": -17.2,
-   "away_em": -17.2,
-   "home_t": 69.1,
-   "away_t": 69.2,
-   "league_avg": 107.6
-  },
   {
    "game_id": "401913532",
    "home": "Illinois",
@@ -1008,93 +982,6 @@
   {
    "kind": "ml",
    "week": "2026-12-04",
-   "player": "UConn @ Illinois",
-   "pkey": "401913532",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Illinois Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Illinois",
-   "opp": "UConn",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/111738372034461",
-   "game_id": "401913532",
-   "kickoff": "2026-12-04T19:00:00-05:00",
-   "home": "Illinois",
-   "away": "UConn",
-   "dec": 1.521,
-   "american": -192,
-   "game_model": {
-    "game_id": "401913532",
-    "home": "Illinois",
-    "away": "UConn",
-    "kickoff": "2026-12-04T19:00:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 87.8,
-    "proj_away": 74.7,
-    "proj_margin": 13.1,
-    "proj_total": 162.5,
-    "home_win_prob": 0.884,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 1.736,
-    "home_em": 32.5,
-    "away_em": 25.1,
-    "home_t": 74.6,
-    "away_t": 66.1,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.521,
-     "b": 2.6
-    },
-    {
-     "book": "fanduel",
-     "a": 1.5,
-     "b": 2.64
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.524,
-     "b": 2.72
-    }
-   ],
-   "model_prob": 0.884,
-   "model_edge": 25.31,
-   "model_edge_txt": "+25.3%",
-   "cheat_side": "home",
-   "pinnacle_line": "Illinois -191 / UConn +172",
-   "fair_prob": 0.6409,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6409,
-    0.6459
-   ],
-   "devig_all": {
-    "multiplicative": 0.6409,
-    "additive": 0.6443,
-    "power": 0.6459
-   },
-   "ev_pct": -2.52,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.83,
-   "trusted_prob": 0.6442,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.01,
-   "pinn_dec": 1.524
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-04",
    "player": "Rider @ Canisius",
    "pkey": "401920281",
    "stat": "ml",
@@ -1182,6 +1069,93 @@
   {
    "kind": "ml",
    "week": "2026-12-04",
+   "player": "UConn @ Illinois",
+   "pkey": "401913532",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Illinois Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Illinois",
+   "opp": "UConn",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/154228443123516",
+   "game_id": "401913532",
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "home": "Illinois",
+   "away": "UConn",
+   "dec": 1.5,
+   "american": -200,
+   "game_model": {
+    "game_id": "401913532",
+    "home": "Illinois",
+    "away": "UConn",
+    "kickoff": "2026-12-04T19:00:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 87.8,
+    "proj_away": 74.7,
+    "proj_margin": 13.1,
+    "proj_total": 162.5,
+    "home_win_prob": 0.884,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 1.736,
+    "home_em": 32.5,
+    "away_em": 25.1,
+    "home_t": 74.6,
+    "away_t": 66.1,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.488,
+     "b": 2.7
+    },
+    {
+     "book": "fanduel",
+     "a": 1.5,
+     "b": 2.64
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.524,
+     "b": 2.72
+    }
+   ],
+   "model_prob": 0.884,
+   "model_edge": 24.63,
+   "model_edge_txt": "+24.6%",
+   "cheat_side": "home",
+   "pinnacle_line": "Illinois -191 / UConn +172",
+   "fair_prob": 0.6409,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.6409,
+    0.6459
+   ],
+   "devig_all": {
+    "multiplicative": 0.6409,
+    "additive": 0.6443,
+    "power": 0.6459
+   },
+   "ev_pct": -3.86,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -7.73,
+   "trusted_prob": 0.6461,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.3,
+   "pinn_dec": 1.524
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-04",
    "player": "Kansas St @ Seton Hall",
    "pkey": "401909801",
    "stat": "ml",
@@ -1223,8 +1197,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.29,
-     "b": 3.75
+     "a": 1.294,
+     "b": 3.7
     },
     {
      "book": "fanduel",
@@ -1263,7 +1237,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -0.82,
+   "second_ev": -1.24,
    "pinn_dec": 1.297
   },
   {
@@ -1530,6 +1504,93 @@
   {
    "kind": "ml",
    "week": "2026-12-04",
+   "player": "Sacred Heart @ Marist",
+   "pkey": "401924797",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Sacred Heart Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Sacred Heart",
+   "opp": "Marist",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/156958909551186",
+   "game_id": "401924797",
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "home": "Marist",
+   "away": "Sacred Heart",
+   "dec": 2.16,
+   "american": 116,
+   "game_model": {
+    "game_id": "401924797",
+    "home": "Marist",
+    "away": "Sacred Heart",
+    "kickoff": "2026-12-04T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 72.3,
+    "proj_away": 73.3,
+    "proj_margin": -1.0,
+    "proj_total": 145.6,
+    "home_win_prob": 0.465,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": -0.524,
+    "home_em": -9.3,
+    "away_em": -13.5,
+    "home_t": 66.2,
+    "away_t": 69.0,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.741,
+     "b": 2.14
+    },
+    {
+     "book": "fanduel",
+     "a": 1.725,
+     "b": 2.16
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.752,
+     "b": 2.13
+    }
+   ],
+   "model_prob": 0.535,
+   "model_edge": 9.1,
+   "model_edge_txt": "+9.1%",
+   "cheat_side": "away",
+   "pinnacle_line": "Marist -133 / Sacred Heart +113",
+   "fair_prob": 0.4484,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.4484,
+    0.4513
+   ],
+   "devig_all": {
+    "multiplicative": 0.4513,
+    "additive": 0.4494,
+    "power": 0.4484
+   },
+   "ev_pct": -3.15,
+   "min_ev": 2.56,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -2.72,
+   "trusted_prob": 0.4513,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.8,
+   "pinn_dec": 2.13
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-04",
    "player": "Quinnipiac @ Iona",
    "pkey": "401921193",
    "stat": "ml",
@@ -1613,88 +1674,6 @@
    "tier": "single",
    "second_ev": -4.58,
    "pinn_dec": 2.39
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-04",
-   "player": "Sacred Heart @ Marist",
-   "pkey": "401924797",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Sacred Heart Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Sacred Heart",
-   "opp": "Marist",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/115392458761494",
-   "game_id": "401924797",
-   "kickoff": "2026-12-04T19:00:00-05:00",
-   "home": "Marist",
-   "away": "Sacred Heart",
-   "dec": 2.14,
-   "american": 114,
-   "game_model": {
-    "game_id": "401924797",
-    "home": "Marist",
-    "away": "Sacred Heart",
-    "kickoff": "2026-12-04T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 72.3,
-    "proj_away": 73.3,
-    "proj_margin": -1.0,
-    "proj_total": 145.6,
-    "home_win_prob": 0.465,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": -0.524,
-    "home_em": -9.3,
-    "away_em": -13.5,
-    "home_t": 66.2,
-    "away_t": 69.0,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.741,
-     "b": 2.14
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.752,
-     "b": 2.13
-    }
-   ],
-   "model_prob": 0.535,
-   "model_edge": 8.64,
-   "model_edge_txt": "+8.6%",
-   "cheat_side": "away",
-   "pinnacle_line": "Marist -133 / Sacred Heart +113",
-   "fair_prob": 0.4484,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4484,
-    0.4513
-   ],
-   "devig_all": {
-    "multiplicative": 0.4513,
-    "additive": 0.4494,
-    "power": 0.4484
-   },
-   "ev_pct": -4.05,
-   "min_ev": 2.49,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.55,
-   "trusted_prob": 0.4522,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 2.13
   },
   {
    "kind": "spread",
@@ -2043,93 +2022,6 @@
    "pinn_dec": 1.794
   },
   {
-   "kind": "ml",
-   "week": "2026-12-04",
-   "player": "Mount St Marys @ Niagara",
-   "pkey": "401920925",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Niagara Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Niagara",
-   "opp": "Mount St Marys",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/18337165983484",
-   "game_id": "401920925",
-   "kickoff": "2026-12-04T18:30:00-05:00",
-   "home": "Niagara",
-   "away": "Mount St Marys",
-   "dec": 1.758,
-   "american": -132,
-   "game_model": {
-    "game_id": "401920925",
-    "home": "Niagara",
-    "away": "Mount St Marys",
-    "kickoff": "2026-12-04T18:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 75.6,
-    "proj_away": 72.5,
-    "proj_margin": 3.1,
-    "proj_total": 148.1,
-    "home_win_prob": 0.61,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.009,
-    "home_em": -17.2,
-    "away_em": -17.2,
-    "home_t": 69.1,
-    "away_t": 69.2,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.741,
-     "b": 2.14
-    },
-    {
-     "book": "fanduel",
-     "a": 1.758,
-     "b": 2.1
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.787,
-     "b": 2.09
-    }
-   ],
-   "model_prob": 0.61,
-   "model_edge": 6.57,
-   "model_edge_txt": "+6.6%",
-   "cheat_side": "home",
-   "pinnacle_line": "Niagara -127 / Mount St Marys +109",
-   "fair_prob": 0.5391,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5391,
-    0.5413
-   ],
-   "devig_all": {
-    "multiplicative": 0.5391,
-    "additive": 0.5406,
-    "power": 0.5413
-   },
-   "ev_pct": -5.23,
-   "min_ev": 1.29,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -6.9,
-   "trusted_prob": 0.545,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.06,
-   "pinn_dec": 1.787
-  },
-  {
    "kind": "spread",
    "week": "2026-12-04",
    "player": "Kansas St @ Seton Hall",
@@ -2440,6 +2332,11 @@
      "b": 1.935
     },
     {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
+    },
+    {
      "book": "pinnacle",
      "a": 1.877,
      "b": 1.926
@@ -2471,7 +2368,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.25,
    "pinn_dec": 1.926
   },
   {
@@ -2560,89 +2457,6 @@
    "tier": "single",
    "second_ev": -2.85,
    "pinn_dec": 1.935
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
-   "player": "Merrimack @ Siena",
-   "pkey": "401924812",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Siena -3.5",
-   "line": -3.5,
-   "side": "home",
-   "team": "Siena",
-   "opp": "Merrimack",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/154750966808322",
-   "game_id": "401924812",
-   "kickoff": "2026-12-04T19:00:00-05:00",
-   "home": "Siena",
-   "away": "Merrimack",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401924812",
-    "home": "Siena",
-    "away": "Merrimack",
-    "kickoff": "2026-12-04T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.2,
-    "proj_away": 72.5,
-    "proj_margin": 7.7,
-    "proj_total": 152.6,
-    "home_win_prob": 0.759,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.624,
-    "home_em": -2.2,
-    "away_em": -4.1,
-    "home_t": 77.6,
-    "away_t": 61.8,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.87,
-     "b": 1.943
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.775,
-     "b": 2.08
-    }
-   ],
-   "model_prob": 0.649,
-   "model_edge": 4.2,
-   "model_edge_txt": "+4.2 pts \u00b7 GOOD",
-   "cheat_side": "home",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Siena -3.5 -129 / Merrimack +3.5 108",
-   "fair_prob": 0.5396,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5396,
-    0.5422
-   ],
-   "devig_all": {
-    "multiplicative": 0.5396,
-    "additive": 0.5413,
-    "power": 0.5422
-   },
-   "ev_pct": 0.9,
-   "min_ev": 1.64,
-   "units": 0.20633003861234234,
-   "base_units": 0.20633003861234234,
-   "kelly_pct": 1.03,
-   "trusted_prob": 0.5386,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.775
   },
   {
    "kind": "spread",
@@ -2823,6 +2637,94 @@
   {
    "kind": "spread",
    "week": "2026-12-04",
+   "player": "Merrimack @ Siena",
+   "pkey": "401924812",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Siena -4.5",
+   "line": -4.5,
+   "side": "home",
+   "team": "Siena",
+   "opp": "Merrimack",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/113327353501014",
+   "game_id": "401924812",
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "home": "Siena",
+   "away": "Merrimack",
+   "dec": 1.952,
+   "american": -105,
+   "game_model": {
+    "game_id": "401924812",
+    "home": "Siena",
+    "away": "Merrimack",
+    "kickoff": "2026-12-04T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 80.2,
+    "proj_away": 72.5,
+    "proj_margin": 7.7,
+    "proj_total": 152.6,
+    "home_win_prob": 0.759,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 0.624,
+    "home_em": -2.2,
+    "away_em": -4.1,
+    "home_t": 77.6,
+    "away_t": 61.8,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.943,
+     "b": 1.87
+    },
+    {
+     "book": "fanduel",
+     "a": 1.952,
+     "b": 1.87
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.952,
+     "b": 1.893
+    }
+   ],
+   "model_prob": 0.614,
+   "model_edge": 3.2,
+   "model_edge_txt": "+3.2 pts \u00b7 GOOD",
+   "cheat_side": "home",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Siena -4.5 -105 / Merrimack +4.5 -112",
+   "fair_prob": 0.4919,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.4919,
+    0.4923
+   ],
+   "devig_all": {
+    "multiplicative": 0.4923,
+    "additive": 0.492,
+    "power": 0.4919
+   },
+   "ev_pct": -3.99,
+   "min_ev": 1.9,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -4.19,
+   "trusted_prob": 0.4959,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -4.41,
+   "pinn_dec": 1.952
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-04",
    "player": "Quinnipiac @ Iona",
    "pkey": "401921193",
    "stat": "spread",
@@ -2995,89 +2897,6 @@
    "tier": "single",
    "second_ev": -1.08,
    "pinn_dec": 1.826
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
-   "player": "Mount St Marys @ Niagara",
-   "pkey": "401920925",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Niagara -1.5",
-   "line": -1.5,
-   "side": "home",
-   "team": "Niagara",
-   "opp": "Mount St Marys",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/226246406170961",
-   "game_id": "401920925",
-   "kickoff": "2026-12-04T18:30:00-05:00",
-   "home": "Niagara",
-   "away": "Mount St Marys",
-   "dec": 1.833,
-   "american": -120,
-   "game_model": {
-    "game_id": "401920925",
-    "home": "Niagara",
-    "away": "Mount St Marys",
-    "kickoff": "2026-12-04T18:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 75.6,
-    "proj_away": 72.5,
-    "proj_margin": 3.1,
-    "proj_total": 148.1,
-    "home_win_prob": 0.61,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.009,
-    "home_em": -17.2,
-    "away_em": -17.2,
-    "home_t": 69.1,
-    "away_t": 69.2,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.84,
-     "b": 2.0
-    }
-   ],
-   "model_prob": 0.558,
-   "model_edge": 1.6,
-   "model_edge_txt": "+1.6 pts \u00b7 LEAN",
-   "cheat_side": "home",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Niagara -1.5 -119 / Mount St Marys +1.5 100",
-   "fair_prob": 0.5208,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5208,
-    0.5222
-   ],
-   "devig_all": {
-    "multiplicative": 0.5208,
-    "additive": 0.5217,
-    "power": 0.5222
-   },
-   "ev_pct": -4.53,
-   "min_ev": 1.52,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.44,
-   "trusted_prob": 0.5258,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.84
   },
   {
    "kind": "spread",
@@ -3256,5 +3075,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T18:24:00-05:00"
+ "odds_as_of": "2026-12-04T18:35:02-05:00"
 }
