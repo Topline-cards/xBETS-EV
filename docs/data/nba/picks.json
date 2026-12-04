@@ -1,17 +1,17 @@
 {
  "sport": "nba",
- "generated_at": "2026-12-04T15:39:50-05:00",
+ "generated_at": "2026-12-04T15:50:29-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
  "next_kickoff": "2026-12-04T19:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_props": 323,
+  "book_props": 347,
   "book_game_lines": 24,
   "pinnacle_props": 165,
   "pinnacle_game_lines": 92,
-  "pinnacle_as_of": "2026-12-04T15:29:13-05:00"
+  "pinnacle_as_of": "2026-12-04T15:50:29-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -113,7 +113,109 @@
   }
  ],
  "combined": [],
- "ev": [],
+ "ev": [
+  {
+   "kind": "total",
+   "week": "2026-12-04",
+   "player": "SA @ DAL",
+   "pkey": "401909451",
+   "stat": "total",
+   "stat_label": "Total",
+   "title": "Over 223.5",
+   "line": 223.5,
+   "side": "over",
+   "team": null,
+   "opp": null,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/111368567806910",
+   "game_id": "401909451",
+   "kickoff": "2026-12-04T21:30:00-05:00",
+   "home": "DAL",
+   "away": "SA",
+   "dec": 1.87,
+   "american": -115,
+   "game_model": {
+    "game_id": "401909451",
+    "home": "DAL",
+    "away": "SA",
+    "kickoff": "2026-12-04T21:30:00-05:00",
+    "proj_home": 110.1,
+    "proj_away": 113.9,
+    "proj_margin": -3.8,
+    "proj_total": 224.0,
+    "home_pf": 112.2,
+    "home_pa": 112.3,
+    "away_pf": 117.2,
+    "away_pa": 106.7,
+    "home_games": 20,
+    "away_games": 22,
+    "league_avg": 112.7,
+    "home_win_prob": 0.38
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.775,
+     "b": 2.12
+    }
+   ],
+   "model_prob": 0.511,
+   "model_edge": 0.5,
+   "model_edge_txt": "+0.5 pts",
+   "cheat_side": null,
+   "pinnacle_line": "223.5 o-129/u112",
+   "fair_prob": 0.5443,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5443,
+    0.5466
+   ],
+   "devig_all": {
+    "multiplicative": 0.5443,
+    "additive": 0.5458,
+    "power": 0.5466
+   },
+   "ev_pct": 1.78,
+   "min_ev": 1.64,
+   "units": 0.25,
+   "base_units": 0.40960264412081626,
+   "kelly_pct": 2.05,
+   "trusted_prob": 0.5424,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.775,
+   "lane": "nba:total",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 9,
+    "days": 5,
+    "ev_vs_close": -2.83,
+    "roi_pct": -47.6
+   },
+   "sizing": {
+    "base": 0.41,
+    "conf": 0.38,
+    "conf_why": [
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.15
+   },
+   "exp_profit_units": 0.004
+  }
+ ],
  "cheat": [
   {
    "kind": "prop",
@@ -377,8 +479,8 @@
     },
     {
      "book": "fanduel",
-     "over": 1.847,
-     "under": 1.901
+     "over": 1.82,
+     "under": 1.943
     }
    ],
    "team": "PHI",
@@ -519,8 +621,8 @@
    "hit_rate_over": 0.8,
    "model_prob_over": 0.828,
    "side": "over",
-   "dec": 1.847,
-   "american": -118,
+   "dec": 1.82,
+   "american": -122,
    "title": "Over 8.5 Points"
   },
   {
@@ -1484,6 +1586,11 @@
      "book": "draftkings",
      "over": 1.84,
      "under": 1.909
+    },
+    {
+     "book": "fanduel",
+     "over": 1.82,
+     "under": 1.926
     }
    ],
    "team": "SA",
@@ -2836,6 +2943,220 @@
   {
    "kind": "prop",
    "week": "2026-12-04",
+   "player": "P.J. Washington",
+   "pkey": "p j washington",
+   "stat": "pra",
+   "stat_label": "Pts + Reb + Ast",
+   "line": 21.5,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/174884443044730",
+   "books": [
+    {
+     "book": "draftkings",
+     "over": 1.855,
+     "under": 1.893
+    },
+    {
+     "book": "fanduel",
+     "over": 1.926,
+     "under": 1.82
+    }
+   ],
+   "team": "DAL",
+   "opp": "SA",
+   "position": "PF",
+   "game_id": "401909451",
+   "kickoff": "2026-12-04T21:30:00-05:00",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278078.png",
+   "projection": 16.4,
+   "baseline": 19.3,
+   "matchup_pct": -30.0,
+   "matchup_factor": 0.7,
+   "def_rank": 30,
+   "def_n": 30,
+   "last10": [
+    33.0,
+    11.0,
+    23.0,
+    13.0,
+    14.0,
+    17.0,
+    28.0,
+    20.0,
+    14.0,
+    20.0
+   ],
+   "log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-06",
+     "lbl": "11/6",
+     "opp": "UTAH",
+     "v": 33.0,
+     "ha": "home",
+     "min": 33
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-08",
+     "lbl": "11/8",
+     "opp": "BKN",
+     "v": 11.0,
+     "ha": "home",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-09",
+     "lbl": "11/9",
+     "opp": "IND",
+     "v": 23.0,
+     "ha": "home",
+     "min": 35
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-12",
+     "lbl": "11/12",
+     "opp": "MIN",
+     "v": 13.0,
+     "ha": "away",
+     "min": 16
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-14",
+     "lbl": "11/14",
+     "opp": "CLE",
+     "v": 14.0,
+     "ha": "away",
+     "min": 26
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-15",
+     "lbl": "11/15",
+     "opp": "BOS",
+     "v": 17.0,
+     "ha": "away",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-18",
+     "lbl": "11/18",
+     "opp": "GS",
+     "v": 28.0,
+     "ha": "home",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-24",
+     "lbl": "11/24",
+     "opp": "DEN",
+     "v": 20.0,
+     "ha": "away",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "opp": "PHX",
+     "v": 14.0,
+     "ha": "away",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-30",
+     "lbl": "11/30",
+     "opp": "BOS",
+     "v": 20.0,
+     "ha": "home",
+     "min": 21
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "vs": "DET",
+     "v": 12.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "vs": "LAC",
+     "v": 26.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "vs": "NO",
+     "v": 6.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "vs": "SAC",
+     "v": 17.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "vs": "POR",
+     "v": 14.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "vs": "LAL",
+     "v": 14.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "vs": "BOS",
+     "v": 40.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-30",
+     "lbl": "11/30",
+     "vs": "MIL",
+     "v": 75.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "home",
+   "player_id": "4278078",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 23.1,
+   "league_avg": 33.3,
+   "games": 10,
+   "minutes": 24.2,
+   "cheat_side": "under",
+   "proj_edge_pct": -23.7,
+   "hit_rate_over": 0.3,
+   "model_prob_over": 0.254,
+   "side": "under",
+   "dec": 1.893,
+   "american": -112,
+   "title": "Under 21.5 Pts + Reb + Ast"
+  },
+  {
+   "kind": "prop",
+   "week": "2026-12-04",
    "player": "Dominick Barlow",
    "pkey": "dominick barlow",
    "stat": "reb",
@@ -2851,8 +3172,8 @@
     },
     {
      "book": "fanduel",
-     "over": 1.781,
-     "under": 1.962
+     "over": 1.758,
+     "under": 2.0
     },
     {
      "book": "pinnacle",
@@ -2998,8 +3319,8 @@
    "hit_rate_over": 0.6,
    "model_prob_over": 0.668,
    "side": "over",
-   "dec": 1.781,
-   "american": -128,
+   "dec": 1.758,
+   "american": -132,
    "title": "Over 5.5 Rebounds",
    "pinnacle_line": "5.5 o-126/u-105",
    "fair_prob": 0.5211,
@@ -3015,16 +3336,16 @@
     "power": 0.5234,
     "shin": 0.5226
    },
-   "ev_pct": -7.19,
-   "min_ev": 1.36,
+   "ev_pct": -8.39,
+   "min_ev": 1.29,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -9.21,
-   "trusted_prob": 0.5413,
+   "kelly_pct": -11.07,
+   "trusted_prob": 0.545,
    "unit_note": null,
    "edge_trust": 0.5,
    "tier": "single",
-   "second_ev": -1.63,
+   "second_ev": -2.9,
    "pinn_dec": 1.794
   },
   {
@@ -3045,8 +3366,8 @@
     },
     {
      "book": "fanduel",
-     "over": 1.704,
-     "under": 2.12
+     "over": 1.714,
+     "under": 2.1
     }
    ],
    "team": "ATL",
@@ -3237,8 +3558,8 @@
    "hit_rate_over": 0.6,
    "model_prob_over": 0.642,
    "side": "over",
-   "dec": 1.704,
-   "american": -142,
+   "dec": 1.714,
+   "american": -140,
    "title": "Over 3.5 Assists"
   },
   {
@@ -3483,22 +3804,231 @@
   {
    "kind": "prop",
    "week": "2026-12-04",
+   "player": "P.J. Washington",
+   "pkey": "p j washington",
+   "stat": "pts",
+   "stat_label": "Points",
+   "line": 13.5,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/108872361346771",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 1.98,
+     "under": 1.769
+    }
+   ],
+   "team": "DAL",
+   "opp": "SA",
+   "position": "PF",
+   "game_id": "401909451",
+   "kickoff": "2026-12-04T21:30:00-05:00",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278078.png",
+   "projection": 10.7,
+   "baseline": 12.6,
+   "matchup_pct": -30.0,
+   "matchup_factor": 0.7,
+   "def_rank": 30,
+   "def_n": 30,
+   "last10": [
+    26.0,
+    6.0,
+    13.0,
+    10.0,
+    10.0,
+    8.0,
+    21.0,
+    14.0,
+    7.0,
+    11.0
+   ],
+   "log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-06",
+     "lbl": "11/6",
+     "opp": "UTAH",
+     "v": 26.0,
+     "ha": "home",
+     "min": 33
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-08",
+     "lbl": "11/8",
+     "opp": "BKN",
+     "v": 6.0,
+     "ha": "home",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-09",
+     "lbl": "11/9",
+     "opp": "IND",
+     "v": 13.0,
+     "ha": "home",
+     "min": 35
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-12",
+     "lbl": "11/12",
+     "opp": "MIN",
+     "v": 10.0,
+     "ha": "away",
+     "min": 16
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-14",
+     "lbl": "11/14",
+     "opp": "CLE",
+     "v": 10.0,
+     "ha": "away",
+     "min": 26
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-15",
+     "lbl": "11/15",
+     "opp": "BOS",
+     "v": 8.0,
+     "ha": "away",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-18",
+     "lbl": "11/18",
+     "opp": "GS",
+     "v": 21.0,
+     "ha": "home",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-24",
+     "lbl": "11/24",
+     "opp": "DEN",
+     "v": 14.0,
+     "ha": "away",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "opp": "PHX",
+     "v": 7.0,
+     "ha": "away",
+     "min": 25
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-30",
+     "lbl": "11/30",
+     "opp": "BOS",
+     "v": 11.0,
+     "ha": "home",
+     "min": 21
+    }
+   ],
+   "def_log": [
+    {
+     "season": 2027,
+     "wk": "2026-11-17",
+     "lbl": "11/17",
+     "vs": "DET",
+     "v": 11.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-19",
+     "lbl": "11/19",
+     "vs": "LAC",
+     "v": 17.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-21",
+     "lbl": "11/21",
+     "vs": "NO",
+     "v": 3.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-23",
+     "lbl": "11/23",
+     "vs": "SAC",
+     "v": 14.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-25",
+     "lbl": "11/25",
+     "vs": "POR",
+     "v": 8.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-27",
+     "lbl": "11/27",
+     "vs": "LAL",
+     "v": 10.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-29",
+     "lbl": "11/29",
+     "vs": "BOS",
+     "v": 20.0
+    },
+    {
+     "season": 2027,
+     "wk": "2026-11-30",
+     "lbl": "11/30",
+     "vs": "MIL",
+     "v": 42.0
+    }
+   ],
+   "vs_opp": [],
+   "home_away": "home",
+   "player_id": "4278078",
+   "injury_status": null,
+   "injury": null,
+   "def_allowed": 14.2,
+   "league_avg": 20.4,
+   "games": 10,
+   "minutes": 24.2,
+   "cheat_side": "under",
+   "proj_edge_pct": -20.7,
+   "hit_rate_over": 0.3,
+   "model_prob_over": 0.336,
+   "side": "under",
+   "dec": 1.769,
+   "american": -130,
+   "title": "Under 13.5 Points"
+  },
+  {
+   "kind": "prop",
+   "week": "2026-12-04",
    "player": "Kingston Flemings",
    "pkey": "kingston flemings",
    "stat": "reb",
    "stat_label": "Rebounds",
    "line": 2.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/36439961549217",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/218453125506518",
    "books": [
     {
      "book": "draftkings",
-     "over": 1.787,
-     "under": 1.962
+     "over": 1.763,
+     "under": 2.0
     },
     {
      "book": "fanduel",
-     "over": 1.758,
+     "over": 1.769,
      "under": 2.0
     }
    ],
@@ -3690,8 +4220,8 @@
    "hit_rate_over": 0.5,
    "model_prob_over": 0.616,
    "side": "over",
-   "dec": 1.787,
-   "american": -127,
+   "dec": 1.769,
+   "american": -130,
    "title": "Over 2.5 Rebounds"
   },
   {
@@ -3707,8 +4237,8 @@
    "books": [
     {
      "book": "fanduel",
-     "over": 2.14,
-     "under": 1.685
+     "over": 2.16,
+     "under": 1.676
     },
     {
      "book": "pinnacle",
@@ -3904,8 +4434,8 @@
    "hit_rate_over": 0.4,
    "model_prob_over": 0.274,
    "side": "under",
-   "dec": 1.685,
-   "american": -146,
+   "dec": 1.676,
+   "american": -148,
    "title": "Under 6.5 Rebounds",
    "pinnacle_line": "6.5 o116/u-155",
    "fair_prob": 0.5677,
@@ -3921,12 +4451,12 @@
     "power": 0.5751,
     "shin": 0.5725
    },
-   "ev_pct": -4.35,
-   "min_ev": 1.06,
+   "ev_pct": -4.86,
+   "min_ev": 1.03,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.35,
-   "trusted_prob": 0.5806,
+   "kelly_pct": -7.19,
+   "trusted_prob": 0.5822,
    "unit_note": null,
    "edge_trust": 0.5,
    "tier": "single",
@@ -4613,8 +5143,8 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.862,
-     "under": 1.909
+     "over": 1.833,
+     "under": 1.943
     },
     {
      "book": "fanduel",
@@ -4815,8 +5345,8 @@
    "hit_rate_over": 0.6,
    "model_prob_over": 0.589,
    "side": "over",
-   "dec": 1.862,
-   "american": -116,
+   "dec": 1.833,
+   "american": -120,
    "title": "Over 9.5 Points",
    "pinnacle_line": "9.5 o-118/u-112",
    "fair_prob": 0.5061,
@@ -4832,16 +5362,16 @@
     "power": 0.5068,
     "shin": 0.5066
    },
-   "ev_pct": -5.75,
-   "min_ev": 1.62,
+   "ev_pct": -7.22,
+   "min_ev": 1.52,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.68,
-   "trusted_prob": 0.5216,
+   "kelly_pct": -8.67,
+   "trusted_prob": 0.5259,
    "unit_note": null,
    "edge_trust": 0.5,
    "tier": "single",
-   "second_ev": -3.86,
+   "second_ev": -5.35,
    "pinn_dec": 1.847
   },
   {
@@ -4852,8 +5382,8 @@
    "stat": "ast",
    "stat_label": "Assists",
    "line": 6.5,
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/23600858686789",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/144229061628265",
    "books": [
     {
      "book": "draftkings",
@@ -4862,8 +5392,8 @@
     },
     {
      "book": "fanduel",
-     "over": 1.758,
-     "under": 2.04
+     "over": 1.769,
+     "under": 2.02
     },
     {
      "book": "pinnacle",
@@ -5059,8 +5589,8 @@
    "hit_rate_over": 0.4,
    "model_prob_over": 0.401,
    "side": "under",
-   "dec": 2.04,
-   "american": 104,
+   "dec": 2.02,
+   "american": 102,
    "title": "Under 6.5 Assists",
    "pinnacle_line": "6.5 o-135/u102",
    "fair_prob": 0.4589,
@@ -5076,256 +5606,17 @@
     "power": 0.4589,
     "shin": 0.4603
    },
-   "ev_pct": -6.38,
-   "min_ev": 2.18,
+   "ev_pct": -7.3,
+   "min_ev": 2.12,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.13,
-   "trusted_prob": 0.4746,
+   "kelly_pct": -7.15,
+   "trusted_prob": 0.477,
    "unit_note": null,
    "edge_trust": 0.5,
    "tier": "single",
-   "second_ev": -6.2,
+   "second_ev": -6.31,
    "pinn_dec": 2.02
-  },
-  {
-   "kind": "prop",
-   "week": "2026-12-04",
-   "player": "P.J. Washington",
-   "pkey": "p j washington",
-   "stat": "pts",
-   "stat_label": "Points",
-   "line": 12.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/46315863411807",
-   "books": [
-    {
-     "book": "draftkings",
-     "over": 1.826,
-     "under": 1.943
-    },
-    {
-     "book": "pinnacle",
-     "over": 1.746,
-     "under": 2.01
-    }
-   ],
-   "team": "DAL",
-   "opp": "SA",
-   "position": "PF",
-   "game_id": "401909451",
-   "kickoff": "2026-12-04T21:30:00-05:00",
-   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278078.png",
-   "projection": 10.7,
-   "baseline": 12.6,
-   "matchup_pct": -30.0,
-   "matchup_factor": 0.7,
-   "def_rank": 30,
-   "def_n": 30,
-   "last10": [
-    26.0,
-    6.0,
-    13.0,
-    10.0,
-    10.0,
-    8.0,
-    21.0,
-    14.0,
-    7.0,
-    11.0
-   ],
-   "log": [
-    {
-     "season": 2027,
-     "wk": "2026-11-06",
-     "lbl": "11/6",
-     "opp": "UTAH",
-     "v": 26.0,
-     "ha": "home",
-     "min": 33
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-08",
-     "lbl": "11/8",
-     "opp": "BKN",
-     "v": 6.0,
-     "ha": "home",
-     "min": 25
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-09",
-     "lbl": "11/9",
-     "opp": "IND",
-     "v": 13.0,
-     "ha": "home",
-     "min": 35
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-12",
-     "lbl": "11/12",
-     "opp": "MIN",
-     "v": 10.0,
-     "ha": "away",
-     "min": 16
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-14",
-     "lbl": "11/14",
-     "opp": "CLE",
-     "v": 10.0,
-     "ha": "away",
-     "min": 26
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-15",
-     "lbl": "11/15",
-     "opp": "BOS",
-     "v": 8.0,
-     "ha": "away",
-     "min": 25
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-18",
-     "lbl": "11/18",
-     "opp": "GS",
-     "v": 21.0,
-     "ha": "home",
-     "min": 25
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-24",
-     "lbl": "11/24",
-     "opp": "DEN",
-     "v": 14.0,
-     "ha": "away",
-     "min": 25
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-27",
-     "lbl": "11/27",
-     "opp": "PHX",
-     "v": 7.0,
-     "ha": "away",
-     "min": 25
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-30",
-     "lbl": "11/30",
-     "opp": "BOS",
-     "v": 11.0,
-     "ha": "home",
-     "min": 21
-    }
-   ],
-   "def_log": [
-    {
-     "season": 2027,
-     "wk": "2026-11-17",
-     "lbl": "11/17",
-     "vs": "DET",
-     "v": 11.0
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-19",
-     "lbl": "11/19",
-     "vs": "LAC",
-     "v": 17.0
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-21",
-     "lbl": "11/21",
-     "vs": "NO",
-     "v": 3.0
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-23",
-     "lbl": "11/23",
-     "vs": "SAC",
-     "v": 14.0
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-25",
-     "lbl": "11/25",
-     "vs": "POR",
-     "v": 8.0
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-27",
-     "lbl": "11/27",
-     "vs": "LAL",
-     "v": 10.0
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-29",
-     "lbl": "11/29",
-     "vs": "BOS",
-     "v": 20.0
-    },
-    {
-     "season": 2027,
-     "wk": "2026-11-30",
-     "lbl": "11/30",
-     "vs": "MIL",
-     "v": 42.0
-    }
-   ],
-   "vs_opp": [],
-   "home_away": "home",
-   "player_id": "4278078",
-   "injury_status": null,
-   "injury": null,
-   "def_allowed": 14.2,
-   "league_avg": 20.4,
-   "games": 10,
-   "minutes": 24.2,
-   "cheat_side": "under",
-   "proj_edge_pct": -14.4,
-   "hit_rate_over": 0.4,
-   "model_prob_over": 0.393,
-   "side": "under",
-   "dec": 1.943,
-   "american": -106,
-   "title": "Under 12.5 Points",
-   "pinnacle_line": "12.5 o-134/u101",
-   "fair_prob": 0.461,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.461,
-    0.4649
-   ],
-   "devig_all": {
-    "multiplicative": 0.4649,
-    "additive": 0.4624,
-    "power": 0.461,
-    "shin": 0.4624
-   },
-   "ev_pct": -10.42,
-   "min_ev": 1.87,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -11.05,
-   "trusted_prob": 0.4879,
-   "unit_note": null,
-   "edge_trust": 0.5,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 2.01
   },
   {
    "kind": "prop",
@@ -5335,8 +5626,8 @@
    "stat": "reb",
    "stat_label": "Rebounds",
    "line": 8.5,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/100045690561089",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/168815525239930",
    "books": [
     {
      "book": "draftkings",
@@ -5345,7 +5636,7 @@
     },
     {
      "book": "fanduel",
-     "over": 2.04,
+     "over": 2.06,
      "under": 1.725
     },
     {
@@ -5542,8 +5833,8 @@
    "hit_rate_over": 0.7,
    "model_prob_over": 0.651,
    "side": "over",
-   "dec": 2.05,
-   "american": 105,
+   "dec": 2.06,
+   "american": 106,
    "title": "Over 8.5 Rebounds",
    "pinnacle_line": "8.5 o104/u-138",
    "fair_prob": 0.4536,
@@ -5559,16 +5850,16 @@
     "power": 0.4536,
     "shin": 0.4552
    },
-   "ev_pct": -7.0,
-   "min_ev": 2.21,
+   "ev_pct": -6.55,
+   "min_ev": 2.24,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.67,
-   "trusted_prob": 0.4707,
+   "kelly_pct": -6.18,
+   "trusted_prob": 0.4695,
    "unit_note": null,
    "edge_trust": 0.5,
    "tier": "single",
-   "second_ev": -7.0,
+   "second_ev": -7.02,
    "pinn_dec": 2.04
   },
   {
@@ -5833,7 +6124,7 @@
     },
     {
      "book": "fanduel",
-     "over": 1.769,
+     "over": 1.758,
      "under": 2.0
     }
    ],
@@ -6251,8 +6542,8 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.855,
-     "under": 1.917
+     "over": 1.952,
+     "under": 1.826
     },
     {
      "book": "fanduel",
@@ -6448,8 +6739,8 @@
    "hit_rate_over": 0.1,
    "model_prob_over": 0.328,
    "side": "under",
-   "dec": 1.917,
-   "american": -109,
+   "dec": 1.826,
+   "american": -121,
    "title": "Under 20.5 Points"
   },
   {
@@ -6503,38 +6794,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 2.0,
-     "b": 1.926
+     "a": 1.98,
+     "b": 1.943
     }
    ],
    "model_prob": 0.622,
    "model_edge": 12.64,
    "model_edge_txt": "+12.6%",
    "cheat_side": "home",
-   "pinnacle_line": "ATL +100 / PHI -108",
-   "fair_prob": 0.4903,
+   "pinnacle_line": "ATL -102 / PHI -106",
+   "fair_prob": 0.4951,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4903,
-    0.4906
+    0.4951,
+    0.4953
    ],
    "devig_all": {
-    "multiplicative": 0.4906,
-    "additive": 0.4904,
-    "power": 0.4903
+    "multiplicative": 0.4953,
+    "additive": 0.4952,
+    "power": 0.4951
    },
-   "ev_pct": -4.73,
+   "ev_pct": -3.79,
    "min_ev": 1.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.02,
-   "trusted_prob": 0.4952,
+   "kelly_pct": -4.02,
+   "trusted_prob": 0.4991,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.31,
-   "pinn_dec": 2.0
+   "pinn_dec": 1.98
   },
   {
    "kind": "ml",
@@ -6587,38 +6878,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 3.76,
-     "b": 1.319
+     "a": 3.77,
+     "b": 1.318
     }
    ],
    "model_prob": 0.38,
    "model_edge": 12.01,
    "model_edge_txt": "+12.0%",
    "cheat_side": "home",
-   "pinnacle_line": "DAL +276 / SA -313",
-   "fair_prob": 0.251,
+   "pinnacle_line": "DAL +277 / SA -314",
+   "fair_prob": 0.2503,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.251,
-    0.2597
+    0.2503,
+    0.259
    ],
    "devig_all": {
-    "multiplicative": 0.2597,
-    "additive": 0.2539,
-    "power": 0.251
+    "multiplicative": 0.259,
+    "additive": 0.2533,
+    "power": 0.2503
    },
-   "ev_pct": -7.14,
+   "ev_pct": -7.37,
    "min_ev": 6.7,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.64,
-   "trusted_prob": 0.2548,
+   "kelly_pct": -2.73,
+   "trusted_prob": 0.2543,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -7.61,
-   "pinn_dec": 3.76
+   "pinn_dec": 3.77
   },
   {
    "kind": "spread",
@@ -6632,14 +6923,14 @@
    "side": "home",
    "team": "ATL",
    "opp": "PHI",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/54399924351364",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/166411443788637",
    "game_id": "401909450",
    "kickoff": "2026-12-04T19:00:00-05:00",
    "home": "ATL",
    "away": "PHI",
-   "dec": 1.833,
-   "american": -120,
+   "dec": 1.84,
+   "american": -119,
    "game_model": {
     "game_id": "401909450",
     "home": "ATL",
@@ -6660,44 +6951,49 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.84,
+     "b": 1.98
+    },
+    {
      "book": "fanduel",
      "a": 1.833,
      "b": 1.98
     },
     {
      "book": "pinnacle",
-     "a": 1.893,
-     "b": 2.02
+     "a": 1.877,
+     "b": 2.04
     }
    ],
    "model_prob": 0.667,
    "model_edge": 5.4,
    "model_edge_txt": "+5.4 pts",
    "cheat_side": "home",
-   "pinnacle_line": "ATL +1.5 -112 / PHI -1.5 102",
-   "fair_prob": 0.5162,
+   "pinnacle_line": "ATL +1.5 -114 / PHI -1.5 104",
+   "fair_prob": 0.5208,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5162,
-    0.5168
+    0.5208,
+    0.5215
    ],
    "devig_all": {
-    "multiplicative": 0.5162,
-    "additive": 0.5166,
-    "power": 0.5168
+    "multiplicative": 0.5208,
+    "additive": 0.5213,
+    "power": 0.5215
    },
-   "ev_pct": -5.38,
-   "min_ev": 1.52,
+   "ev_pct": -4.17,
+   "min_ev": 1.55,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.45,
-   "trusted_prob": 0.5221,
+   "kelly_pct": -4.97,
+   "trusted_prob": 0.5253,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.893
+   "second_ev": -4.45,
+   "pinn_dec": 1.877
   },
   {
    "kind": "spread",
@@ -6751,32 +7047,32 @@
     {
      "book": "pinnacle",
      "a": 2.02,
-     "b": 1.893
+     "b": 1.885
     }
    ],
    "model_prob": 0.647,
    "model_edge": 4.7,
    "model_edge_txt": "+4.7 pts",
    "cheat_side": "home",
-   "pinnacle_line": "DAL +8.5 102 / SA -8.5 -112",
-   "fair_prob": 0.4832,
+   "pinnacle_line": "DAL +8.5 102 / SA -8.5 -113",
+   "fair_prob": 0.4821,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4832,
-    0.4838
+    0.4821,
+    0.4827
    ],
    "devig_all": {
-    "multiplicative": 0.4838,
-    "additive": 0.4834,
-    "power": 0.4832
+    "multiplicative": 0.4827,
+    "additive": 0.4823,
+    "power": 0.4821
    },
-   "ev_pct": -6.11,
+   "ev_pct": -6.34,
    "min_ev": 1.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.48,
-   "trusted_prob": 0.4895,
+   "kelly_pct": -6.72,
+   "trusted_prob": 0.4886,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
@@ -21837,8 +22133,8 @@
   }
  ],
  "slate_units": {
-  "ev": 0,
+  "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T15:39:50-05:00"
+ "odds_as_of": "2026-12-04T15:50:29-05:00"
 }
