@@ -1,21 +1,24 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-04T15:29:13-05:00",
+ "generated_at": "2026-12-04T15:39:50-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
  "next_kickoff": "2026-12-04T16:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 106,
-  "book_unmatched": 7,
+  "book_game_lines": 107,
+  "book_unmatched": 10,
   "book_unmatched_games": [
    "Arizona @ St. John's",
    "Arizona @ St. Johns",
+   "Arizona State @ Oklahoma",
+   "Dayton @ Florida State",
    "Gonzaga @ UCLA",
    "Louisville @ Michigan",
    "Memphis @ Baylor",
    "Nebraska @ Creighton",
+   "Providence @ Rhode Island",
    "Purdue @ Iowa State"
   ],
   "pinnacle_game_lines": 324,
@@ -1094,7 +1097,119 @@
   }
  ],
  "combined": [],
- "ev": [],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-04",
+   "player": "Wagner @ High Point",
+   "pkey": "401920416",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "High Point -25.5",
+   "line": -25.5,
+   "side": "home",
+   "team": "High Point",
+   "opp": "Wagner",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/149720057742129",
+   "game_id": "401920416",
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "home": "High Point",
+   "away": "Wagner",
+   "dec": 1.926,
+   "american": -108,
+   "game_model": {
+    "game_id": "401920416",
+    "home": "High Point",
+    "away": "Wagner",
+    "kickoff": "2026-12-04T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.2,
+    "proj_away": 59.6,
+    "proj_margin": 17.6,
+    "proj_total": 136.8,
+    "home_win_prob": 0.945,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 1.924,
+    "home_em": 15.1,
+    "away_em": -17.8,
+    "home_t": 69.3,
+    "away_t": 65.4,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "fanduel",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.719,
+     "b": 2.16
+    }
+   ],
+   "model_prob": 0.236,
+   "model_edge": -7.9,
+   "model_edge_txt": "-7.9 pts",
+   "cheat_side": null,
+   "cbb_tier": null,
+   "pinnacle_line": "High Point -25.5 -139 / Wagner +25.5 116",
+   "fair_prob": 0.5568,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5568,
+    0.5607
+   ],
+   "devig_all": {
+    "multiplicative": 0.5568,
+    "additive": 0.5594,
+    "power": 0.5607
+   },
+   "ev_pct": 7.25,
+   "min_ev": 1.82,
+   "units": 0.25,
+   "base_units": 1.5654988900191902,
+   "kelly_pct": 7.83,
+   "trusted_prob": 0.5493,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -4.59,
+   "pinn_dec": 1.719,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 108,
+    "days": 5,
+    "ev_vs_close": -0.14,
+    "roi_pct": -24.5
+   },
+   "sizing": {
+    "base": 1.57,
+    "conf": 0.22,
+    "conf_why": [
+     "matchup points the other way",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.35
+   },
+   "exp_profit_units": 0.018
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -1195,14 +1310,14 @@
    "side": "home",
    "team": "Canisius",
    "opp": "Rider",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/164242849841783",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/13290004781348",
    "game_id": "401920281",
    "kickoff": "2026-12-04T19:00:00-05:00",
    "home": "Canisius",
    "away": "Rider",
-   "dec": 1.667,
-   "american": -150,
+   "dec": 1.676,
+   "american": -148,
    "game_model": {
     "game_id": "401920281",
     "home": "Canisius",
@@ -1227,8 +1342,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.617,
-     "b": 2.36
+     "a": 1.676,
+     "b": 2.24
     },
     {
      "book": "fanduel",
@@ -1242,8 +1357,8 @@
     }
    ],
    "model_prob": 0.821,
-   "model_edge": 24.55,
-   "model_edge_txt": "+24.5%",
+   "model_edge": 24.9,
+   "model_edge_txt": "+24.9%",
    "cheat_side": "home",
    "pinnacle_line": "Canisius -144 / Rider +123",
    "fair_prob": 0.5683,
@@ -1258,16 +1373,16 @@
     "additive": 0.5709,
     "power": 0.5723
    },
-   "ev_pct": -5.26,
-   "min_ev": 1.0,
+   "ev_pct": -4.75,
+   "min_ev": 1.03,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -7.89,
-   "trusted_prob": 0.5746,
+   "kelly_pct": -7.03,
+   "trusted_prob": 0.574,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.08,
+   "second_ev": -3.55,
    "pinn_dec": 1.694
   },
   {
@@ -1282,14 +1397,14 @@
    "side": "away",
    "team": "Grambling",
    "opp": "Tennessee St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/110022913301102",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/185229635406749",
    "game_id": "401911708",
    "kickoff": "2026-12-04T18:00:00-05:00",
    "home": "Tennessee St",
    "away": "Grambling",
-   "dec": 3.75,
-   "american": 275,
+   "dec": 3.95,
+   "american": 295,
    "game_model": {
     "game_id": "401911708",
     "home": "Tennessee St",
@@ -1314,13 +1429,13 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.294,
-     "b": 3.7
+     "a": 1.267,
+     "b": 3.95
     },
     {
      "book": "fanduel",
-     "a": 1.29,
-     "b": 3.75
+     "a": 1.267,
+     "b": 3.9
     },
     {
      "book": "pinnacle",
@@ -1329,8 +1444,8 @@
     }
    ],
    "model_prob": 0.48,
-   "model_edge": 22.4,
-   "model_edge_txt": "+22.4%",
+   "model_edge": 23.71,
+   "model_edge_txt": "+23.7%",
    "cheat_side": "away",
    "pinnacle_line": "Tennessee St -357 / Grambling +288",
    "fair_prob": 0.233,
@@ -1345,16 +1460,16 @@
     "additive": 0.2382,
     "power": 0.233
    },
-   "ev_pct": -12.63,
-   "min_ev": 6.75,
+   "ev_pct": -7.97,
+   "min_ev": 6.95,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.59,
-   "trusted_prob": 0.2397,
+   "kelly_pct": -2.7,
+   "trusted_prob": 0.237,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -8.82,
+   "second_ev": -10.27,
    "pinn_dec": 3.88
   },
   {
@@ -1794,94 +1909,6 @@
    "pinn_dec": 1.813
   },
   {
-   "kind": "spread",
-   "week": "2026-12-04",
-   "player": "Wagner @ High Point",
-   "pkey": "401920416",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Wagner +26.5",
-   "line": -26.5,
-   "side": "away",
-   "team": "Wagner",
-   "opp": "High Point",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/117935069954716",
-   "game_id": "401920416",
-   "kickoff": "2026-12-04T19:00:00-05:00",
-   "home": "High Point",
-   "away": "Wagner",
-   "dec": 1.98,
-   "american": -102,
-   "game_model": {
-    "game_id": "401920416",
-    "home": "High Point",
-    "away": "Wagner",
-    "kickoff": "2026-12-04T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.2,
-    "proj_away": 59.6,
-    "proj_margin": 17.6,
-    "proj_total": 136.8,
-    "home_win_prob": 0.945,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 1.924,
-    "home_em": 15.1,
-    "away_em": -17.8,
-    "home_t": 69.3,
-    "away_t": 65.4,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.877,
-     "b": 1.943
-    },
-    {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.877,
-     "b": 1.98
-    }
-   ],
-   "model_prob": 0.791,
-   "model_edge": 8.9,
-   "model_edge_txt": "+8.9 pts \u00b7 STRONG",
-   "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "High Point -26.5 -114 / Wagner +26.5 -102",
-   "fair_prob": 0.4859,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4859,
-    0.4866
-   ],
-   "devig_all": {
-    "multiplicative": 0.4866,
-    "additive": 0.4861,
-    "power": 0.4859
-   },
-   "ev_pct": -3.79,
-   "min_ev": 1.99,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.87,
-   "trusted_prob": 0.4897,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.83,
-   "pinn_dec": 1.98
-  },
-  {
    "kind": "ml",
    "week": "2026-12-04",
    "player": "Quinnipiac @ Iona",
@@ -2143,6 +2170,270 @@
    "pinn_dec": 3.55
   },
   {
+   "kind": "spread",
+   "week": "2026-12-04",
+   "player": "Grambling @ Tennessee St",
+   "pkey": "401911708",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Grambling +8.5",
+   "line": -8.5,
+   "side": "away",
+   "team": "Grambling",
+   "opp": "Tennessee St",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/10624331844033",
+   "game_id": "401911708",
+   "kickoff": "2026-12-04T18:00:00-05:00",
+   "home": "Tennessee St",
+   "away": "Grambling",
+   "dec": 1.877,
+   "american": -114,
+   "game_model": {
+    "game_id": "401911708",
+    "home": "Tennessee St",
+    "away": "Grambling",
+    "kickoff": "2026-12-04T18:00:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 75.9,
+    "proj_away": 75.3,
+    "proj_margin": 0.6,
+    "proj_total": 151.2,
+    "home_win_prob": 0.52,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 0.074,
+    "home_em": -2.6,
+    "away_em": -10.6,
+    "home_t": 71.6,
+    "away_t": 69.5,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.971,
+     "b": 1.855
+    },
+    {
+     "book": "fanduel",
+     "a": 1.943,
+     "b": 1.877
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.01,
+     "b": 1.833
+    }
+   ],
+   "model_prob": 0.764,
+   "model_edge": 7.9,
+   "model_edge_txt": "+7.9 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Tennessee St -8.5 101 / Grambling +8.5 -120",
+   "fair_prob": 0.523,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.523,
+    0.5245
+   ],
+   "devig_all": {
+    "multiplicative": 0.523,
+    "additive": 0.524,
+    "power": 0.5245
+   },
+   "ev_pct": -1.83,
+   "min_ev": 1.66,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -2.08,
+   "trusted_prob": 0.525,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.3,
+   "pinn_dec": 1.833
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-04",
+   "player": "Wagner @ High Point",
+   "pkey": "401920416",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Wagner +25.5",
+   "line": -25.5,
+   "side": "away",
+   "team": "Wagner",
+   "opp": "High Point",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/149720057742129",
+   "game_id": "401920416",
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "home": "High Point",
+   "away": "Wagner",
+   "dec": 1.893,
+   "american": -112,
+   "game_model": {
+    "game_id": "401920416",
+    "home": "High Point",
+    "away": "Wagner",
+    "kickoff": "2026-12-04T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.2,
+    "proj_away": 59.6,
+    "proj_margin": 17.6,
+    "proj_total": 136.8,
+    "home_win_prob": 0.945,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 1.924,
+    "home_em": 15.1,
+    "away_em": -17.8,
+    "home_t": 69.3,
+    "away_t": 65.4,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "fanduel",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.719,
+     "b": 2.16
+    }
+   ],
+   "model_prob": 0.764,
+   "model_edge": 7.9,
+   "model_edge_txt": "+7.9 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "High Point -25.5 -139 / Wagner +25.5 116",
+   "fair_prob": 0.4393,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.4393,
+    0.4432
+   ],
+   "devig_all": {
+    "multiplicative": 0.4432,
+    "additive": 0.4406,
+    "power": 0.4393
+   },
+   "ev_pct": -16.84,
+   "min_ev": 1.71,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -18.85,
+   "trusted_prob": 0.4571,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -4.53,
+   "pinn_dec": 2.16
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-04",
+   "player": "Rider @ Canisius",
+   "pkey": "401920281",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Canisius -2.5",
+   "line": -2.5,
+   "side": "home",
+   "team": "Canisius",
+   "opp": "Rider",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/118710394896226",
+   "game_id": "401920281",
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "home": "Canisius",
+   "away": "Rider",
+   "dec": 1.935,
+   "american": -107,
+   "game_model": {
+    "game_id": "401920281",
+    "home": "Canisius",
+    "away": "Rider",
+    "kickoff": "2026-12-04T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.6,
+    "proj_away": 67.5,
+    "proj_margin": 10.1,
+    "proj_total": 145.1,
+    "home_win_prob": 0.821,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 0.939,
+    "home_em": -19.9,
+    "away_em": -25.5,
+    "home_t": 68.3,
+    "away_t": 66.9,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
+    },
+    {
+     "book": "fanduel",
+     "a": 1.833,
+     "b": 1.98
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.893,
+     "b": 1.943
+    }
+   ],
+   "model_prob": 0.755,
+   "model_edge": 7.6,
+   "model_edge_txt": "+7.6 pts \u00b7 STRONG",
+   "cheat_side": "home",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Canisius -2.5 -112 / Rider +2.5 -106",
+   "fair_prob": 0.5065,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5065,
+    0.5069
+   ],
+   "devig_all": {
+    "multiplicative": 0.5065,
+    "additive": 0.5068,
+    "power": 0.5069
+   },
+   "ev_pct": -1.99,
+   "min_ev": 1.85,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -2.13,
+   "trusted_prob": 0.5086,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "prime",
+   "second_ev": 0.48,
+   "pinn_dec": 1.893
+  },
+  {
    "kind": "ml",
    "week": "2026-12-04",
    "player": "Mount St Marys @ Niagara",
@@ -2228,94 +2519,6 @@
    "tier": "single",
    "second_ev": -2.46,
    "pinn_dec": 1.8
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
-   "player": "Grambling @ Tennessee St",
-   "pkey": "401911708",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Grambling +7.5",
-   "line": -7.5,
-   "side": "away",
-   "team": "Grambling",
-   "opp": "Tennessee St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/10624331844033",
-   "game_id": "401911708",
-   "kickoff": "2026-12-04T18:00:00-05:00",
-   "home": "Tennessee St",
-   "away": "Grambling",
-   "dec": 1.952,
-   "american": -105,
-   "game_model": {
-    "game_id": "401911708",
-    "home": "Tennessee St",
-    "away": "Grambling",
-    "kickoff": "2026-12-04T18:00:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 75.9,
-    "proj_away": 75.3,
-    "proj_margin": 0.6,
-    "proj_total": 151.2,
-    "home_win_prob": 0.52,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.074,
-    "home_em": -2.6,
-    "away_em": -10.6,
-    "home_t": 71.6,
-    "away_t": 69.5,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.893,
-     "b": 1.926
-    },
-    {
-     "book": "fanduel",
-     "a": 1.87,
-     "b": 1.952
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.82,
-     "b": 2.03
-    }
-   ],
-   "model_prob": 0.735,
-   "model_edge": 6.9,
-   "model_edge_txt": "+6.9 pts \u00b7 STRONG",
-   "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Tennessee St -7.5 -122 / Grambling +7.5 103",
-   "fair_prob": 0.471,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.471,
-    0.4727
-   ],
-   "devig_all": {
-    "multiplicative": 0.4727,
-    "additive": 0.4716,
-    "power": 0.471
-   },
-   "ev_pct": -8.06,
-   "min_ev": 1.9,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -8.47,
-   "trusted_prob": 0.4793,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.3,
-   "pinn_dec": 2.03
   },
   {
    "kind": "total",
@@ -2480,89 +2683,6 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.794
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
-   "player": "Rider @ Canisius",
-   "pkey": "401920281",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Canisius -3.5",
-   "line": -3.5,
-   "side": "home",
-   "team": "Canisius",
-   "opp": "Rider",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/13692767972273",
-   "game_id": "401920281",
-   "kickoff": "2026-12-04T19:00:00-05:00",
-   "home": "Canisius",
-   "away": "Rider",
-   "dec": 1.98,
-   "american": -102,
-   "game_model": {
-    "game_id": "401920281",
-    "home": "Canisius",
-    "away": "Rider",
-    "kickoff": "2026-12-04T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.6,
-    "proj_away": 67.5,
-    "proj_margin": 10.1,
-    "proj_total": 145.1,
-    "home_win_prob": 0.821,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.939,
-    "home_em": -19.9,
-    "away_em": -25.5,
-    "home_t": 68.3,
-    "away_t": 66.9,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.98,
-     "b": 1.833
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.1,
-     "b": 1.763
-    }
-   ],
-   "model_prob": 0.726,
-   "model_edge": 6.6,
-   "model_edge_txt": "+6.6 pts \u00b7 STRONG",
-   "cheat_side": "home",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Canisius -3.5 110 / Rider +3.5 -131",
-   "fair_prob": 0.4535,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4535,
-    0.4564
-   ],
-   "devig_all": {
-    "multiplicative": 0.4564,
-    "additive": 0.4545,
-    "power": 0.4535
-   },
-   "ev_pct": -10.2,
-   "min_ev": 1.99,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -10.41,
-   "trusted_prob": 0.4638,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 2.1
   },
   {
    "kind": "spread",
@@ -3689,8 +3809,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
+  "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T15:29:13-05:00"
+ "odds_as_of": "2026-12-04T15:39:50-05:00"
 }
