@@ -1,20 +1,21 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-04T18:46:03-05:00",
+ "generated_at": "2026-12-04T18:57:11-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
  "next_kickoff": "2026-12-04T19:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 83,
-  "book_unmatched": 104,
+  "book_game_lines": 81,
+  "book_unmatched": 106,
   "book_unmatched_games": [
    "Appalachian State @ Kentucky",
    "Arizona @ St. John's",
    "Arizona @ St. Johns",
    "Arizona State @ Oklahoma",
    "Army @ Albany",
+   "Army @ Albany NY",
    "Bethune-Cookman @ Marshall",
    "Boise State @ Wichita State",
    "CSU Northridge @ CSU Bakersfield",
@@ -28,8 +29,7 @@
    "Dayton @ Florida State",
    "Denver @ SIU Edwardsville",
    "Denver @ SIU-Edwardsville",
-   "Drake @ Michigan State",
-   "ETSU @ VMI"
+   "Drake @ Michigan State"
   ],
   "pinnacle_game_lines": 248,
   "pinnacle_unmatched": 0,
@@ -1109,11 +1109,6 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.488,
-     "b": 2.7
-    },
-    {
      "book": "fanduel",
      "a": 1.488,
      "b": 2.68
@@ -1150,7 +1145,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -4.07,
+   "second_ev": null,
    "pinn_dec": 1.529
   },
   {
@@ -1243,93 +1238,6 @@
   {
    "kind": "ml",
    "week": "2026-12-04",
-   "player": "Merrimack @ Siena",
-   "pkey": "401924812",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Siena Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Siena",
-   "opp": "Merrimack",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/225274094442659",
-   "game_id": "401924812",
-   "kickoff": "2026-12-04T19:00:00-05:00",
-   "home": "Siena",
-   "away": "Merrimack",
-   "dec": 1.549,
-   "american": -182,
-   "game_model": {
-    "game_id": "401924812",
-    "home": "Siena",
-    "away": "Merrimack",
-    "kickoff": "2026-12-04T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.2,
-    "proj_away": 72.5,
-    "proj_margin": 7.7,
-    "proj_total": 152.6,
-    "home_win_prob": 0.759,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.624,
-    "home_em": -2.2,
-    "away_em": -4.1,
-    "home_t": 77.6,
-    "away_t": 61.8,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.521,
-     "b": 2.6
-    },
-    {
-     "book": "fanduel",
-     "a": 1.549,
-     "b": 2.5
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.532,
-     "b": 2.59
-    }
-   ],
-   "model_prob": 0.759,
-   "model_edge": 14.16,
-   "model_edge_txt": "+14.2%",
-   "cheat_side": "home",
-   "pinnacle_line": "Siena -188 / Merrimack +159",
-   "fair_prob": 0.6283,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6283,
-    0.6358
-   ],
-   "devig_all": {
-    "multiplicative": 0.6283,
-    "additive": 0.6333,
-    "power": 0.6358
-   },
-   "ev_pct": -2.67,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.86,
-   "trusted_prob": 0.6318,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.27,
-   "pinn_dec": 1.532
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-04",
    "player": "Manhattan @ Fairfield",
    "pkey": "401924765",
    "stat": "ml",
@@ -1417,6 +1325,93 @@
   {
    "kind": "ml",
    "week": "2026-12-04",
+   "player": "Merrimack @ Siena",
+   "pkey": "401924812",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Siena Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Siena",
+   "opp": "Merrimack",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/229782979313376",
+   "game_id": "401924812",
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "home": "Siena",
+   "away": "Merrimack",
+   "dec": 1.521,
+   "american": -192,
+   "game_model": {
+    "game_id": "401924812",
+    "home": "Siena",
+    "away": "Merrimack",
+    "kickoff": "2026-12-04T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 80.2,
+    "proj_away": 72.5,
+    "proj_margin": 7.7,
+    "proj_total": 152.6,
+    "home_win_prob": 0.759,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 0.624,
+    "home_em": -2.2,
+    "away_em": -4.1,
+    "home_t": 77.6,
+    "away_t": 61.8,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.549,
+     "b": null
+    },
+    {
+     "book": "draftkings",
+     "a": 1.521,
+     "b": 2.6
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.532,
+     "b": 2.59
+    }
+   ],
+   "model_prob": 0.759,
+   "model_edge": 12.81,
+   "model_edge_txt": "+12.8%",
+   "cheat_side": "home",
+   "pinnacle_line": "Siena -188 / Merrimack +159",
+   "fair_prob": 0.6283,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.6283,
+    0.6358
+   ],
+   "devig_all": {
+    "multiplicative": 0.6283,
+    "additive": 0.6333,
+    "power": 0.6358
+   },
+   "ev_pct": -4.43,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -8.5,
+   "trusted_prob": 0.6342,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.532
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-04",
    "player": "Florida A&M @ Norfolk St",
    "pkey": "401925899",
    "stat": "ml",
@@ -1426,8 +1421,8 @@
    "side": "away",
    "team": "Florida A&M",
    "opp": "Norfolk St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/121254154183372",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/158153446415341",
    "game_id": "401925899",
    "kickoff": "2026-12-04T20:30:00-05:00",
    "home": "Norfolk St",
@@ -1458,8 +1453,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.328,
-     "b": 3.45
+     "a": 1.308,
+     "b": 3.6
     },
     {
      "book": "fanduel",
@@ -1473,7 +1468,7 @@
     }
    ],
    "model_prob": 0.362,
-   "model_edge": 9.47,
+   "model_edge": 9.55,
    "model_edge_txt": "+9.5%",
    "cheat_side": "away",
    "pinnacle_line": "Norfolk St -340 / Florida A&M +276",
@@ -1498,7 +1493,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -5.19,
+   "second_ev": -8.84,
    "pinn_dec": 3.76
   },
   {
@@ -1545,8 +1540,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.741,
-     "b": 2.14
+     "a": 1.769,
+     "b": 2.1
     },
     {
      "book": "fanduel",
@@ -1585,7 +1580,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.8,
+   "second_ev": -1.82,
    "pinn_dec": 2.14
   },
   {
@@ -1775,8 +1770,8 @@
    "side": "away",
    "team": "Wagner",
    "opp": "High Point",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/149720057742129",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/117935069954716",
    "game_id": "401920416",
    "kickoff": "2026-12-04T19:00:00-05:00",
    "home": "High Point",
@@ -1806,12 +1801,12 @@
    },
    "books": [
     {
-     "book": "draftkings",
+     "book": "fanduel",
      "a": 1.926,
      "b": 1.893
     },
     {
-     "book": "fanduel",
+     "book": "draftkings",
      "a": 1.926,
      "b": 1.893
     },
@@ -2112,6 +2107,88 @@
   {
    "kind": "total",
    "week": "2026-12-04",
+   "player": "Bradley @ North Texas",
+   "pkey": "401925832",
+   "stat": "total",
+   "stat_label": "Total",
+   "title": "Under 132.5",
+   "line": 132.5,
+   "side": "under",
+   "team": null,
+   "opp": null,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/187483331522794",
+   "game_id": "401925832",
+   "kickoff": "2026-12-04T20:00:00-05:00",
+   "home": "North Texas",
+   "away": "Bradley",
+   "dec": 1.893,
+   "american": -112,
+   "game_model": {
+    "game_id": "401925832",
+    "home": "North Texas",
+    "away": "Bradley",
+    "kickoff": "2026-12-04T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 66.7,
+    "proj_away": 59.8,
+    "proj_margin": 7.0,
+    "proj_total": 126.5,
+    "home_win_prob": 0.737,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 0.526,
+    "home_em": 2.8,
+    "away_em": -7.0,
+    "home_t": 67.0,
+    "away_t": 65.5,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.99,
+     "b": 1.82
+    }
+   ],
+   "model_prob": 0.655,
+   "model_edge": 6.0,
+   "model_edge_txt": "+6.0 pts",
+   "cheat_side": "under",
+   "pinnacle_line": "132.5 o-101/u-122",
+   "fair_prob": 0.5223,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5223,
+    0.5241
+   ],
+   "devig_all": {
+    "multiplicative": 0.5223,
+    "additive": 0.5235,
+    "power": 0.5241
+   },
+   "ev_pct": -1.13,
+   "min_ev": 1.71,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -1.26,
+   "trusted_prob": 0.5235,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.82
+  },
+  {
+   "kind": "total",
+   "week": "2026-12-04",
    "player": "Rider @ Canisius",
    "pkey": "401920281",
    "stat": "total",
@@ -2367,93 +2444,6 @@
    "pinn_dec": 1.926
   },
   {
-   "kind": "total",
-   "week": "2026-12-04",
-   "player": "Bradley @ North Texas",
-   "pkey": "401925832",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 131.5",
-   "line": 131.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/234685366569887",
-   "game_id": "401925832",
-   "kickoff": "2026-12-04T20:00:00-05:00",
-   "home": "North Texas",
-   "away": "Bradley",
-   "dec": 1.962,
-   "american": -104,
-   "game_model": {
-    "game_id": "401925832",
-    "home": "North Texas",
-    "away": "Bradley",
-    "kickoff": "2026-12-04T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 66.7,
-    "proj_away": 59.8,
-    "proj_margin": 7.0,
-    "proj_total": 126.5,
-    "home_win_prob": 0.737,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.526,
-    "home_em": 2.8,
-    "away_em": -7.0,
-    "home_t": 67.0,
-    "away_t": 65.5,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.862,
-     "b": 1.962
-    },
-    {
-     "book": "fanduel",
-     "a": 1.877,
-     "b": 1.943
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.893,
-     "b": 1.909
-    }
-   ],
-   "model_prob": 0.631,
-   "model_edge": 5.0,
-   "model_edge_txt": "+5.0 pts",
-   "cheat_side": "under",
-   "pinnacle_line": "131.5 o-112/u-110",
-   "fair_prob": 0.4977,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4977,
-    0.4979
-   ],
-   "devig_all": {
-    "multiplicative": 0.4979,
-    "additive": 0.4978,
-    "power": 0.4977
-   },
-   "ev_pct": -2.35,
-   "min_ev": 1.93,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -2.44,
-   "trusted_prob": 0.5001,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.72,
-   "pinn_dec": 1.909
-  },
-  {
    "kind": "spread",
    "week": "2026-12-04",
    "player": "Florida A&M @ Norfolk St",
@@ -2672,13 +2662,13 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.943,
+     "book": "fanduel",
+     "a": 1.952,
      "b": 1.87
     },
     {
-     "book": "fanduel",
-     "a": 1.952,
+     "book": "draftkings",
+     "a": 1.943,
      "b": 1.87
     },
     {
@@ -3070,5 +3060,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T18:46:03-05:00"
+ "odds_as_of": "2026-12-04T18:57:11-05:00"
 }
