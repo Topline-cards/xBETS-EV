@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-04T13:34:25-05:00",
+ "generated_at": "2026-12-04T13:44:48-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
@@ -19,7 +19,7 @@
   ],
   "pinnacle_game_lines": 324,
   "pinnacle_unmatched": 0,
-  "pinnacle_as_of": "2026-12-04T13:24:02-05:00"
+  "pinnacle_as_of": "2026-12-04T13:44:48-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -1137,6 +1137,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.971,
+     "b": 1.855
+    },
+    {
      "book": "fanduel",
      "a": 1.909,
      "b": 1.909
@@ -1174,7 +1179,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -1.66,
    "pinn_dec": 1.794,
    "lane": "cbb:spread",
    "lane_status": "testing",
@@ -1947,38 +1952,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.319,
-     "b": 3.56
+     "a": 1.311,
+     "b": 3.63
     }
    ],
    "model_prob": 0.362,
    "model_edge": 9.55,
    "model_edge_txt": "+9.5%",
    "cheat_side": "away",
-   "pinnacle_line": "Norfolk St -313 / Florida A&M +256",
-   "fair_prob": 0.2566,
+   "pinnacle_line": "Norfolk St -322 / Florida A&M +263",
+   "fair_prob": 0.2516,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.2566,
-    0.2703
+    0.2516,
+    0.2653
    ],
    "devig_all": {
-    "multiplicative": 0.2703,
-    "additive": 0.2614,
-    "power": 0.2566
+    "multiplicative": 0.2653,
+    "additive": 0.2564,
+    "power": 0.2516
    },
-   "ev_pct": -7.61,
+   "ev_pct": -9.42,
    "min_ev": 6.6,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.93,
-   "trusted_prob": 0.2609,
+   "kelly_pct": -3.62,
+   "trusted_prob": 0.2568,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -2.57,
-   "pinn_dec": 3.56
+   "pinn_dec": 3.63
   },
   {
    "kind": "ml",
@@ -2589,6 +2594,88 @@
    "pinn_dec": 1.971
   },
   {
+   "kind": "total",
+   "week": "2026-12-04",
+   "player": "Rider @ Canisius",
+   "pkey": "401920281",
+   "stat": "total",
+   "stat_label": "Total",
+   "title": "Over 138.5",
+   "line": 138.5,
+   "side": "over",
+   "team": null,
+   "opp": null,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/265731716409406",
+   "game_id": "401920281",
+   "kickoff": "2026-12-04T19:00:00-05:00",
+   "home": "Canisius",
+   "away": "Rider",
+   "dec": 1.87,
+   "american": -115,
+   "game_model": {
+    "game_id": "401920281",
+    "home": "Canisius",
+    "away": "Rider",
+    "kickoff": "2026-12-04T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.6,
+    "proj_away": 67.5,
+    "proj_margin": 10.1,
+    "proj_total": 145.1,
+    "home_win_prob": 0.821,
+    "model": "FULL",
+    "slope": 7.57,
+    "matchup_x": 0.939,
+    "home_em": -19.9,
+    "away_em": -25.5,
+    "home_t": 68.3,
+    "away_t": 66.9,
+    "league_avg": 107.6
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.794,
+     "b": 2.02
+    }
+   ],
+   "model_prob": 0.67,
+   "model_edge": 6.6,
+   "model_edge_txt": "+6.6 pts",
+   "cheat_side": "over",
+   "pinnacle_line": "138.5 o-126/u102",
+   "fair_prob": 0.5296,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5296,
+    0.532
+   ],
+   "devig_all": {
+    "multiplicative": 0.5296,
+    "additive": 0.5312,
+    "power": 0.532
+   },
+   "ev_pct": -0.96,
+   "min_ev": 1.64,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -1.1,
+   "trusted_prob": 0.5307,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.794
+  },
+  {
    "kind": "ml",
    "week": "2026-12-04",
    "player": "Mount St Marys @ Niagara",
@@ -2761,93 +2848,6 @@
    "tier": "single",
    "second_ev": -3.3,
    "pinn_dec": 1.917
-  },
-  {
-   "kind": "total",
-   "week": "2026-12-04",
-   "player": "Rider @ Canisius",
-   "pkey": "401920281",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Over 139.5",
-   "line": 139.5,
-   "side": "over",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/170055808969879",
-   "game_id": "401920281",
-   "kickoff": "2026-12-04T19:00:00-05:00",
-   "home": "Canisius",
-   "away": "Rider",
-   "dec": 1.926,
-   "american": -108,
-   "game_model": {
-    "game_id": "401920281",
-    "home": "Canisius",
-    "away": "Rider",
-    "kickoff": "2026-12-04T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.6,
-    "proj_away": 67.5,
-    "proj_margin": 10.1,
-    "proj_total": 145.1,
-    "home_win_prob": 0.821,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.939,
-    "home_em": -19.9,
-    "away_em": -25.5,
-    "home_t": 68.3,
-    "away_t": 66.9,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.926,
-     "b": 1.901
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.893,
-     "b": 1.926
-    }
-   ],
-   "model_prob": 0.646,
-   "model_edge": 5.6,
-   "model_edge_txt": "+5.6 pts",
-   "cheat_side": "over",
-   "pinnacle_line": "139.5 o-112/u-108",
-   "fair_prob": 0.5043,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5043,
-    0.5046
-   ],
-   "devig_all": {
-    "multiplicative": 0.5043,
-    "additive": 0.5045,
-    "power": 0.5046
-   },
-   "ev_pct": -2.87,
-   "min_ev": 1.82,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.1,
-   "trusted_prob": 0.5073,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.7,
-   "pinn_dec": 1.893
   },
   {
    "kind": "spread",
@@ -3156,8 +3156,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 2.01,
-     "b": 1.833
+     "a": 1.943,
+     "b": 1.893
     }
    ],
    "model_prob": 0.628,
@@ -3165,30 +3165,30 @@
    "model_edge_txt": "+3.6 pts \u00b7 GOOD",
    "cheat_side": "away",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "Norfolk St -7.5 101 / Florida A&M +7.5 -120",
-   "fair_prob": 0.523,
+   "pinnacle_line": "Norfolk St -7.5 -106 / Florida A&M +7.5 -112",
+   "fair_prob": 0.5065,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.523,
-    0.5245
+    0.5065,
+    0.5069
    ],
    "devig_all": {
-    "multiplicative": 0.523,
-    "additive": 0.524,
-    "power": 0.5245
+    "multiplicative": 0.5065,
+    "additive": 0.5068,
+    "power": 0.5069
    },
-   "ev_pct": -2.19,
+   "ev_pct": -5.28,
    "min_ev": 1.64,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.52,
-   "trusted_prob": 0.5254,
+   "kelly_pct": -6.07,
+   "trusted_prob": 0.5122,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": null,
-   "pinn_dec": 1.833
+   "pinn_dec": 1.893
   },
   {
    "kind": "spread",
@@ -3545,89 +3545,6 @@
   {
    "kind": "spread",
    "week": "2026-12-04",
-   "player": "Mount St Marys @ Niagara",
-   "pkey": "401920925",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Niagara -1.5",
-   "line": -1.5,
-   "side": "home",
-   "team": "Niagara",
-   "opp": "Mount St Marys",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/85852090208944",
-   "game_id": "401920925",
-   "kickoff": "2026-12-04T18:30:00-05:00",
-   "home": "Niagara",
-   "away": "Mount St Marys",
-   "dec": 1.855,
-   "american": -117,
-   "game_model": {
-    "game_id": "401920925",
-    "home": "Niagara",
-    "away": "Mount St Marys",
-    "kickoff": "2026-12-04T18:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 75.6,
-    "proj_away": 72.5,
-    "proj_margin": 3.1,
-    "proj_total": 148.1,
-    "home_win_prob": 0.61,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.009,
-    "home_em": -17.2,
-    "away_em": -17.2,
-    "home_t": 69.1,
-    "away_t": 69.2,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.855,
-     "b": 1.971
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.862,
-     "b": 1.971
-    }
-   ],
-   "model_prob": 0.558,
-   "model_edge": 1.6,
-   "model_edge_txt": "+1.6 pts \u00b7 LEAN",
-   "cheat_side": "home",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Niagara -1.5 -116 / Mount St Marys +1.5 -103",
-   "fair_prob": 0.5142,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5142,
-    0.5152
-   ],
-   "devig_all": {
-    "multiplicative": 0.5142,
-    "additive": 0.5149,
-    "power": 0.5152
-   },
-   "ev_pct": -4.61,
-   "min_ev": 1.59,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.39,
-   "trusted_prob": 0.5192,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.862
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
    "player": "Hawai'i @ LMU",
    "pkey": "401917557",
    "stat": "spread",
@@ -3807,5 +3724,5 @@
   "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T13:34:25-05:00"
+ "odds_as_of": "2026-12-04T13:44:48-05:00"
 }
