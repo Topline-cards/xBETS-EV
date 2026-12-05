@@ -1,15 +1,16 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-04T20:24:50-05:00",
+ "generated_at": "2026-12-04T20:35:48-05:00",
  "season": 2027,
  "week": "2026-12-04",
  "day": "2026-12-04",
- "next_kickoff": "2026-12-04T20:30:00-05:00",
+ "next_kickoff": "2026-12-04T22:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 12,
-  "book_unmatched": 107,
+  "book_game_lines": 6,
+  "book_unmatched": 122,
   "book_unmatched_games": [
+   "A&M-Corpus Christi @ Nicholls State",
    "Appalachian State @ Kentucky",
    "Arizona @ St. John's",
    "Arizona @ St. Johns",
@@ -28,12 +29,11 @@
    "Cornell @ Colgate",
    "Dayton @ Florida State",
    "Denver @ SIU Edwardsville",
-   "Denver @ SIU-Edwardsville",
-   "Drake @ Michigan State"
+   "Denver @ SIU-Edwardsville"
   ],
-  "pinnacle_game_lines": 38,
-  "pinnacle_unmatched": 1,
-  "pinnacle_as_of": "2026-12-04T20:13:52-05:00"
+  "pinnacle_game_lines": 19,
+  "pinnacle_unmatched": 67,
+  "pinnacle_as_of": "2026-12-04T20:35:48-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -558,38 +558,12 @@
  },
  "games": [
   {
-   "game_id": "401925899",
-   "label": "Florida A&M @ Norfolk St",
-   "kickoff": "2026-12-04T20:30:00-05:00"
-  },
-  {
    "game_id": "401917557",
    "label": "Hawai'i @ LMU",
    "kickoff": "2026-12-04T22:00:00-05:00"
   }
  ],
  "game_model": [
-  {
-   "game_id": "401925899",
-   "home": "Norfolk St",
-   "away": "Florida A&M",
-   "kickoff": "2026-12-04T20:30:00-05:00",
-   "neutral": true,
-   "non_d1": null,
-   "proj_home": 71.9,
-   "proj_away": 68.0,
-   "proj_margin": 3.9,
-   "proj_total": 140.0,
-   "home_win_prob": 0.638,
-   "model": "FULL",
-   "slope": 7.57,
-   "matchup_x": 0.512,
-   "home_em": -19.0,
-   "away_em": -22.2,
-   "home_t": 67.0,
-   "away_t": 70.0,
-   "league_avg": 107.6
-  },
   {
    "game_id": "401917557",
    "home": "LMU",
@@ -615,93 +589,6 @@
  "combined": [],
  "ev": [],
  "cheat": [
-  {
-   "kind": "ml",
-   "week": "2026-12-04",
-   "player": "Florida A&M @ Norfolk St",
-   "pkey": "401925899",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Florida A&M Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Florida A&M",
-   "opp": "Norfolk St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/121254154183372",
-   "game_id": "401925899",
-   "kickoff": "2026-12-04T20:30:00-05:00",
-   "home": "Norfolk St",
-   "away": "Florida A&M",
-   "dec": 3.9,
-   "american": 290,
-   "game_model": {
-    "game_id": "401925899",
-    "home": "Norfolk St",
-    "away": "Florida A&M",
-    "kickoff": "2026-12-04T20:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 71.9,
-    "proj_away": 68.0,
-    "proj_margin": 3.9,
-    "proj_total": 140.0,
-    "home_win_prob": 0.638,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.512,
-    "home_em": -19.0,
-    "away_em": -22.2,
-    "home_t": 67.0,
-    "away_t": 70.0,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.267,
-     "b": 3.9
-    },
-    {
-     "book": "draftkings",
-     "a": 1.294,
-     "b": 3.7
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.306,
-     "b": 3.66
-    }
-   ],
-   "model_prob": 0.362,
-   "model_edge": 11.68,
-   "model_edge_txt": "+11.7%",
-   "cheat_side": "away",
-   "pinnacle_line": "Norfolk St -327 / Florida A&M +266",
-   "fair_prob": 0.2489,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.2489,
-    0.263
-   ],
-   "devig_all": {
-    "multiplicative": 0.263,
-    "additive": 0.2538,
-    "power": 0.2489
-   },
-   "ev_pct": -2.94,
-   "min_ev": 6.9,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -1.01,
-   "trusted_prob": 0.2504,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -5.18,
-   "pinn_dec": 3.66
-  },
   {
    "kind": "ml",
    "week": "2026-12-04",
@@ -792,94 +679,6 @@
   {
    "kind": "spread",
    "week": "2026-12-04",
-   "player": "Florida A&M @ Norfolk St",
-   "pkey": "401925899",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Florida A&M +8.5",
-   "line": -8.5,
-   "side": "away",
-   "team": "Florida A&M",
-   "opp": "Norfolk St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/43561916541330",
-   "game_id": "401925899",
-   "kickoff": "2026-12-04T20:30:00-05:00",
-   "home": "Norfolk St",
-   "away": "Florida A&M",
-   "dec": 1.926,
-   "american": -108,
-   "game_model": {
-    "game_id": "401925899",
-    "home": "Norfolk St",
-    "away": "Florida A&M",
-    "kickoff": "2026-12-04T20:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 71.9,
-    "proj_away": 68.0,
-    "proj_margin": 3.9,
-    "proj_total": 140.0,
-    "home_win_prob": 0.638,
-    "model": "FULL",
-    "slope": 7.57,
-    "matchup_x": 0.512,
-    "home_em": -19.0,
-    "away_em": -22.2,
-    "home_t": 67.0,
-    "away_t": 70.0,
-    "league_avg": 107.6
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.926,
-     "b": 1.893
-    },
-    {
-     "book": "draftkings",
-     "a": 1.893,
-     "b": 1.926
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.935,
-     "b": 1.917
-    }
-   ],
-   "model_prob": 0.662,
-   "model_edge": 4.6,
-   "model_edge_txt": "+4.6 pts \u00b7 GOOD",
-   "cheat_side": "away",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Norfolk St -8.5 -107 / Florida A&M +8.5 -109",
-   "fair_prob": 0.5023,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5023,
-    0.5025
-   ],
-   "devig_all": {
-    "multiplicative": 0.5023,
-    "additive": 0.5024,
-    "power": 0.5025
-   },
-   "ev_pct": -3.25,
-   "min_ev": 1.82,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.51,
-   "trusted_prob": 0.5057,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -2.87,
-   "pinn_dec": 1.917
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-04",
    "player": "Hawai'i @ LMU",
    "pkey": "401917557",
    "stat": "spread",
@@ -966,5 +765,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-04T20:24:50-05:00"
+ "odds_as_of": "2026-12-04T20:35:48-05:00"
 }
