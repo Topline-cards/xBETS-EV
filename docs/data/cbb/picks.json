@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-05T17:40:22-05:00",
+ "generated_at": "2026-12-05T17:50:45-05:00",
  "season": 2027,
  "week": "2026-12-05",
  "day": "2026-12-05",
@@ -8,9 +8,10 @@
  "status": {
   "odds_checked": true,
   "book_game_lines": 185,
-  "book_unmatched": 34,
+  "book_unmatched": 35,
   "book_unmatched_games": [
    "American @ UCF",
+   "Arkansas-Pine Bluff @ Texas A&M",
    "Butler @ North Carolina",
    "Davidson @ Charleston",
    "Eastern Kentucky @ Auburn",
@@ -19,17 +20,16 @@
    "Le Moyne @ Clemson",
    "Little Rock @ Arkansas State",
    "Long Beach State @ CSU Fullerton",
+   "Longwood @ James Madison",
    "Louisiana @ Tulane",
    "Louisiana Tech @ Jacksonville State",
    "Marist @ Iona",
    "Maryland @ Ohio State",
+   "Mississippi Valley @ North Texas",
    "Mount Saint Marys @ Canisius",
    "NC State @ Tennessee",
    "NW State @ Lamar",
-   "Navy @ Air Force",
-   "North Alabama @ Charlotte",
-   "North Dakota State @ Washington State",
-   "Pacific @ Stanford"
+   "Navy @ Air Force"
   ],
   "pinnacle_game_lines": 531,
   "pinnacle_unmatched": 4,
@@ -1685,93 +1685,6 @@
   {
    "kind": "ml",
    "week": "2026-12-05",
-   "player": "CA Baptist @ UC Riverside",
-   "pkey": "401917383",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "UC Riverside Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "UC Riverside",
-   "opp": "CA Baptist",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/48203482055099",
-   "game_id": "401917383",
-   "kickoff": "2026-12-05T21:00:00-05:00",
-   "home": "UC Riverside",
-   "away": "CA Baptist",
-   "dec": 1.313,
-   "american": -319,
-   "game_model": {
-    "game_id": "401917383",
-    "home": "UC Riverside",
-    "away": "CA Baptist",
-    "kickoff": "2026-12-05T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 78.0,
-    "proj_away": 61.2,
-    "proj_margin": 16.8,
-    "proj_total": 139.3,
-    "home_win_prob": 0.937,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.808,
-    "home_em": -6.9,
-    "away_em": -11.1,
-    "home_t": 71.6,
-    "away_t": 64.8,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.308,
-     "b": 3.6
-    },
-    {
-     "book": "fanduel",
-     "a": 1.313,
-     "b": 3.55
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.31,
-     "b": 3.64
-    }
-   ],
-   "model_prob": 0.937,
-   "model_edge": 20.7,
-   "model_edge_txt": "+20.7%",
-   "cheat_side": "home",
-   "pinnacle_line": "UC Riverside -323 / CA Baptist +264",
-   "fair_prob": 0.7354,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.7354,
-    0.7491
-   ],
-   "devig_all": {
-    "multiplicative": 0.7354,
-    "additive": 0.7443,
-    "power": 0.7491
-   },
-   "ev_pct": -3.45,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -11.02,
-   "trusted_prob": 0.7406,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.69,
-   "pinn_dec": 1.31
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
    "player": "UC San Diego @ UC Irvine",
    "pkey": "401917384",
    "stat": "ml",
@@ -1826,6 +1739,93 @@
    "model_edge": 20.46,
    "model_edge_txt": "+20.5%",
    "cheat_side": "home"
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-05",
+   "player": "CA Baptist @ UC Riverside",
+   "pkey": "401917383",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "UC Riverside Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "UC Riverside",
+   "opp": "CA Baptist",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/48203482055099",
+   "game_id": "401917383",
+   "kickoff": "2026-12-05T21:00:00-05:00",
+   "home": "UC Riverside",
+   "away": "CA Baptist",
+   "dec": 1.313,
+   "american": -319,
+   "game_model": {
+    "game_id": "401917383",
+    "home": "UC Riverside",
+    "away": "CA Baptist",
+    "kickoff": "2026-12-05T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 78.0,
+    "proj_away": 61.2,
+    "proj_margin": 16.8,
+    "proj_total": 139.3,
+    "home_win_prob": 0.937,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.808,
+    "home_em": -6.9,
+    "away_em": -11.1,
+    "home_t": 71.6,
+    "away_t": 64.8,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.308,
+     "b": 3.6
+    },
+    {
+     "book": "fanduel",
+     "a": 1.313,
+     "b": 3.6
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.31,
+     "b": 3.64
+    }
+   ],
+   "model_prob": 0.937,
+   "model_edge": 20.43,
+   "model_edge_txt": "+20.4%",
+   "cheat_side": "home",
+   "pinnacle_line": "UC Riverside -323 / CA Baptist +264",
+   "fair_prob": 0.7354,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.7354,
+    0.7491
+   ],
+   "devig_all": {
+    "multiplicative": 0.7354,
+    "additive": 0.7443,
+    "power": 0.7491
+   },
+   "ev_pct": -3.45,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -11.02,
+   "trusted_prob": 0.7406,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.69,
+   "pinn_dec": 1.31
   },
   {
    "kind": "ml",
@@ -2149,93 +2149,6 @@
   {
    "kind": "ml",
    "week": "2026-12-05",
-   "player": "Charleston So @ SC State",
-   "pkey": "401911383",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Charleston So Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Charleston So",
-   "opp": "SC State",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/15152880067781",
-   "game_id": "401911383",
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "home": "SC State",
-   "away": "Charleston So",
-   "dec": 1.847,
-   "american": -118,
-   "game_model": {
-    "game_id": "401911383",
-    "home": "SC State",
-    "away": "Charleston So",
-    "kickoff": "2026-12-05T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 71.6,
-    "proj_away": 76.4,
-    "proj_margin": -4.9,
-    "proj_total": 148.0,
-    "home_win_prob": 0.329,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": -1.03,
-    "home_em": -14.8,
-    "away_em": -11.1,
-    "home_t": 70.9,
-    "away_t": 70.1,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.98,
-     "b": 1.847
-    },
-    {
-     "book": "fanduel",
-     "a": 2.0,
-     "b": 1.833
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.03,
-     "b": 1.826
-    }
-   ],
-   "model_prob": 0.671,
-   "model_edge": 15.36,
-   "model_edge_txt": "+15.4%",
-   "cheat_side": "away",
-   "pinnacle_line": "SC State +103 / Charleston So -121",
-   "fair_prob": 0.5265,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5265,
-    0.528
-   ],
-   "devig_all": {
-    "multiplicative": 0.5265,
-    "additive": 0.5275,
-    "power": 0.528
-   },
-   "ev_pct": -2.76,
-   "min_ev": 1.57,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.26,
-   "trusted_prob": 0.5294,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.63,
-   "pinn_dec": 1.826
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
    "player": "FGCU @ Pepperdine",
    "pkey": "401917559",
    "stat": "ml",
@@ -2406,6 +2319,93 @@
    "tier": "single",
    "second_ev": -2.78,
    "pinn_dec": 5.16
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-05",
+   "player": "Charleston So @ SC State",
+   "pkey": "401911383",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Charleston So Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Charleston So",
+   "opp": "SC State",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/170505550858774",
+   "game_id": "401911383",
+   "kickoff": "2026-12-05T19:00:00-05:00",
+   "home": "SC State",
+   "away": "Charleston So",
+   "dec": 1.833,
+   "american": -120,
+   "game_model": {
+    "game_id": "401911383",
+    "home": "SC State",
+    "away": "Charleston So",
+    "kickoff": "2026-12-05T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 71.6,
+    "proj_away": 76.4,
+    "proj_margin": -4.9,
+    "proj_total": 148.0,
+    "home_win_prob": 0.329,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": -1.03,
+    "home_em": -14.8,
+    "away_em": -11.1,
+    "home_t": 70.9,
+    "away_t": 70.1,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 2.02,
+     "b": 1.82
+    },
+    {
+     "book": "fanduel",
+     "a": 2.0,
+     "b": 1.833
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.03,
+     "b": 1.826
+    }
+   ],
+   "model_prob": 0.671,
+   "model_edge": 14.92,
+   "model_edge_txt": "+14.9%",
+   "cheat_side": "away",
+   "pinnacle_line": "SC State +103 / Charleston So -121",
+   "fair_prob": 0.5265,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5265,
+    0.528
+   ],
+   "devig_all": {
+    "multiplicative": 0.5265,
+    "additive": 0.5275,
+    "power": 0.528
+   },
+   "ev_pct": -3.5,
+   "min_ev": 1.52,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -4.2,
+   "trusted_prob": 0.5303,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.58,
+   "pinn_dec": 1.826
   },
   {
    "kind": "ml",
@@ -3611,6 +3611,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.459,
+     "b": 2.8
+    },
+    {
      "book": "fanduel",
      "a": 1.465,
      "b": 2.8
@@ -3647,7 +3652,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.69,
    "pinn_dec": 1.452
   },
   {
@@ -4874,14 +4879,14 @@
    "side": "under",
    "team": null,
    "opp": null,
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/14809076066429",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/275193577900218",
    "game_id": "401917383",
    "kickoff": "2026-12-05T21:00:00-05:00",
    "home": "UC Riverside",
    "away": "CA Baptist",
-   "dec": 1.909,
-   "american": -110,
+   "dec": 1.885,
+   "american": -113,
    "game_model": {
     "game_id": "401917383",
     "home": "UC Riverside",
@@ -4910,11 +4915,6 @@
      "b": 1.885
     },
     {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
      "book": "pinnacle",
      "a": 1.971,
      "b": 1.833
@@ -4937,16 +4937,16 @@
     "additive": 0.5191,
     "power": 0.5196
    },
-   "ev_pct": -1.09,
-   "min_ev": 1.76,
+   "ev_pct": -2.33,
+   "min_ev": 1.69,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -1.2,
-   "trusted_prob": 0.5193,
+   "kelly_pct": -2.63,
+   "trusted_prob": 0.5206,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.3,
+   "second_ev": null,
    "pinn_dec": 1.833
   },
   {
@@ -5223,8 +5223,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.885,
-     "b": 1.935
+     "a": 1.926,
+     "b": 1.901
     },
     {
      "book": "fanduel",
@@ -5264,7 +5264,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.39,
+   "second_ev": -0.35,
    "pinn_dec": 1.99
   },
   {
@@ -5368,8 +5368,8 @@
    "kickoff": "2026-12-05T19:00:00-05:00",
    "home": "SC State",
    "away": "Charleston So",
-   "dec": 2.0,
-   "american": 100,
+   "dec": 1.962,
+   "american": -104,
    "game_model": {
     "game_id": "401911383",
     "home": "SC State",
@@ -5394,8 +5394,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.826,
-     "b": 2.0
+     "a": 1.862,
+     "b": 1.962
     },
     {
      "book": "fanduel",
@@ -5426,16 +5426,16 @@
     "additive": 0.4977,
     "power": 0.4976
    },
-   "ev_pct": -0.47,
-   "min_ev": 2.05,
+   "ev_pct": -2.36,
+   "min_ev": 1.93,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -0.47,
-   "trusted_prob": 0.4981,
+   "kelly_pct": -2.46,
+   "trusted_prob": 0.5,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -0.93,
+   "second_ev": -2.81,
    "pinn_dec": 1.926
   },
   {
@@ -5616,14 +5616,14 @@
    "side": "home",
    "team": "Wichita St",
    "opp": "Boise St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/155390144997621",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/236357305876514",
    "game_id": "401919035",
    "kickoff": "2026-12-05T19:00:00-05:00",
    "home": "Wichita St",
    "away": "Boise St",
-   "dec": 1.893,
-   "american": -112,
+   "dec": 1.847,
+   "american": -118,
    "game_model": {
     "game_id": "401919035",
     "home": "Wichita St",
@@ -5646,11 +5646,6 @@
     "league_avg": 107.4
    },
    "books": [
-    {
-     "book": "draftkings",
-     "a": 1.893,
-     "b": 1.926
-    },
     {
      "book": "fanduel",
      "a": 1.847,
@@ -5680,16 +5675,16 @@
     "additive": 0.5161,
     "power": 0.5164
    },
-   "ev_pct": -2.41,
-   "min_ev": 1.71,
+   "ev_pct": -4.78,
+   "min_ev": 1.57,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.7,
-   "trusted_prob": 0.5181,
+   "kelly_pct": -5.64,
+   "trusted_prob": 0.5207,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.49,
+   "second_ev": null,
    "pinn_dec": 1.87
   },
   {
@@ -6216,5 +6211,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-05T17:40:22-05:00"
+ "odds_as_of": "2026-12-05T17:50:45-05:00"
 }
