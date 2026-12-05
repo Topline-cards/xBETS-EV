@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-05T18:53:13-05:00",
+ "generated_at": "2026-12-05T18:54:10-05:00",
  "season": 2027,
  "week": "2026-12-05",
  "day": "2026-12-05",
  "next_kickoff": "2026-12-05T19:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 165,
+  "book_game_lines": 164,
   "book_unmatched": 38,
   "book_unmatched_games": [
    "American @ UCF",
@@ -1328,14 +1328,14 @@
    "side": "home",
    "team": "Villanova",
    "opp": "Saint Joseph's",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/112943850910168",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/257012381316607",
    "game_id": "401929280",
    "kickoff": "2026-12-05T19:30:00-05:00",
    "home": "Villanova",
    "away": "Saint Joseph's",
-   "dec": 1.909,
-   "american": -110,
+   "dec": 1.87,
+   "american": -115,
    "game_model": {
     "game_id": "401929280",
     "home": "Villanova",
@@ -1364,11 +1364,6 @@
      "b": 1.952
     },
     {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
      "book": "pinnacle",
      "a": 1.735,
      "b": 2.14
@@ -1392,27 +1387,27 @@
     "additive": 0.5545,
     "power": 0.5557
    },
-   "ev_pct": 5.43,
-   "min_ev": 1.76,
+   "ev_pct": 3.27,
+   "min_ev": 1.64,
    "units": 0.25,
-   "base_units": 1.19385357890628,
-   "kelly_pct": 5.97,
-   "trusted_prob": 0.5466,
+   "base_units": 0.7522432332220984,
+   "kelly_pct": 3.76,
+   "trusted_prob": 0.5488,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.5,
+   "second_ev": null,
    "pinn_dec": 1.735,
    "lane": "cbb:spread",
    "lane_status": "testing",
    "lane_info": {
     "graded": 113,
     "days": 6,
-    "ev_vs_close": -0.2,
+    "ev_vs_close": -0.16,
     "roi_pct": -23.1
    },
    "sizing": {
-    "base": 1.19,
+    "base": 0.75,
     "conf": 0.22,
     "conf_why": [
      "matchup points the other way",
@@ -1423,9 +1418,9 @@
     "player_bets": 1,
     "corr": 0.71,
     "cap": 2.0,
-    "raw": 0.19
+    "raw": 0.12
    },
-   "exp_profit_units": 0.014
+   "exp_profit_units": 0.008
   },
   {
    "kind": "ml",
@@ -1518,7 +1513,7 @@
    "lane_info": {
     "graded": 15,
     "days": 5,
-    "ev_vs_close": 0.33,
+    "ev_vs_close": 0.37,
     "roi_pct": 10.5
    },
    "sizing": {
@@ -3104,6 +3099,88 @@
    "pinn_dec": 1.943
   },
   {
+   "kind": "ml",
+   "week": "2026-12-05",
+   "player": "Valparaiso @ UNC Wilmington",
+   "pkey": "401926865",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "UNC Wilmington Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "UNC Wilmington",
+   "opp": "Valparaiso",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/122219152739086",
+   "game_id": "401926865",
+   "kickoff": "2026-12-05T19:00:00-05:00",
+   "home": "UNC Wilmington",
+   "away": "Valparaiso",
+   "dec": 1.435,
+   "american": -230,
+   "game_model": {
+    "game_id": "401926865",
+    "home": "UNC Wilmington",
+    "away": "Valparaiso",
+    "kickoff": "2026-12-05T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 81.9,
+    "proj_away": 74.2,
+    "proj_margin": 7.7,
+    "proj_total": 156.1,
+    "home_win_prob": 0.759,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.621,
+    "home_em": 5.8,
+    "away_em": -0.1,
+    "home_t": 68.1,
+    "away_t": 68.8,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.435,
+     "b": 2.9
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.429,
+     "b": 2.95
+    }
+   ],
+   "model_prob": 0.759,
+   "model_edge": 9.0,
+   "model_edge_txt": "+9.0%",
+   "cheat_side": "home",
+   "pinnacle_line": "UNC Wilmington -233 / Valparaiso +195",
+   "fair_prob": 0.6737,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.6737,
+    0.6839
+   ],
+   "devig_all": {
+    "multiplicative": 0.6737,
+    "additive": 0.6804,
+    "power": 0.6839
+   },
+   "ev_pct": -3.33,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -7.65,
+   "trusted_prob": 0.6783,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.429
+  },
+  {
    "kind": "spread",
    "week": "2026-12-05",
    "player": "UC San Diego @ UC Irvine",
@@ -3422,88 +3499,6 @@
    "tier": "single",
    "second_ev": -3.71,
    "pinn_dec": 1.833
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
-   "player": "Valparaiso @ UNC Wilmington",
-   "pkey": "401926865",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "UNC Wilmington Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "UNC Wilmington",
-   "opp": "Valparaiso",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/194491185557378",
-   "game_id": "401926865",
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "home": "UNC Wilmington",
-   "away": "Valparaiso",
-   "dec": 1.408,
-   "american": -245,
-   "game_model": {
-    "game_id": "401926865",
-    "home": "UNC Wilmington",
-    "away": "Valparaiso",
-    "kickoff": "2026-12-05T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 81.9,
-    "proj_away": 74.2,
-    "proj_margin": 7.7,
-    "proj_total": 156.1,
-    "home_win_prob": 0.759,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.621,
-    "home_em": 5.8,
-    "away_em": -0.1,
-    "home_t": 68.1,
-    "away_t": 68.8,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.408,
-     "b": 3.02
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.429,
-     "b": 2.95
-    }
-   ],
-   "model_prob": 0.759,
-   "model_edge": 7.7,
-   "model_edge_txt": "+7.7%",
-   "cheat_side": "home",
-   "pinnacle_line": "UNC Wilmington -233 / Valparaiso +195",
-   "fair_prob": 0.6737,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6737,
-    0.6839
-   ],
-   "devig_all": {
-    "multiplicative": 0.6737,
-    "additive": 0.6804,
-    "power": 0.6839
-   },
-   "ev_pct": -5.15,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -12.62,
-   "trusted_prob": 0.681,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.429
   },
   {
    "kind": "ml",
@@ -3954,14 +3949,14 @@
    "side": "home",
    "team": "Marshall",
    "opp": "Bethune",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/130620178038142",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/117144096178077",
    "game_id": "401920861",
    "kickoff": "2026-12-05T19:00:00-05:00",
    "home": "Marshall",
    "away": "Bethune",
-   "dec": 1.926,
-   "american": -108,
+   "dec": 1.877,
+   "american": -114,
    "game_model": {
     "game_id": "401920861",
     "home": "Marshall",
@@ -3990,11 +3985,6 @@
      "b": 1.943
     },
     {
-     "book": "draftkings",
-     "a": 1.926,
-     "b": 1.893
-    },
-    {
      "book": "pinnacle",
      "a": 1.926,
      "b": 1.926
@@ -4018,16 +4008,16 @@
     "additive": 0.5,
     "power": 0.5
    },
-   "ev_pct": -3.7,
-   "min_ev": 1.82,
+   "ev_pct": -6.15,
+   "min_ev": 1.66,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.0,
-   "trusted_prob": 0.5038,
+   "kelly_pct": -7.01,
+   "trusted_prob": 0.5066,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.04,
+   "second_ev": null,
    "pinn_dec": 1.926
   },
   {
@@ -4983,11 +4973,6 @@
      "b": 1.952
     },
     {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
      "book": "pinnacle",
      "a": 1.735,
      "b": 2.14
@@ -5020,7 +5005,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.4,
+   "second_ev": null,
    "pinn_dec": 2.14
   },
   {
@@ -5451,6 +5436,94 @@
   {
    "kind": "spread",
    "week": "2026-12-05",
+   "player": "Valparaiso @ UNC Wilmington",
+   "pkey": "401926865",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "UNC Wilmington -4.5",
+   "line": -4.5,
+   "side": "home",
+   "team": "UNC Wilmington",
+   "opp": "Valparaiso",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/263143904080720",
+   "game_id": "401926865",
+   "kickoff": "2026-12-05T19:00:00-05:00",
+   "home": "UNC Wilmington",
+   "away": "Valparaiso",
+   "dec": 1.855,
+   "american": -117,
+   "game_model": {
+    "game_id": "401926865",
+    "home": "UNC Wilmington",
+    "away": "Valparaiso",
+    "kickoff": "2026-12-05T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 81.9,
+    "proj_away": 74.2,
+    "proj_margin": 7.7,
+    "proj_total": 156.1,
+    "home_win_prob": 0.759,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.621,
+    "home_em": 5.8,
+    "away_em": -0.1,
+    "home_t": 68.1,
+    "away_t": 68.8,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.833,
+     "b": 1.98
+    },
+    {
+     "book": "draftkings",
+     "a": 1.855,
+     "b": 1.971
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.752,
+     "b": 2.11
+    }
+   ],
+   "model_prob": 0.614,
+   "model_edge": 3.2,
+   "model_edge_txt": "+3.2 pts \u00b7 GOOD",
+   "cheat_side": "home",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "UNC Wilmington -4.5 -133 / Valparaiso +4.5 111",
+   "fair_prob": 0.5463,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5463,
+    0.5495
+   ],
+   "devig_all": {
+    "multiplicative": 0.5463,
+    "additive": 0.5484,
+    "power": 0.5495
+   },
+   "ev_pct": 1.35,
+   "min_ev": 1.59,
+   "units": 0.3152625219184689,
+   "base_units": 0.3152625219184689,
+   "kelly_pct": 1.58,
+   "trusted_prob": 0.5449,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.67,
+   "pinn_dec": 1.752
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-05",
    "player": "Boise St @ Wichita St",
    "pkey": "401919035",
    "stat": "spread",
@@ -5535,89 +5608,6 @@
    "tier": "prime",
    "second_ev": 0.08,
    "pinn_dec": 1.877
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-05",
-   "player": "Valparaiso @ UNC Wilmington",
-   "pkey": "401926865",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "UNC Wilmington -5.5",
-   "line": -5.5,
-   "side": "home",
-   "team": "UNC Wilmington",
-   "opp": "Valparaiso",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/187985350953019",
-   "game_id": "401926865",
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "home": "UNC Wilmington",
-   "away": "Valparaiso",
-   "dec": 1.833,
-   "american": -120,
-   "game_model": {
-    "game_id": "401926865",
-    "home": "UNC Wilmington",
-    "away": "Valparaiso",
-    "kickoff": "2026-12-05T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 81.9,
-    "proj_away": 74.2,
-    "proj_margin": 7.7,
-    "proj_total": 156.1,
-    "home_win_prob": 0.759,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.621,
-    "home_em": 5.8,
-    "away_em": -0.1,
-    "home_t": 68.1,
-    "away_t": 68.8,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.926,
-     "b": 1.926
-    }
-   ],
-   "model_prob": 0.579,
-   "model_edge": 2.2,
-   "model_edge_txt": "+2.2 pts \u00b7 LEAN",
-   "cheat_side": "home",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "UNC Wilmington -5.5 -108 / Valparaiso +5.5 -108",
-   "fair_prob": 0.5,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5,
-    0.5
-   ],
-   "devig_all": {
-    "multiplicative": 0.5,
-    "additive": 0.5,
-    "power": 0.5
-   },
-   "ev_pct": -8.35,
-   "min_ev": 1.52,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -10.02,
-   "trusted_prob": 0.5091,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.926
   },
   {
    "kind": "spread",
@@ -5889,5 +5879,5 @@
   "ev": 0.5,
   "combined": 0
  },
- "odds_as_of": "2026-12-05T18:53:13-05:00"
+ "odds_as_of": "2026-12-05T18:54:10-05:00"
 }
