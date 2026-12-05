@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-05T15:35:38-05:00",
+ "generated_at": "2026-12-05T15:46:02-05:00",
  "season": 2027,
  "week": "2026-12-05",
  "day": "2026-12-05",
  "next_kickoff": "2026-12-05T16:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 281,
+  "book_game_lines": 282,
   "book_unmatched": 4,
   "book_unmatched_games": [
    "Long Beach State @ CSU Fullerton",
@@ -2140,7 +2140,7 @@
    "lane_info": {
     "graded": 78,
     "days": 5,
-    "ev_vs_close": -0.63,
+    "ev_vs_close": -0.61,
     "roi_pct": 14.8
    },
    "sizing": {
@@ -2202,7 +2202,7 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.962,
+     "a": 1.952,
      "b": 1.862
     },
     {
@@ -2241,29 +2241,30 @@
    "trusted_prob": 0.5203,
    "unit_note": null,
    "edge_trust": 0.8,
-   "tier": "prime",
-   "second_ev": 0.15,
+   "tier": "single",
+   "second_ev": -0.1,
    "pinn_dec": 1.82,
    "lane": "cbb:total",
    "lane_status": "testing",
    "lane_info": {
     "graded": 78,
     "days": 5,
-    "ev_vs_close": -0.63,
+    "ev_vs_close": -0.61,
     "roi_pct": 14.8
    },
    "sizing": {
     "base": 0.41,
-    "conf": 0.3,
+    "conf": 0.22,
     "conf_why": [
      "matchup points the other way",
+     "one sharp source only",
      "lane still testing"
     ],
     "game_bets": 1,
     "player_bets": 1,
     "corr": 1.0,
     "cap": 2.0,
-    "raw": 0.12
+    "raw": 0.09
    },
    "exp_profit_units": 0.005
   },
@@ -2359,7 +2360,7 @@
    "lane_info": {
     "graded": 113,
     "days": 6,
-    "ev_vs_close": -0.15,
+    "ev_vs_close": -0.14,
     "roi_pct": -23.1
    },
    "sizing": {
@@ -2391,14 +2392,14 @@
    "side": "home",
    "team": "N Colorado",
    "opp": "E Washington",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/165742699241344",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/16192173500891",
    "game_id": "401913421",
    "kickoff": "2026-12-05T16:00:00-05:00",
    "home": "N Colorado",
    "away": "E Washington",
-   "dec": 2.05,
-   "american": 105,
+   "dec": 2.08,
+   "american": 108,
    "game_model": {
     "game_id": "401913421",
     "home": "N Colorado",
@@ -2427,14 +2428,19 @@
      "b": 1.8
     },
     {
+     "book": "fanduel",
+     "a": 2.08,
+     "b": 1.769
+    },
+    {
      "book": "pinnacle",
      "a": 2.07,
      "b": 1.806
     }
    ],
    "model_prob": 0.877,
-   "model_edge": 40.95,
-   "model_edge_txt": "+40.9%",
+   "model_edge": 41.74,
+   "model_edge_txt": "+41.7%",
    "cheat_side": "home",
    "pinnacle_line": "N Colorado +107 / E Washington -124",
    "fair_prob": 0.4641,
@@ -2449,16 +2455,16 @@
     "additive": 0.4647,
     "power": 0.4641
    },
-   "ev_pct": -4.87,
-   "min_ev": 2.21,
+   "ev_pct": -3.47,
+   "min_ev": 2.3,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.63,
-   "trusted_prob": 0.4688,
+   "kelly_pct": -3.22,
+   "trusted_prob": 0.4674,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.19,
    "pinn_dec": 2.07
   },
   {
@@ -2766,8 +2772,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.244,
-     "b": 4.2
+     "a": 1.26,
+     "b": 4.1
     }
    ],
    "model_prob": 0.538,
@@ -4112,6 +4118,59 @@
    "tier": "prime",
    "second_ev": 1.0,
    "pinn_dec": 2.01
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-05",
+   "player": "Long Beach St @ Fullerton",
+   "pkey": "401917381",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Fullerton Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Fullerton",
+   "opp": "Long Beach St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/127780788176808",
+   "game_id": "401917381",
+   "kickoff": "2026-12-05T19:00:00-05:00",
+   "home": "Fullerton",
+   "away": "Long Beach St",
+   "dec": 1.263,
+   "american": -380,
+   "game_model": {
+    "game_id": "401917381",
+    "home": "Fullerton",
+    "away": "Long Beach St",
+    "kickoff": "2026-12-05T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 85.5,
+    "proj_away": 72.2,
+    "proj_margin": 13.2,
+    "proj_total": 157.7,
+    "home_win_prob": 0.886,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.342,
+    "home_em": -0.0,
+    "away_em": -7.7,
+    "home_t": 73.2,
+    "away_t": 66.5,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.263,
+     "b": 4.0
+    }
+   ],
+   "model_prob": 0.886,
+   "model_edge": 12.6,
+   "model_edge_txt": "+12.6%",
+   "cheat_side": "home"
   },
   {
    "kind": "ml",
@@ -6083,88 +6142,6 @@
   {
    "kind": "ml",
    "week": "2026-12-05",
-   "player": "Purdue @ Iowa State",
-   "pkey": "401909777",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Purdue Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Purdue",
-   "opp": "Iowa State",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/193351696825507",
-   "game_id": "401909777",
-   "kickoff": "2026-12-05T20:00:00-05:00",
-   "home": "Iowa State",
-   "away": "Purdue",
-   "dec": 4.2,
-   "american": 320,
-   "game_model": {
-    "game_id": "401909777",
-    "home": "Iowa State",
-    "away": "Purdue",
-    "kickoff": "2026-12-05T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 69.0,
-    "proj_away": 63.1,
-    "proj_margin": 5.9,
-    "proj_total": 132.1,
-    "home_win_prob": 0.703,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.377,
-    "home_em": 20.8,
-    "away_em": 17.4,
-    "home_t": 68.3,
-    "away_t": 63.9,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.244,
-     "b": 4.2
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.225,
-     "b": 4.5
-    }
-   ],
-   "model_prob": 0.297,
-   "model_edge": 6.85,
-   "model_edge_txt": "+6.8%",
-   "cheat_side": "away",
-   "pinnacle_line": "Iowa State -444 / Purdue +350",
-   "fair_prob": 0.1969,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.1969,
-    0.214
-   ],
-   "devig_all": {
-    "multiplicative": 0.214,
-    "additive": 0.2029,
-    "power": 0.1969
-   },
-   "ev_pct": -17.3,
-   "min_ev": 7.2,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.41,
-   "trusted_prob": 0.2051,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 4.5
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
    "player": "UNLV @ San Diego St",
    "pkey": "401924914",
    "stat": "ml",
@@ -6554,6 +6531,88 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.855
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-05",
+   "player": "Purdue @ Iowa State",
+   "pkey": "401909777",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Purdue Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Purdue",
+   "opp": "Iowa State",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/193351696825507",
+   "game_id": "401909777",
+   "kickoff": "2026-12-05T20:00:00-05:00",
+   "home": "Iowa State",
+   "away": "Purdue",
+   "dec": 4.1,
+   "american": 310,
+   "game_model": {
+    "game_id": "401909777",
+    "home": "Iowa State",
+    "away": "Purdue",
+    "kickoff": "2026-12-05T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 69.0,
+    "proj_away": 63.1,
+    "proj_margin": 5.9,
+    "proj_total": 132.1,
+    "home_win_prob": 0.703,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.377,
+    "home_em": 20.8,
+    "away_em": 17.4,
+    "home_t": 68.3,
+    "away_t": 63.9,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.26,
+     "b": 4.1
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.225,
+     "b": 4.5
+    }
+   ],
+   "model_prob": 0.297,
+   "model_edge": 6.19,
+   "model_edge_txt": "+6.2%",
+   "cheat_side": "away",
+   "pinnacle_line": "Iowa State -444 / Purdue +350",
+   "fair_prob": 0.1969,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.1969,
+    0.214
+   ],
+   "devig_all": {
+    "multiplicative": 0.214,
+    "additive": 0.2029,
+    "power": 0.1969
+   },
+   "ev_pct": -19.27,
+   "min_ev": 7.1,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -6.22,
+   "trusted_prob": 0.2063,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 4.5
   },
   {
    "kind": "total",
@@ -7190,6 +7249,11 @@
      "book": "draftkings",
      "a": 1.885,
      "b": 1.935
+    },
+    {
+     "book": "fanduel",
+     "a": 1.87,
+     "b": 1.952
     }
    ],
    "model_prob": 0.638,
@@ -7618,6 +7682,60 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 2.04
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-05",
+   "player": "Long Beach St @ Fullerton",
+   "pkey": "401917381",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Fullerton -8.5",
+   "line": -8.5,
+   "side": "home",
+   "team": "Fullerton",
+   "opp": "Long Beach St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/213859477243400",
+   "game_id": "401917381",
+   "kickoff": "2026-12-05T19:00:00-05:00",
+   "home": "Fullerton",
+   "away": "Long Beach St",
+   "dec": 1.901,
+   "american": -111,
+   "game_model": {
+    "game_id": "401917381",
+    "home": "Fullerton",
+    "away": "Long Beach St",
+    "kickoff": "2026-12-05T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 85.5,
+    "proj_away": 72.2,
+    "proj_margin": 13.2,
+    "proj_total": 157.7,
+    "home_win_prob": 0.886,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.342,
+    "home_em": -0.0,
+    "away_em": -7.7,
+    "home_t": 73.2,
+    "away_t": 66.5,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.901,
+     "b": 1.926
+    }
+   ],
+   "model_prob": 0.665,
+   "model_edge": 4.7,
+   "model_edge_txt": "+4.7 pts \u00b7 GOOD",
+   "cheat_side": "home",
+   "cbb_tier": "GOOD"
   },
   {
    "kind": "spread",
@@ -8512,8 +8630,8 @@
    "kickoff": "2026-12-05T20:00:00-05:00",
    "home": "Iowa State",
    "away": "Purdue",
-   "dec": 1.962,
-   "american": -104,
+   "dec": 1.943,
+   "american": -106,
    "game_model": {
     "game_id": "401909777",
     "home": "Iowa State",
@@ -8538,8 +8656,8 @@
    "books": [
     {
      "book": "fanduel",
-     "a": 1.847,
-     "b": 1.962
+     "a": 1.877,
+     "b": 1.943
     },
     {
      "book": "pinnacle",
@@ -8565,17 +8683,100 @@
     "additive": 0.4693,
     "power": 0.4687
    },
-   "ev_pct": -8.04,
-   "min_ev": 1.93,
+   "ev_pct": -8.93,
+   "min_ev": 1.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -8.36,
-   "trusted_prob": 0.4769,
+   "kelly_pct": -9.47,
+   "trusted_prob": 0.4779,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 2.04
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-05",
+   "player": "Sacramento St @ Utah Valley",
+   "pkey": "401917382",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Sacramento St +8.5",
+   "line": -8.5,
+   "side": "away",
+   "team": "Sacramento St",
+   "opp": "Utah Valley",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/147753049070578",
+   "game_id": "401917382",
+   "kickoff": "2026-12-05T16:00:00-05:00",
+   "home": "Utah Valley",
+   "away": "Sacramento St",
+   "dec": 1.862,
+   "american": -116,
+   "game_model": {
+    "game_id": "401917382",
+    "home": "Utah Valley",
+    "away": "Sacramento St",
+    "kickoff": "2026-12-05T16:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 81.6,
+    "proj_away": 75.7,
+    "proj_margin": 6.0,
+    "proj_total": 157.3,
+    "home_win_prob": 0.706,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.388,
+    "home_em": 0.9,
+    "away_em": -2.9,
+    "home_t": 69.8,
+    "away_t": 71.4,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.962,
+     "b": 1.862
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.02,
+     "b": 1.826
+    }
+   ],
+   "model_prob": 0.59,
+   "model_edge": 2.5,
+   "model_edge_txt": "+2.5 pts \u00b7 LEAN",
+   "cheat_side": "away",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Utah Valley -8.5 102 / Sacramento St +8.5 -121",
+   "fair_prob": 0.5252,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5252,
+    0.5268
+   ],
+   "devig_all": {
+    "multiplicative": 0.5252,
+    "additive": 0.5263,
+    "power": 0.5268
+   },
+   "ev_pct": -2.2,
+   "min_ev": 1.62,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -2.56,
+   "trusted_prob": 0.5276,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.826
   },
   {
    "kind": "spread",
@@ -9226,94 +9427,6 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.855
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-05",
-   "player": "Sacramento St @ Utah Valley",
-   "pkey": "401917382",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Sacramento St +7.5",
-   "line": -7.5,
-   "side": "away",
-   "team": "Sacramento St",
-   "opp": "Utah Valley",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/157467766596273",
-   "game_id": "401917382",
-   "kickoff": "2026-12-05T16:00:00-05:00",
-   "home": "Utah Valley",
-   "away": "Sacramento St",
-   "dec": 1.935,
-   "american": -107,
-   "game_model": {
-    "game_id": "401917382",
-    "home": "Utah Valley",
-    "away": "Sacramento St",
-    "kickoff": "2026-12-05T16:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 81.6,
-    "proj_away": 75.7,
-    "proj_margin": 6.0,
-    "proj_total": 157.3,
-    "home_win_prob": 0.706,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.388,
-    "home_em": 0.9,
-    "away_em": -2.9,
-    "home_t": 69.8,
-    "away_t": 71.4,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.885,
-     "b": 1.935
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.84,
-     "b": 2.02
-    }
-   ],
-   "model_prob": 0.554,
-   "model_edge": 1.5,
-   "model_edge_txt": "+1.5 pts \u00b7 LEAN",
-   "cheat_side": "away",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Utah Valley -7.5 -119 / Sacramento St +7.5 102",
-   "fair_prob": 0.4753,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4753,
-    0.4767
-   ],
-   "devig_all": {
-    "multiplicative": 0.4767,
-    "additive": 0.4758,
-    "power": 0.4753
-   },
-   "ev_pct": -8.02,
-   "min_ev": 1.85,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -8.58,
-   "trusted_prob": 0.4836,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.25,
-   "pinn_dec": 2.02
   }
  ],
  "matchups": [],
@@ -9321,5 +9434,5 @@
   "ev": 0.75,
   "combined": 0
  },
- "odds_as_of": "2026-12-05T15:35:38-05:00"
+ "odds_as_of": "2026-12-05T15:46:02-05:00"
 }
