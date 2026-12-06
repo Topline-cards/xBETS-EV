@@ -1,20 +1,21 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-05T21:51:37-05:00",
+ "generated_at": "2026-12-05T22:02:00-05:00",
  "season": 2027,
  "week": "2026-12-05",
  "day": "2026-12-05",
- "next_kickoff": "2026-12-05T22:00:00-05:00",
+ "next_kickoff": "2026-12-05T23:30:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 18,
-  "book_unmatched": 39,
+  "book_game_lines": 6,
+  "book_unmatched": 41,
   "book_unmatched_games": [
    "American @ UCF",
    "Arkansas-Pine Bluff @ Texas A&M",
    "Brown @ Central Connecticut",
    "Brown @ Central Connecticut State",
    "Butler @ North Carolina",
+   "Colorado State @ Colorado",
    "Davidson @ Charleston",
    "Eastern Kentucky @ Auburn",
    "Fairfield @ Merrimack",
@@ -28,11 +29,10 @@
    "Maryland @ Ohio State",
    "Mississippi Valley @ North Texas",
    "Mississippi Valley State @ North Texas",
-   "Mount Saint Marys @ Canisius",
-   "Mt. St. Mary's @ Canisius"
+   "Mount Saint Marys @ Canisius"
   ],
-  "pinnacle_game_lines": 38,
-  "pinnacle_unmatched": 1,
+  "pinnacle_game_lines": 19,
+  "pinnacle_unmatched": 2,
   "pinnacle_as_of": "2026-12-05T21:51:37-05:00"
  },
  "settings": {
@@ -558,64 +558,12 @@
  },
  "games": [
   {
-   "game_id": "401909765",
-   "label": "Colorado St @ Colorado",
-   "kickoff": "2026-12-05T22:00:00-05:00"
-  },
-  {
-   "game_id": "401917384",
-   "label": "UC San Diego @ UC Irvine",
-   "kickoff": "2026-12-05T22:00:00-05:00"
-  },
-  {
    "game_id": "401926138",
    "label": "Gonzaga @ UCLA",
    "kickoff": "2026-12-05T23:30:00-05:00"
   }
  ],
  "game_model": [
-  {
-   "game_id": "401909765",
-   "home": "Colorado",
-   "away": "Colorado St",
-   "kickoff": "2026-12-05T22:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 77.5,
-   "proj_away": 72.9,
-   "proj_margin": 4.5,
-   "proj_total": 150.4,
-   "home_win_prob": 0.66,
-   "model": "FULL",
-   "slope": 7.63,
-   "matchup_x": 0.202,
-   "home_em": 8.9,
-   "away_em": 8.4,
-   "home_t": 69.2,
-   "away_t": 68.5,
-   "league_avg": 107.4
-  },
-  {
-   "game_id": "401917384",
-   "home": "UC Irvine",
-   "away": "UC San Diego",
-   "kickoff": "2026-12-05T22:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 84.8,
-   "proj_away": 69.4,
-   "proj_margin": 15.4,
-   "proj_total": 154.2,
-   "home_win_prob": 0.919,
-   "model": "FULL",
-   "slope": 7.63,
-   "matchup_x": 1.624,
-   "home_em": 7.5,
-   "away_em": -3.9,
-   "home_t": 70.5,
-   "away_t": 69.9,
-   "league_avg": 107.4
-  },
   {
    "game_id": "401926138",
    "home": "UCLA",
@@ -639,231 +587,8 @@
   }
  ],
  "combined": [],
- "ev": [
-  {
-   "kind": "spread",
-   "week": "2026-12-05",
-   "player": "Colorado St @ Colorado",
-   "pkey": "401909765",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Colorado St +4.5",
-   "line": -4.5,
-   "side": "away",
-   "team": "Colorado St",
-   "opp": "Colorado",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/20167118443752",
-   "game_id": "401909765",
-   "kickoff": "2026-12-05T22:00:00-05:00",
-   "home": "Colorado",
-   "away": "Colorado St",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401909765",
-    "home": "Colorado",
-    "away": "Colorado St",
-    "kickoff": "2026-12-05T22:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.5,
-    "proj_away": 72.9,
-    "proj_margin": 4.5,
-    "proj_total": 150.4,
-    "home_win_prob": 0.66,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.202,
-    "home_em": 8.9,
-    "away_em": 8.4,
-    "home_t": 69.2,
-    "away_t": 68.5,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.952,
-     "b": 1.87
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.12,
-     "b": 1.752
-    }
-   ],
-   "model_prob": 0.5,
-   "model_edge": -0.0,
-   "model_edge_txt": "-0.0 pts",
-   "cheat_side": null,
-   "cbb_tier": null,
-   "pinnacle_line": "Colorado -4.5 112 / Colorado St +4.5 -133",
-   "fair_prob": 0.5475,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5475,
-    0.5506
-   ],
-   "devig_all": {
-    "multiplicative": 0.5475,
-    "additive": 0.5495,
-    "power": 0.5506
-   },
-   "ev_pct": 2.39,
-   "min_ev": 1.64,
-   "units": 0.25,
-   "base_units": 0.5485893416927903,
-   "kelly_pct": 2.74,
-   "trusted_prob": 0.545,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.752,
-   "lane": "cbb:spread",
-   "lane_status": "testing",
-   "lane_info": {
-    "graded": 113,
-    "days": 6,
-    "ev_vs_close": -0.19,
-    "roi_pct": -23.1
-   },
-   "sizing": {
-    "base": 0.55,
-    "conf": 0.38,
-    "conf_why": [
-     "one sharp source only",
-     "lane still testing"
-    ],
-    "game_bets": 1,
-    "player_bets": 1,
-    "corr": 1.0,
-    "cap": 2.0,
-    "raw": 0.21
-   },
-   "exp_profit_units": 0.006
-  }
- ],
+ "ev": [],
  "cheat": [
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
-   "player": "UC San Diego @ UC Irvine",
-   "pkey": "401917384",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "UC Irvine Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "UC Irvine",
-   "opp": "UC San Diego",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/105514755061886",
-   "game_id": "401917384",
-   "kickoff": "2026-12-05T22:00:00-05:00",
-   "home": "UC Irvine",
-   "away": "UC San Diego",
-   "dec": 1.339,
-   "american": -295,
-   "game_model": {
-    "game_id": "401917384",
-    "home": "UC Irvine",
-    "away": "UC San Diego",
-    "kickoff": "2026-12-05T22:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 84.8,
-    "proj_away": 69.4,
-    "proj_margin": 15.4,
-    "proj_total": 154.2,
-    "home_win_prob": 0.919,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.624,
-    "home_em": 7.5,
-    "away_em": -3.9,
-    "home_t": 70.5,
-    "away_t": 69.9,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.323,
-     "b": 3.5
-    },
-    {
-     "book": "fanduel",
-     "a": 1.339,
-     "b": 3.35
-    }
-   ],
-   "model_prob": 0.919,
-   "model_edge": 20.46,
-   "model_edge_txt": "+20.5%",
-   "cheat_side": "home"
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-05",
-   "player": "UC San Diego @ UC Irvine",
-   "pkey": "401917384",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "UC Irvine -6.5",
-   "line": -6.5,
-   "side": "home",
-   "team": "UC Irvine",
-   "opp": "UC San Diego",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/193993586050621",
-   "game_id": "401917384",
-   "kickoff": "2026-12-05T22:00:00-05:00",
-   "home": "UC Irvine",
-   "away": "UC San Diego",
-   "dec": 1.893,
-   "american": -112,
-   "game_model": {
-    "game_id": "401917384",
-    "home": "UC Irvine",
-    "away": "UC San Diego",
-    "kickoff": "2026-12-05T22:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 84.8,
-    "proj_away": 69.4,
-    "proj_margin": 15.4,
-    "proj_total": 154.2,
-    "home_win_prob": 0.919,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.624,
-    "home_em": 7.5,
-    "away_em": -3.9,
-    "home_t": 70.5,
-    "away_t": 69.9,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.893,
-     "b": 1.926
-    },
-    {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
-    }
-   ],
-   "model_prob": 0.791,
-   "model_edge": 8.9,
-   "model_edge_txt": "+8.9 pts \u00b7 STRONG",
-   "cheat_side": "home",
-   "cbb_tier": "STRONG"
-  },
   {
    "kind": "ml",
    "week": "2026-12-05",
@@ -950,93 +675,6 @@
    "tier": "single",
    "second_ev": -3.98,
    "pinn_dec": 1.775
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
-   "player": "Colorado St @ Colorado",
-   "pkey": "401909765",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Colorado Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Colorado",
-   "opp": "Colorado St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/238351070376695",
-   "game_id": "401909765",
-   "kickoff": "2026-12-05T22:00:00-05:00",
-   "home": "Colorado",
-   "away": "Colorado St",
-   "dec": 1.602,
-   "american": -166,
-   "game_model": {
-    "game_id": "401909765",
-    "home": "Colorado",
-    "away": "Colorado St",
-    "kickoff": "2026-12-05T22:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.5,
-    "proj_away": 72.9,
-    "proj_margin": 4.5,
-    "proj_total": 150.4,
-    "home_win_prob": 0.66,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.202,
-    "home_em": 8.9,
-    "away_em": 8.4,
-    "home_t": 69.2,
-    "away_t": 68.5,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.602,
-     "b": 2.4
-    },
-    {
-     "book": "fanduel",
-     "a": 1.549,
-     "b": 2.5
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.633,
-     "b": 2.35
-    }
-   ],
-   "model_prob": 0.66,
-   "model_edge": 6.03,
-   "model_edge_txt": "+6.0%",
-   "cheat_side": "home",
-   "pinnacle_line": "Colorado -158 / Colorado St +135",
-   "fair_prob": 0.59,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.59,
-    0.5951
-   ],
-   "devig_all": {
-    "multiplicative": 0.59,
-    "additive": 0.5934,
-    "power": 0.5951
-   },
-   "ev_pct": -5.48,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -9.1,
-   "trusted_prob": 0.5968,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -1.09,
-   "pinn_dec": 1.633
   },
   {
    "kind": "spread",
@@ -1129,8 +767,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0.25,
+  "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-05T21:51:37-05:00"
+ "odds_as_of": "2026-12-05T22:02:00-05:00"
 }
