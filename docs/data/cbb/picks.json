@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-05T19:25:43-05:00",
+ "generated_at": "2026-12-05T19:36:13-05:00",
  "season": 2027,
  "week": "2026-12-05",
  "day": "2026-12-05",
- "next_kickoff": "2026-12-05T19:30:00-05:00",
+ "next_kickoff": "2026-12-05T20:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 108,
-  "book_unmatched": 36,
+  "book_game_lines": 100,
+  "book_unmatched": 38,
   "book_unmatched_games": [
    "American @ UCF",
    "Arkansas-Pine Bluff @ Texas A&M",
@@ -25,14 +25,14 @@
    "Louisiana Tech @ Jacksonville State",
    "Marist @ Iona",
    "Maryland @ Ohio State",
+   "Mississippi Valley @ North Texas",
    "Mount Saint Marys @ Canisius",
    "Mt. St. Mary's @ Canisius",
    "Murray State @ Georgia Tech",
-   "NC State @ Tennessee",
-   "Navy @ Air Force"
+   "NC State @ Tennessee"
   ],
-  "pinnacle_game_lines": 303,
-  "pinnacle_unmatched": 2,
+  "pinnacle_game_lines": 284,
+  "pinnacle_unmatched": 3,
   "pinnacle_as_of": "2026-12-05T19:25:43-05:00"
  },
  "settings": {
@@ -558,11 +558,6 @@
  },
  "games": [
   {
-   "game_id": "401929280",
-   "label": "Saint Joseph's @ Villanova",
-   "kickoff": "2026-12-05T19:30:00-05:00"
-  },
-  {
    "game_id": "401909547",
    "label": "Xavier @ Cincinnati",
    "kickoff": "2026-12-05T20:00:00-05:00"
@@ -649,27 +644,6 @@
   }
  ],
  "game_model": [
-  {
-   "game_id": "401929280",
-   "home": "Villanova",
-   "away": "Saint Joseph's",
-   "kickoff": "2026-12-05T19:30:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 72.1,
-   "proj_away": 68.5,
-   "proj_margin": 3.6,
-   "proj_total": 140.6,
-   "home_win_prob": 0.628,
-   "model": "FULL",
-   "slope": 7.63,
-   "matchup_x": 0.079,
-   "home_em": 15.1,
-   "away_em": 2.9,
-   "home_t": 67.5,
-   "away_t": 70.9,
-   "league_avg": 107.4
-  },
   {
    "game_id": "401909547",
    "home": "Cincinnati",
@@ -1121,6 +1095,93 @@
   {
    "kind": "ml",
    "week": "2026-12-05",
+   "player": "CA Baptist @ UC Riverside",
+   "pkey": "401917383",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "UC Riverside Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "UC Riverside",
+   "opp": "CA Baptist",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/48203482055099",
+   "game_id": "401917383",
+   "kickoff": "2026-12-05T21:00:00-05:00",
+   "home": "UC Riverside",
+   "away": "CA Baptist",
+   "dec": 1.313,
+   "american": -319,
+   "game_model": {
+    "game_id": "401917383",
+    "home": "UC Riverside",
+    "away": "CA Baptist",
+    "kickoff": "2026-12-05T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 78.0,
+    "proj_away": 61.2,
+    "proj_margin": 16.8,
+    "proj_total": 139.3,
+    "home_win_prob": 0.937,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.808,
+    "home_em": -6.9,
+    "away_em": -11.1,
+    "home_t": 71.6,
+    "away_t": 64.8,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.308,
+     "b": 3.6
+    },
+    {
+     "book": "fanduel",
+     "a": 1.313,
+     "b": 3.55
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.309,
+     "b": 3.64
+    }
+   ],
+   "model_prob": 0.937,
+   "model_edge": 20.7,
+   "model_edge_txt": "+20.7%",
+   "cheat_side": "home",
+   "pinnacle_line": "UC Riverside -324 / CA Baptist +264",
+   "fair_prob": 0.7355,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.7355,
+    0.7494
+   ],
+   "devig_all": {
+    "multiplicative": 0.7355,
+    "additive": 0.7446,
+    "power": 0.7494
+   },
+   "ev_pct": -3.43,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -10.95,
+   "trusted_prob": 0.7407,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.69,
+   "pinn_dec": 1.309
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-05",
    "player": "UC San Diego @ UC Irvine",
    "pkey": "401917384",
    "stat": "ml",
@@ -1175,93 +1236,6 @@
    "model_edge": 20.46,
    "model_edge_txt": "+20.5%",
    "cheat_side": "home"
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
-   "player": "CA Baptist @ UC Riverside",
-   "pkey": "401917383",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "UC Riverside Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "UC Riverside",
-   "opp": "CA Baptist",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/48203482055099",
-   "game_id": "401917383",
-   "kickoff": "2026-12-05T21:00:00-05:00",
-   "home": "UC Riverside",
-   "away": "CA Baptist",
-   "dec": 1.313,
-   "american": -319,
-   "game_model": {
-    "game_id": "401917383",
-    "home": "UC Riverside",
-    "away": "CA Baptist",
-    "kickoff": "2026-12-05T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 78.0,
-    "proj_away": 61.2,
-    "proj_margin": 16.8,
-    "proj_total": 139.3,
-    "home_win_prob": 0.937,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.808,
-    "home_em": -6.9,
-    "away_em": -11.1,
-    "home_t": 71.6,
-    "away_t": 64.8,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.308,
-     "b": 3.6
-    },
-    {
-     "book": "fanduel",
-     "a": 1.313,
-     "b": 3.6
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.309,
-     "b": 3.64
-    }
-   ],
-   "model_prob": 0.937,
-   "model_edge": 20.43,
-   "model_edge_txt": "+20.4%",
-   "cheat_side": "home",
-   "pinnacle_line": "UC Riverside -324 / CA Baptist +264",
-   "fair_prob": 0.7355,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.7355,
-    0.7494
-   ],
-   "devig_all": {
-    "multiplicative": 0.7355,
-    "additive": 0.7446,
-    "power": 0.7494
-   },
-   "ev_pct": -3.43,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -10.95,
-   "trusted_prob": 0.7407,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.69,
-   "pinn_dec": 1.309
   },
   {
    "kind": "ml",
@@ -1349,93 +1323,6 @@
    "tier": "single",
    "second_ev": -2.72,
    "pinn_dec": 1.291
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
-   "player": "Saint Joseph's @ Villanova",
-   "pkey": "401929280",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Saint Joseph's Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Saint Joseph's",
-   "opp": "Villanova",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/112745449468113",
-   "game_id": "401929280",
-   "kickoff": "2026-12-05T19:30:00-05:00",
-   "home": "Villanova",
-   "away": "Saint Joseph's",
-   "dec": 4.6,
-   "american": 360,
-   "game_model": {
-    "game_id": "401929280",
-    "home": "Villanova",
-    "away": "Saint Joseph's",
-    "kickoff": "2026-12-05T19:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 72.1,
-    "proj_away": 68.5,
-    "proj_margin": 3.6,
-    "proj_total": 140.6,
-    "home_win_prob": 0.628,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.079,
-    "home_em": 15.1,
-    "away_em": 2.9,
-    "home_t": 67.5,
-    "away_t": 70.9,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.244,
-     "b": 4.2
-    },
-    {
-     "book": "draftkings",
-     "a": 1.213,
-     "b": 4.6
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.217,
-     "b": 4.61
-    }
-   ],
-   "model_prob": 0.372,
-   "model_edge": 16.33,
-   "model_edge_txt": "+16.3%",
-   "cheat_side": "away",
-   "pinnacle_line": "Villanova -461 / Saint Joseph's +361",
-   "fair_prob": 0.1914,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.1914,
-    0.2089
-   ],
-   "devig_all": {
-    "multiplicative": 0.2089,
-    "additive": 0.1976,
-    "power": 0.1914
-   },
-   "ev_pct": -11.95,
-   "min_ev": 7.6,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.32,
-   "trusted_prob": 0.1966,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.0,
-   "pinn_dec": 4.61
   },
   {
    "kind": "ml",
@@ -1856,14 +1743,14 @@
    "side": "home",
    "team": "UC Riverside",
    "opp": "CA Baptist",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/247715224756659",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/18345158318083",
    "game_id": "401917383",
    "kickoff": "2026-12-05T21:00:00-05:00",
    "home": "UC Riverside",
    "away": "CA Baptist",
-   "dec": 1.909,
-   "american": -110,
+   "dec": 1.926,
+   "american": -108,
    "game_model": {
     "game_id": "401917383",
     "home": "UC Riverside",
@@ -1888,8 +1775,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.885,
-     "b": 1.935
+     "a": 1.926,
+     "b": 1.893
     },
     {
      "book": "fanduel",
@@ -1920,16 +1807,16 @@
     "additive": 0.5046,
     "power": 0.5047
    },
-   "ev_pct": -3.7,
-   "min_ev": 1.76,
+   "ev_pct": -2.85,
+   "min_ev": 1.82,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.07,
-   "trusted_prob": 0.5083,
+   "kelly_pct": -3.07,
+   "trusted_prob": 0.5074,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.3,
+   "second_ev": -3.7,
    "pinn_dec": 1.901
   },
   {
@@ -2778,176 +2665,6 @@
    "pinn_dec": 1.633
   },
   {
-   "kind": "spread",
-   "week": "2026-12-05",
-   "player": "Saint Joseph's @ Villanova",
-   "pkey": "401929280",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Saint Joseph's +9.5",
-   "line": -9.5,
-   "side": "away",
-   "team": "Saint Joseph's",
-   "opp": "Villanova",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/112943850910168",
-   "game_id": "401929280",
-   "kickoff": "2026-12-05T19:30:00-05:00",
-   "home": "Villanova",
-   "away": "Saint Joseph's",
-   "dec": 1.833,
-   "american": -120,
-   "game_model": {
-    "game_id": "401929280",
-    "home": "Villanova",
-    "away": "Saint Joseph's",
-    "kickoff": "2026-12-05T19:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 72.1,
-    "proj_away": 68.5,
-    "proj_margin": 3.6,
-    "proj_total": 140.6,
-    "home_win_prob": 0.628,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.079,
-    "home_em": 15.1,
-    "away_em": 2.9,
-    "home_t": 67.5,
-    "away_t": 70.9,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.98,
-     "b": 1.833
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.99,
-     "b": 1.87
-    }
-   ],
-   "model_prob": 0.704,
-   "model_edge": 5.9,
-   "model_edge_txt": "+5.9 pts \u00b7 GOOD",
-   "cheat_side": "away",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Villanova -9.5 -101 / Saint Joseph's +9.5 -115",
-   "fair_prob": 0.5155,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5155,
-    0.5164
-   ],
-   "devig_all": {
-    "multiplicative": 0.5155,
-    "additive": 0.5161,
-    "power": 0.5164
-   },
-   "ev_pct": -5.5,
-   "min_ev": 1.52,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -6.6,
-   "trusted_prob": 0.5215,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.87
-  },
-  {
-   "kind": "total",
-   "week": "2026-12-05",
-   "player": "Saint Joseph's @ Villanova",
-   "pkey": "401929280",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 146.5",
-   "line": 146.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/103763089942116",
-   "game_id": "401929280",
-   "kickoff": "2026-12-05T19:30:00-05:00",
-   "home": "Villanova",
-   "away": "Saint Joseph's",
-   "dec": 1.935,
-   "american": -107,
-   "game_model": {
-    "game_id": "401929280",
-    "home": "Villanova",
-    "away": "Saint Joseph's",
-    "kickoff": "2026-12-05T19:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 72.1,
-    "proj_away": 68.5,
-    "proj_margin": 3.6,
-    "proj_total": 140.6,
-    "home_win_prob": 0.628,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 0.079,
-    "home_em": 15.1,
-    "away_em": 2.9,
-    "home_t": 67.5,
-    "away_t": 70.9,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "draftkings",
-     "a": 1.885,
-     "b": 1.935
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.826,
-     "b": 1.98
-    }
-   ],
-   "model_prob": 0.653,
-   "model_edge": 5.9,
-   "model_edge_txt": "+5.9 pts",
-   "cheat_side": "under",
-   "pinnacle_line": "146.5 o-121/u-102",
-   "fair_prob": 0.4781,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.4781,
-    0.4798
-   ],
-   "devig_all": {
-    "multiplicative": 0.4798,
-    "additive": 0.4787,
-    "power": 0.4781
-   },
-   "ev_pct": -7.48,
-   "min_ev": 1.85,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -8.0,
-   "trusted_prob": 0.4859,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.25,
-   "pinn_dec": 1.98
-  },
-  {
    "kind": "ml",
    "week": "2026-12-05",
    "player": "Seattle U @ San Jos\u00e9 St",
@@ -2965,8 +2682,8 @@
    "kickoff": "2026-12-05T21:00:00-05:00",
    "home": "San Jos\u00e9 St",
    "away": "Seattle U",
-   "dec": 1.746,
-   "american": -134,
+   "dec": 1.725,
+   "american": -138,
    "game_model": {
     "game_id": "401911474",
     "home": "San Jos\u00e9 St",
@@ -2996,8 +2713,8 @@
     },
     {
      "book": "fanduel",
-     "a": 2.14,
-     "b": 1.746
+     "a": 2.16,
+     "b": 1.725
     },
     {
      "book": "pinnacle",
@@ -3006,8 +2723,8 @@
     }
    ],
    "model_prob": 0.608,
-   "model_edge": 5.73,
-   "model_edge_txt": "+5.7%",
+   "model_edge": 5.2,
+   "model_edge_txt": "+5.2%",
    "cheat_side": "away",
    "pinnacle_line": "San Jos\u00e9 St +124 / Seattle U -146",
    "fair_prob": 0.5707,
@@ -3022,99 +2739,17 @@
     "additive": 0.5735,
     "power": 0.5749
    },
-   "ev_pct": -0.36,
-   "min_ev": 1.25,
+   "ev_pct": -1.55,
+   "min_ev": 1.18,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -0.48,
-   "trusted_prob": 0.5711,
+   "kelly_pct": -2.14,
+   "trusted_prob": 0.5725,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.61,
+   "second_ev": -2.79,
    "pinn_dec": 1.685
-  },
-  {
-   "kind": "total",
-   "week": "2026-12-05",
-   "player": "CA Baptist @ UC Riverside",
-   "pkey": "401917383",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 144.5",
-   "line": 144.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/275193577900218",
-   "game_id": "401917383",
-   "kickoff": "2026-12-05T21:00:00-05:00",
-   "home": "UC Riverside",
-   "away": "CA Baptist",
-   "dec": 1.885,
-   "american": -113,
-   "game_model": {
-    "game_id": "401917383",
-    "home": "UC Riverside",
-    "away": "CA Baptist",
-    "kickoff": "2026-12-05T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 78.0,
-    "proj_away": 61.2,
-    "proj_margin": 16.8,
-    "proj_total": 139.3,
-    "home_win_prob": 0.937,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.808,
-    "home_em": -6.9,
-    "away_em": -11.1,
-    "home_t": 71.6,
-    "away_t": 64.8,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.935,
-     "b": 1.885
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.971,
-     "b": 1.833
-    }
-   ],
-   "model_prob": 0.636,
-   "model_edge": 5.2,
-   "model_edge_txt": "+5.2 pts",
-   "cheat_side": "under",
-   "pinnacle_line": "144.5 o-103/u-120",
-   "fair_prob": 0.5181,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5181,
-    0.5196
-   ],
-   "devig_all": {
-    "multiplicative": 0.5181,
-    "additive": 0.5191,
-    "power": 0.5196
-   },
-   "ev_pct": -2.33,
-   "min_ev": 1.69,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -2.63,
-   "trusted_prob": 0.5206,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.833
   },
   {
    "kind": "spread",
@@ -3464,5 +3099,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-05T19:25:43-05:00"
+ "odds_as_of": "2026-12-05T19:36:13-05:00"
 }
