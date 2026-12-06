@@ -1,11 +1,11 @@
 {
  "lanes": {
   "cbb:total": {
-   "bets": 100,
+   "bets": 101,
    "graded": 78,
    "days": 5,
-   "ev_vs_close": -0.73,
-   "t_stat": -1.43,
+   "ev_vs_close": -0.69,
+   "t_stat": -1.37,
    "roi_pct": 14.8,
    "profit_units": 3.11,
    "expected_units": 0.64,
@@ -18,11 +18,11 @@
    "status": "testing"
   },
   "cbb:spread": {
-   "bets": 162,
+   "bets": 167,
    "graded": 113,
    "days": 6,
-   "ev_vs_close": -0.16,
-   "t_stat": -0.41,
+   "ev_vs_close": -0.17,
+   "t_stat": -0.43,
    "roi_pct": -23.1,
    "profit_units": -7.55,
    "expected_units": 1.14,
@@ -35,11 +35,11 @@
    "status": "testing"
   },
   "cbb:ml": {
-   "bets": 29,
+   "bets": 30,
    "graded": 15,
    "days": 5,
-   "ev_vs_close": 0.37,
-   "t_stat": 0.44,
+   "ev_vs_close": 0.4,
+   "t_stat": 0.49,
    "roi_pct": 10.5,
    "profit_units": 0.42,
    "expected_units": 0.11,
@@ -53,7 +53,7 @@
   }
  },
  "combined": {
-  "picks": 94,
+  "picks": 98,
   "graded": 73,
   "wins": 34,
   "losses": 39,
@@ -61,12 +61,12 @@
   "units_risked": 22.5,
   "profit_units": -3.37,
   "roi_pct": -15.0,
-  "avg_clv_pct": -0.45,
-  "beat_close_pct": 54.3,
+  "avg_clv_pct": -0.46,
+  "beat_close_pct": 55.1,
   "expected_units": 0.75
  },
  "ev": {
-  "picks": 291,
+  "picks": 298,
   "graded": 206,
   "wins": 101,
   "losses": 105,
@@ -74,12 +74,12 @@
   "units_risked": 57.75,
   "profit_units": -4.02,
   "roi_pct": -7.0,
-  "avg_clv_pct": -0.3,
-  "beat_close_pct": 54.6,
+  "avg_clv_pct": -0.29,
+  "beat_close_pct": 55.0,
   "expected_units": 1.9
  },
  "cheat": {
-  "picks": 1851,
+  "picks": 1855,
   "graded": 1398,
   "wins": 629,
   "losses": 769,
@@ -87,8 +87,8 @@
   "units_risked": 1398.0,
   "profit_units": -201.73,
   "roi_pct": -14.4,
-  "avg_clv_pct": -4.0,
-  "beat_close_pct": 21.2,
+  "avg_clv_pct": -3.98,
+  "beat_close_pct": 21.4,
   "expected_units": -39.0
  },
  "recent": [
@@ -121,8 +121,8 @@
    "min_ev": 1.42,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5349,
-   "clv_pct": -3.72
+   "close_fair_prob": 0.5411,
+   "clv_pct": -2.6
   },
   {
    "mode": "cheat",
@@ -153,8 +153,8 @@
    "min_ev": 1.69,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5112,
-   "clv_pct": -3.64
+   "close_fair_prob": 0.5166,
+   "clv_pct": -2.62
   },
   {
    "mode": "cheat",
@@ -185,8 +185,8 @@
    "min_ev": 1.48,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5349,
-   "clv_pct": -2.65
+   "close_fair_prob": 0.5411,
+   "clv_pct": -1.52
   },
   {
    "mode": "cheat",
@@ -217,8 +217,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5112,
-   "clv_pct": -2.41
+   "close_fair_prob": 0.5166,
+   "clv_pct": -1.38
   },
   {
    "mode": "cheat",
@@ -403,6 +403,38 @@
    "clv_pct": -5.48
   },
   {
+   "mode": "ev",
+   "kind": "spread",
+   "first_seen": "2026-12-05T21:51:37-05:00",
+   "week": "2026-12-05",
+   "player": "Colorado St @ Colorado",
+   "title": "Colorado St +4.5",
+   "pkey": "401909765",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "away",
+   "line": -4.5,
+   "book": "fanduel",
+   "dec": 1.87,
+   "american": -115,
+   "units": 0.25,
+   "ev_pct": 2.39,
+   "fair_prob": 0.5475,
+   "kickoff": "2026-12-05T22:00:00-05:00",
+   "team": "Colorado St",
+   "opp": "Colorado",
+   "game_id": "401909765",
+   "home": "Colorado",
+   "away": "Colorado St",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.64,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5475,
+   "clv_pct": 2.38
+  },
+  {
    "mode": "cheat",
    "kind": "ml",
    "first_seen": "2026-12-05T08:11:58-05:00",
@@ -431,8 +463,8 @@
    "min_ev": 1.0,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.7354,
-   "clv_pct": -3.81
+   "close_fair_prob": 0.7348,
+   "clv_pct": -3.89
   },
   {
    "mode": "cheat",
@@ -493,8 +525,8 @@
    "min_ev": 1.12,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5938,
-   "clv_pct": 1.18
+   "close_fair_prob": 0.5736,
+   "clv_pct": -2.26
   },
   {
    "mode": "cheat",
@@ -525,8 +557,8 @@
    "min_ev": 1.82,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5044,
-   "clv_pct": -2.85
+   "close_fair_prob": 0.4956,
+   "clv_pct": -4.55
   },
   {
    "mode": "cheat",
@@ -589,8 +621,8 @@
    "min_ev": 1.69,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5181,
-   "clv_pct": -2.34
+   "close_fair_prob": 0.556,
+   "clv_pct": 4.81
   },
   {
    "mode": "cheat",
@@ -621,8 +653,8 @@
    "min_ev": 1.79,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.5304,
-   "clv_pct": 1.68
+   "close_fair_prob": 0.5076,
+   "clv_pct": -2.69
   },
   {
    "mode": "cheat",
@@ -653,8 +685,8 @@
    "min_ev": 1.0,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.7354,
-   "clv_pct": -3.44
+   "close_fair_prob": 0.7348,
+   "clv_pct": -3.52
   },
   {
    "mode": "cheat",
@@ -685,8 +717,8 @@
    "min_ev": 1.36,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5707,
-   "clv_pct": 1.64
+   "close_fair_prob": 0.576,
+   "clv_pct": 2.59
   },
   {
    "mode": "cheat",
@@ -717,8 +749,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5181,
-   "clv_pct": -1.09
+   "close_fair_prob": 0.556,
+   "clv_pct": 6.14
   },
   {
    "mode": "cheat",
@@ -779,8 +811,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5044,
-   "clv_pct": -3.71
+   "close_fair_prob": 0.4956,
+   "clv_pct": -5.39
   },
   {
    "mode": "cheat",
@@ -843,8 +875,8 @@
    "min_ev": 1.0,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5938,
-   "clv_pct": -1.01
+   "close_fair_prob": 0.5736,
+   "clv_pct": -4.38
   },
   {
    "mode": "cheat",
@@ -875,8 +907,8 @@
    "min_ev": 1.52,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5304,
-   "clv_pct": -2.78
+   "close_fair_prob": 0.5076,
+   "clv_pct": -6.96
   },
   {
    "mode": "combined",
@@ -907,8 +939,8 @@
    "min_ev": 1.82,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5044,
-   "clv_pct": -2.85
+   "close_fair_prob": 0.4956,
+   "clv_pct": -4.55
   },
   {
    "mode": "ev",
@@ -939,8 +971,8 @@
    "min_ev": 1.82,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5044,
-   "clv_pct": -2.85
+   "close_fair_prob": 0.4956,
+   "clv_pct": -4.55
   },
   {
    "mode": "cheat",
@@ -975,6 +1007,38 @@
    "clv_pct": -6.19
   },
   {
+   "mode": "ev",
+   "kind": "total",
+   "first_seen": "2026-12-05T20:39:00-05:00",
+   "week": "2026-12-05",
+   "player": "CA Baptist @ UC Riverside",
+   "title": "Over 139.5",
+   "pkey": "401917383",
+   "stat": "total",
+   "stat_label": "Total",
+   "side": "over",
+   "line": 139.5,
+   "book": "draftkings",
+   "dec": 1.909,
+   "american": -110,
+   "units": 0.25,
+   "ev_pct": 3.78,
+   "fair_prob": 0.5436,
+   "kickoff": "2026-12-05T21:00:00-05:00",
+   "team": null,
+   "opp": null,
+   "game_id": "401917383",
+   "home": "UC Riverside",
+   "away": "CA Baptist",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.76,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5181,
+   "clv_pct": -1.09
+  },
+  {
    "mode": "cheat",
    "kind": "ml",
    "first_seen": "2026-12-05T08:11:58-05:00",
@@ -1003,8 +1067,8 @@
    "min_ev": 1.0,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.6042,
-   "clv_pct": -0.61
+   "close_fair_prob": 0.6366,
+   "clv_pct": 4.72
   },
   {
    "mode": "cheat",
@@ -1035,8 +1099,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.7459,
-   "clv_pct": 1.44
+   "close_fair_prob": 0.7279,
+   "clv_pct": -1.01
   },
   {
    "mode": "cheat",
@@ -1067,8 +1131,8 @@
    "min_ev": 1.9,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.5022,
-   "clv_pct": -1.97
+   "close_fair_prob": 0.5436,
+   "clv_pct": 6.11
   },
   {
    "mode": "cheat",
@@ -1099,8 +1163,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.5112,
-   "clv_pct": -1.54
+   "close_fair_prob": 0.4696,
+   "clv_pct": -9.56
   },
   {
    "mode": "cheat",
@@ -1131,8 +1195,8 @@
    "min_ev": 1.74,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4958,
-   "clv_pct": -5.75
+   "close_fair_prob": 0.5288,
+   "clv_pct": 0.52
   },
   {
    "mode": "cheat",
@@ -1163,8 +1227,8 @@
    "min_ev": 1.57,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4911,
-   "clv_pct": -9.29
+   "close_fair_prob": 0.4837,
+   "clv_pct": -10.66
   },
   {
    "mode": "cheat",
@@ -1195,8 +1259,8 @@
    "min_ev": 1.0,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.6042,
-   "clv_pct": 0.72
+   "close_fair_prob": 0.6366,
+   "clv_pct": 6.12
   },
   {
    "mode": "cheat",
@@ -1227,8 +1291,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4958,
-   "clv_pct": -5.35
+   "close_fair_prob": 0.5288,
+   "clv_pct": 0.95
   },
   {
    "mode": "ev",
@@ -1259,8 +1323,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4888,
-   "clv_pct": -6.69
+   "close_fair_prob": 0.5304,
+   "clv_pct": 1.25
   },
   {
    "mode": "cheat",
@@ -1291,8 +1355,8 @@
    "min_ev": 1.0,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.7459,
-   "clv_pct": 1.74
+   "close_fair_prob": 0.7279,
+   "clv_pct": -0.71
   },
   {
    "mode": "cheat",
@@ -1323,8 +1387,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5587,
-   "clv_pct": 6.66
+   "close_fair_prob": 0.5199,
+   "clv_pct": -0.75
   },
   {
    "mode": "cheat",
@@ -1355,8 +1419,8 @@
    "min_ev": 1.74,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5587,
-   "clv_pct": 6.21
+   "close_fair_prob": 0.5199,
+   "clv_pct": -1.17
   },
   {
    "mode": "cheat",
@@ -1387,8 +1451,8 @@
    "min_ev": 1.9,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5112,
-   "clv_pct": -0.21
+   "close_fair_prob": 0.4696,
+   "clv_pct": -8.33
   },
   {
    "mode": "combined",
@@ -1419,8 +1483,8 @@
    "min_ev": 1.99,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4911,
-   "clv_pct": -2.76
+   "close_fair_prob": 0.4837,
+   "clv_pct": -4.23
   },
   {
    "mode": "ev",
@@ -1451,8 +1515,8 @@
    "min_ev": 1.99,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4911,
-   "clv_pct": -2.76
+   "close_fair_prob": 0.4837,
+   "clv_pct": -4.23
   },
   {
    "mode": "cheat",
@@ -1483,8 +1547,8 @@
    "min_ev": 1.99,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4911,
-   "clv_pct": -2.76
+   "close_fair_prob": 0.4837,
+   "clv_pct": -4.23
   },
   {
    "mode": "cheat",
@@ -1515,8 +1579,8 @@
    "min_ev": 1.52,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5245,
-   "clv_pct": -3.86
+   "close_fair_prob": 0.556,
+   "clv_pct": 1.91
   },
   {
    "mode": "ev",
@@ -1547,8 +1611,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.516,
-   "clv_pct": -1.5
+   "close_fair_prob": 0.5359,
+   "clv_pct": 2.3
   },
   {
    "mode": "cheat",
@@ -1579,8 +1643,328 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5022,
-   "clv_pct": -4.13
+   "close_fair_prob": 0.5436,
+   "clv_pct": 3.77
+  },
+  {
+   "mode": "combined",
+   "kind": "spread",
+   "first_seen": "2026-12-05T19:57:10-05:00",
+   "week": "2026-12-05",
+   "player": "Hampton @ Howard",
+   "title": "Howard -6.5",
+   "pkey": "401929290",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "home",
+   "line": -6.5,
+   "book": "fanduel",
+   "dec": 1.833,
+   "american": -120,
+   "units": 0.25,
+   "ev_pct": 2.41,
+   "fair_prob": 0.5587,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Howard",
+   "opp": "Hampton",
+   "game_id": "401929290",
+   "home": "Howard",
+   "away": "Hampton",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.52,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5199,
+   "clv_pct": -4.7
+  },
+  {
+   "mode": "combined",
+   "kind": "spread",
+   "first_seen": "2026-12-05T19:57:10-05:00",
+   "week": "2026-12-05",
+   "player": "Southern Miss @ Oregon St",
+   "title": "Southern Miss +18.5",
+   "pkey": "401929193",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "away",
+   "line": -18.5,
+   "book": "draftkings",
+   "dec": 1.893,
+   "american": -112,
+   "units": 0.25,
+   "ev_pct": 1.98,
+   "fair_prob": 0.5387,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Southern Miss",
+   "opp": "Oregon St",
+   "game_id": "401929193",
+   "home": "Oregon St",
+   "away": "Southern Miss",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.71,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5325,
+   "clv_pct": 0.8
+  },
+  {
+   "mode": "ev",
+   "kind": "spread",
+   "first_seen": "2026-12-05T19:57:10-05:00",
+   "week": "2026-12-05",
+   "player": "Hampton @ Howard",
+   "title": "Howard -6.5",
+   "pkey": "401929290",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "home",
+   "line": -6.5,
+   "book": "fanduel",
+   "dec": 1.833,
+   "american": -120,
+   "units": 0.25,
+   "ev_pct": 2.41,
+   "fair_prob": 0.5587,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Howard",
+   "opp": "Hampton",
+   "game_id": "401929290",
+   "home": "Howard",
+   "away": "Hampton",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.52,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5199,
+   "clv_pct": -4.7
+  },
+  {
+   "mode": "ev",
+   "kind": "spread",
+   "first_seen": "2026-12-05T19:57:10-05:00",
+   "week": "2026-12-05",
+   "player": "Southern Miss @ Oregon St",
+   "title": "Southern Miss +18.5",
+   "pkey": "401929193",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "away",
+   "line": -18.5,
+   "book": "draftkings",
+   "dec": 1.893,
+   "american": -112,
+   "units": 0.25,
+   "ev_pct": 1.98,
+   "fair_prob": 0.5387,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Southern Miss",
+   "opp": "Oregon St",
+   "game_id": "401929193",
+   "home": "Oregon St",
+   "away": "Southern Miss",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.71,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5325,
+   "clv_pct": 0.8
+  },
+  {
+   "mode": "cheat",
+   "kind": "spread",
+   "first_seen": "2026-12-05T19:57:10-05:00",
+   "week": "2026-12-05",
+   "player": "Southern Miss @ Oregon St",
+   "title": "Southern Miss +18.5",
+   "pkey": "401929193",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "away",
+   "line": -18.5,
+   "book": "draftkings",
+   "dec": 1.893,
+   "american": -112,
+   "units": 1.0,
+   "ev_pct": 1.98,
+   "fair_prob": 0.5387,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Southern Miss",
+   "opp": "Oregon St",
+   "game_id": "401929193",
+   "home": "Oregon St",
+   "away": "Southern Miss",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.71,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5325,
+   "clv_pct": 0.8
+  },
+  {
+   "mode": "combined",
+   "kind": "spread",
+   "first_seen": "2026-12-05T20:07:38-05:00",
+   "week": "2026-12-05",
+   "player": "Weber St @ Southern Utah",
+   "title": "Southern Utah -3.5",
+   "pkey": "401913425",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "home",
+   "line": -3.5,
+   "book": "fanduel",
+   "dec": 1.909,
+   "american": -110,
+   "units": 0.25,
+   "ev_pct": 3.78,
+   "fair_prob": 0.5436,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Southern Utah",
+   "opp": "Weber St",
+   "game_id": "401913425",
+   "home": "Southern Utah",
+   "away": "Weber St",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.76,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5436,
+   "clv_pct": 3.77
+  },
+  {
+   "mode": "combined",
+   "kind": "ml",
+   "first_seen": "2026-12-05T20:07:38-05:00",
+   "week": "2026-12-05",
+   "player": "Weber St @ Southern Utah",
+   "title": "Southern Utah Moneyline",
+   "pkey": "401913425",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "side": "home",
+   "line": null,
+   "book": "fanduel",
+   "dec": 1.617,
+   "american": -162,
+   "units": 0.25,
+   "ev_pct": 2.93,
+   "fair_prob": 0.6366,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Southern Utah",
+   "opp": "Weber St",
+   "game_id": "401913425",
+   "home": "Southern Utah",
+   "away": "Weber St",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.0,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.6366,
+   "clv_pct": 2.94
+  },
+  {
+   "mode": "ev",
+   "kind": "spread",
+   "first_seen": "2026-12-05T20:07:38-05:00",
+   "week": "2026-12-05",
+   "player": "Weber St @ Southern Utah",
+   "title": "Southern Utah -3.5",
+   "pkey": "401913425",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "home",
+   "line": -3.5,
+   "book": "fanduel",
+   "dec": 1.909,
+   "american": -110,
+   "units": 0.25,
+   "ev_pct": 3.78,
+   "fair_prob": 0.5436,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Southern Utah",
+   "opp": "Weber St",
+   "game_id": "401913425",
+   "home": "Southern Utah",
+   "away": "Weber St",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.76,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5436,
+   "clv_pct": 3.77
+  },
+  {
+   "mode": "ev",
+   "kind": "ml",
+   "first_seen": "2026-12-05T20:07:38-05:00",
+   "week": "2026-12-05",
+   "player": "Weber St @ Southern Utah",
+   "title": "Southern Utah Moneyline",
+   "pkey": "401913425",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "side": "home",
+   "line": null,
+   "book": "fanduel",
+   "dec": 1.617,
+   "american": -162,
+   "units": 0.25,
+   "ev_pct": 2.93,
+   "fair_prob": 0.6366,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Southern Utah",
+   "opp": "Weber St",
+   "game_id": "401913425",
+   "home": "Southern Utah",
+   "away": "Weber St",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.0,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.6366,
+   "clv_pct": 2.94
+  },
+  {
+   "mode": "cheat",
+   "kind": "spread",
+   "first_seen": "2026-12-05T20:18:03-05:00",
+   "week": "2026-12-05",
+   "player": "Weber St @ Southern Utah",
+   "title": "Southern Utah -4.5",
+   "pkey": "401913425",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "home",
+   "line": -4.5,
+   "book": "draftkings",
+   "dec": 1.926,
+   "american": -108,
+   "units": 1.0,
+   "ev_pct": -4.6,
+   "fair_prob": 0.4953,
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "team": "Southern Utah",
+   "opp": "Weber St",
+   "game_id": "401913425",
+   "home": "Southern Utah",
+   "away": "Weber St",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.82,
+   "fair_method": "power",
+   "result": null,
+   "close_fair_prob": 0.4956,
+   "clv_pct": -4.55
   },
   {
    "mode": "cheat",
@@ -1611,8 +1995,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.7972,
-   "clv_pct": -1.55
+   "close_fair_prob": 0.799,
+   "clv_pct": -1.32
   },
   {
    "mode": "cheat",
@@ -1643,8 +2027,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.8595,
-   "clv_pct": -1.76
+   "close_fair_prob": 0.8543,
+   "clv_pct": -2.35
   },
   {
    "mode": "cheat",
@@ -1675,8 +2059,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.5436,
-   "clv_pct": 2.9
+   "close_fair_prob": 0.5282,
+   "clv_pct": -0.01
   },
   {
    "mode": "cheat",
@@ -1707,8 +2091,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.5387,
-   "clv_pct": 3.27
+   "close_fair_prob": 0.5416,
+   "clv_pct": 3.82
   },
   {
    "mode": "cheat",
@@ -1739,8 +2123,8 @@
    "min_ev": 1.9,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5296,
-   "clv_pct": 3.38
+   "close_fair_prob": 0.5318,
+   "clv_pct": 3.81
   },
   {
    "mode": "cheat",
@@ -1803,8 +2187,8 @@
    "min_ev": 1.66,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4696,
-   "clv_pct": -11.86
+   "close_fair_prob": 0.4792,
+   "clv_pct": -10.05
   },
   {
    "mode": "cheat",
@@ -2027,8 +2411,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.5436,
-   "clv_pct": -0.36
+   "close_fair_prob": 0.5282,
+   "clv_pct": -3.18
   },
   {
    "mode": "cheat",
@@ -2059,8 +2443,8 @@
    "min_ev": 1.99,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.4273,
-   "clv_pct": -15.39
+   "close_fair_prob": 0.4358,
+   "clv_pct": -13.71
   },
   {
    "mode": "ev",
@@ -2123,8 +2507,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.8595,
-   "clv_pct": -3.05
+   "close_fair_prob": 0.8543,
+   "clv_pct": -3.63
   },
   {
    "mode": "cheat",
@@ -2155,8 +2539,8 @@
    "min_ev": 7.3,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.2136,
-   "clv_pct": -8.15
+   "close_fair_prob": 0.2173,
+   "clv_pct": -6.56
   },
   {
    "mode": "cheat",
@@ -2187,8 +2571,8 @@
    "min_ev": 1.74,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5199,
-   "clv_pct": -1.17
+   "close_fair_prob": 0.5282,
+   "clv_pct": 0.41
   },
   {
    "mode": "cheat",
@@ -2283,8 +2667,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.4889,
-   "clv_pct": -5.84
+   "close_fair_prob": 0.4935,
+   "clv_pct": -4.95
   },
   {
    "mode": "cheat",
@@ -2315,8 +2699,8 @@
    "min_ev": 1.76,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.4935,
-   "clv_pct": -5.79
+   "close_fair_prob": 0.4812,
+   "clv_pct": -8.14
   },
   {
    "mode": "ev",
@@ -2347,8 +2731,8 @@
    "min_ev": 1.71,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5304,
-   "clv_pct": 0.4
+   "close_fair_prob": 0.5208,
+   "clv_pct": -1.41
   },
   {
    "mode": "ev",
@@ -2411,8 +2795,8 @@
    "min_ev": 1.0,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.7864,
-   "clv_pct": -0.36
+   "close_fair_prob": 0.7827,
+   "clv_pct": -0.83
   },
   {
    "mode": "combined",
@@ -2443,8 +2827,8 @@
    "min_ev": 1.93,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4935,
-   "clv_pct": -3.18
+   "close_fair_prob": 0.4812,
+   "clv_pct": -5.59
   },
   {
    "mode": "ev",
@@ -2475,8 +2859,8 @@
    "min_ev": 1.93,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4935,
-   "clv_pct": -3.18
+   "close_fair_prob": 0.4812,
+   "clv_pct": -5.59
   },
   {
    "mode": "cheat",
@@ -2507,8 +2891,8 @@
    "min_ev": 1.93,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.4935,
-   "clv_pct": -3.18
+   "close_fair_prob": 0.4812,
+   "clv_pct": -5.59
   },
   {
    "mode": "cheat",
@@ -2539,8 +2923,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.7972,
-   "clv_pct": -3.14
+   "close_fair_prob": 0.799,
+   "clv_pct": -2.92
   },
   {
    "mode": "cheat",
@@ -2571,8 +2955,8 @@
    "min_ev": null,
    "fair_method": null,
    "result": null,
-   "close_fair_prob": 0.4889,
-   "clv_pct": -6.67
+   "close_fair_prob": 0.4935,
+   "clv_pct": -5.79
   },
   {
    "mode": "cheat",
@@ -2603,8 +2987,8 @@
    "min_ev": 7.2,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.2136,
-   "clv_pct": -10.29
+   "close_fair_prob": 0.2173,
+   "clv_pct": -8.73
   },
   {
    "mode": "cheat",
@@ -2635,8 +3019,8 @@
    "min_ev": 1.93,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.4696,
-   "clv_pct": -7.86
+   "close_fair_prob": 0.4792,
+   "clv_pct": -5.98
   },
   {
    "mode": "cheat",
@@ -2667,8 +3051,8 @@
    "min_ev": 7.9,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.1986,
-   "clv_pct": -2.69
+   "close_fair_prob": 0.2089,
+   "clv_pct": 2.36
   },
   {
    "mode": "cheat",
@@ -2699,8 +3083,8 @@
    "min_ev": 1.74,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5416,
-   "clv_pct": 2.96
+   "close_fair_prob": 0.5631,
+   "clv_pct": 7.05
   },
   {
    "mode": "cheat",
@@ -2731,8 +3115,8 @@
    "min_ev": 8.4,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.1986,
-   "clv_pct": 7.24
+   "close_fair_prob": 0.2089,
+   "clv_pct": 12.81
   },
   {
    "mode": "cheat",
@@ -2763,8 +3147,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5416,
-   "clv_pct": 3.39
+   "close_fair_prob": 0.5631,
+   "clv_pct": 7.5
   },
   {
    "mode": "cheat",
@@ -2795,8 +3179,8 @@
    "min_ev": 1.64,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.5021,
-   "clv_pct": -6.11
+   "close_fair_prob": 0.4798,
+   "clv_pct": -10.28
   },
   {
    "mode": "cheat",
@@ -2827,8 +3211,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5021,
-   "clv_pct": -4.15
+   "close_fair_prob": 0.4798,
+   "clv_pct": -8.41
   },
   {
    "mode": "cheat",
@@ -2859,8 +3243,8 @@
    "min_ev": 1.82,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.4913,
-   "clv_pct": -5.38
+   "close_fair_prob": 0.5155,
+   "clv_pct": -0.71
   },
   {
    "mode": "ev",
@@ -2891,8 +3275,8 @@
    "min_ev": 1.76,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.5523,
-   "clv_pct": 5.43
+   "close_fair_prob": 0.5316,
+   "clv_pct": 1.48
   },
   {
    "mode": "ev",
@@ -2923,8 +3307,8 @@
    "min_ev": 1.0,
    "fair_method": "multiplicative",
    "result": null,
-   "close_fair_prob": 0.8014,
-   "clv_pct": 1.54
+   "close_fair_prob": 0.7911,
+   "clv_pct": 0.23
   },
   {
    "mode": "cheat",
@@ -2955,8 +3339,72 @@
    "min_ev": 1.9,
    "fair_method": "power",
    "result": null,
-   "close_fair_prob": 0.4477,
-   "clv_pct": -12.61
+   "close_fair_prob": 0.4684,
+   "clv_pct": -8.57
+  },
+  {
+   "mode": "ev",
+   "kind": "spread",
+   "first_seen": "2026-12-05T18:54:10-05:00",
+   "week": "2026-12-05",
+   "player": "Saint Joseph's @ Villanova",
+   "title": "Villanova -8.5",
+   "pkey": "401929280",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "home",
+   "line": -8.5,
+   "book": "draftkings",
+   "dec": 1.87,
+   "american": -115,
+   "units": 0.25,
+   "ev_pct": 3.27,
+   "fair_prob": 0.5523,
+   "kickoff": "2026-12-05T19:30:00-05:00",
+   "team": "Villanova",
+   "opp": "Saint Joseph's",
+   "game_id": "401929280",
+   "home": "Villanova",
+   "away": "Saint Joseph's",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.64,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5316,
+   "clv_pct": -0.59
+  },
+  {
+   "mode": "cheat",
+   "kind": "spread",
+   "first_seen": "2026-12-05T19:04:45-05:00",
+   "week": "2026-12-05",
+   "player": "Saint Joseph's @ Villanova",
+   "title": "Saint Joseph's +9.5",
+   "pkey": "401929280",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "side": "away",
+   "line": -9.5,
+   "book": "fanduel",
+   "dec": 1.833,
+   "american": -120,
+   "units": 1.0,
+   "ev_pct": -4.9,
+   "fair_prob": 0.5188,
+   "kickoff": "2026-12-05T19:30:00-05:00",
+   "team": "Saint Joseph's",
+   "opp": "Villanova",
+   "game_id": "401929280",
+   "home": "Villanova",
+   "away": "Saint Joseph's",
+   "tier": "single",
+   "fair_source": "Pinnacle",
+   "min_ev": 1.52,
+   "fair_method": "multiplicative",
+   "result": null,
+   "close_fair_prob": 0.5155,
+   "clv_pct": -5.51
   },
   {
    "mode": "cheat",
@@ -4423,452 +4871,6 @@
    "result": null,
    "close_fair_prob": 0.4733,
    "clv_pct": -10.4
-  },
-  {
-   "mode": "ev",
-   "kind": "total",
-   "first_seen": "2026-12-05T11:06:20-05:00",
-   "week": "2026-12-05",
-   "player": "Bethune @ Marshall",
-   "title": "Over 152.5",
-   "pkey": "401920861",
-   "stat": "total",
-   "stat_label": "Total",
-   "side": "over",
-   "line": 152.5,
-   "book": "fanduel",
-   "dec": 1.909,
-   "american": -110,
-   "units": 0.25,
-   "ev_pct": 4.53,
-   "fair_prob": 0.5476,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": null,
-   "opp": null,
-   "game_id": "401920861",
-   "home": "Marshall",
-   "away": "Bethune",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.76,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.4915,
-   "clv_pct": -6.17
-  },
-  {
-   "mode": "cheat",
-   "kind": "total",
-   "first_seen": "2026-12-05T12:11:54-05:00",
-   "week": "2026-12-05",
-   "player": "Kansas City @ Duquesne",
-   "title": "Over 139.5",
-   "pkey": "401921011",
-   "stat": "total",
-   "stat_label": "Total",
-   "side": "over",
-   "line": 139.5,
-   "book": "draftkings",
-   "dec": 1.901,
-   "american": -111,
-   "units": 1.0,
-   "ev_pct": -4.55,
-   "fair_prob": 0.5021,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": null,
-   "opp": null,
-   "game_id": "401921011",
-   "home": "Duquesne",
-   "away": "Kansas City",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.74,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5205,
-   "clv_pct": -1.05
-  },
-  {
-   "mode": "cheat",
-   "kind": "ml",
-   "first_seen": "2026-12-05T14:54:03-05:00",
-   "week": "2026-12-05",
-   "player": "Charleston So @ SC State",
-   "title": "Charleston So Moneyline",
-   "pkey": "401911383",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "side": "away",
-   "line": null,
-   "book": "fanduel",
-   "dec": 1.833,
-   "american": -120,
-   "units": 1.0,
-   "ev_pct": null,
-   "fair_prob": null,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "Charleston So",
-   "opp": "SC State",
-   "game_id": "401911383",
-   "home": "SC State",
-   "away": "Charleston So",
-   "tier": null,
-   "fair_source": null,
-   "min_ev": null,
-   "fair_method": null,
-   "result": null,
-   "close_fair_prob": 0.5297,
-   "clv_pct": -2.91
-  },
-  {
-   "mode": "cheat",
-   "kind": "total",
-   "first_seen": "2026-12-05T14:54:03-05:00",
-   "week": "2026-12-05",
-   "player": "UMass Lowell @ Boston College",
-   "title": "Under 136.5",
-   "pkey": "401909557",
-   "stat": "total",
-   "stat_label": "Total",
-   "side": "under",
-   "line": 136.5,
-   "book": "fanduel",
-   "dec": 1.909,
-   "american": -110,
-   "units": 1.0,
-   "ev_pct": -4.15,
-   "fair_prob": 0.5021,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": null,
-   "opp": null,
-   "game_id": "401909557",
-   "home": "Boston College",
-   "away": "UMass Lowell",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.76,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5127,
-   "clv_pct": -2.13
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-12-05T14:54:03-05:00",
-   "week": "2026-12-05",
-   "player": "Charleston So @ SC State",
-   "title": "Charleston So -1.5",
-   "pkey": "401911383",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "away",
-   "line": 1.5,
-   "book": "fanduel",
-   "dec": 1.926,
-   "american": -108,
-   "units": 1.0,
-   "ev_pct": null,
-   "fair_prob": null,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "Charleston So",
-   "opp": "SC State",
-   "game_id": "401911383",
-   "home": "SC State",
-   "away": "Charleston So",
-   "tier": null,
-   "fair_source": null,
-   "min_ev": null,
-   "fair_method": null,
-   "result": null,
-   "close_fair_prob": 0.5,
-   "clv_pct": -3.7
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-12-05T16:06:48-05:00",
-   "week": "2026-12-05",
-   "player": "UMass Lowell @ Boston College",
-   "title": "UMass Lowell +16.5",
-   "pkey": "401909557",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "away",
-   "line": -16.5,
-   "book": "fanduel",
-   "dec": 1.909,
-   "american": -110,
-   "units": 1.0,
-   "ev_pct": -6.36,
-   "fair_prob": 0.4905,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "UMass Lowell",
-   "opp": "Boston College",
-   "game_id": "401909557",
-   "home": "Boston College",
-   "away": "UMass Lowell",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.76,
-   "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.5396,
-   "clv_pct": 3.01
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-12-05T16:37:58-05:00",
-   "week": "2026-12-05",
-   "player": "UMass Lowell @ Boston College",
-   "title": "UMass Lowell +16.5",
-   "pkey": "401909557",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "away",
-   "line": -16.5,
-   "book": "draftkings",
-   "dec": 1.943,
-   "american": -106,
-   "units": 1.0,
-   "ev_pct": -4.69,
-   "fair_prob": 0.4905,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "UMass Lowell",
-   "opp": "Boston College",
-   "game_id": "401909557",
-   "home": "Boston College",
-   "away": "UMass Lowell",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.87,
-   "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.5396,
-   "clv_pct": 4.84
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-12-05T17:09:13-05:00",
-   "week": "2026-12-05",
-   "player": "Kansas City @ Duquesne",
-   "title": "Kansas City +9.5",
-   "pkey": "401921011",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "away",
-   "line": -9.5,
-   "book": "draftkings",
-   "dec": 1.943,
-   "american": -106,
-   "units": 1.0,
-   "ev_pct": -9.57,
-   "fair_prob": 0.4654,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "Kansas City",
-   "opp": "Duquesne",
-   "game_id": "401921011",
-   "home": "Duquesne",
-   "away": "Kansas City",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.87,
-   "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.4625,
-   "clv_pct": -10.14
-  },
-  {
-   "mode": "cheat",
-   "kind": "total",
-   "first_seen": "2026-12-05T17:30:00-05:00",
-   "week": "2026-12-05",
-   "player": "Army @ UAlbany",
-   "title": "Under 141.5",
-   "pkey": "401912234",
-   "stat": "total",
-   "stat_label": "Total",
-   "side": "under",
-   "line": 141.5,
-   "book": "fanduel",
-   "dec": 1.909,
-   "american": -110,
-   "units": 1.0,
-   "ev_pct": -6.07,
-   "fair_prob": 0.492,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": null,
-   "opp": null,
-   "game_id": "401912234",
-   "home": "UAlbany",
-   "away": "Army",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.76,
-   "fair_method": "power",
-   "result": null,
-   "close_fair_prob": 0.4733,
-   "clv_pct": -9.65
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-12-05T18:01:07-05:00",
-   "week": "2026-12-05",
-   "player": "S Dakota St @ Abilene Chrstn",
-   "title": "Abilene Chrstn -1.5",
-   "pkey": "401917970",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "home",
-   "line": -1.5,
-   "book": "draftkings",
-   "dec": 1.877,
-   "american": -114,
-   "units": 1.0,
-   "ev_pct": -5.32,
-   "fair_prob": 0.5044,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "Abilene Chrstn",
-   "opp": "S Dakota St",
-   "game_id": "401917970",
-   "home": "Abilene Chrstn",
-   "away": "S Dakota St",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.66,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5044,
-   "clv_pct": -5.32
-  },
-  {
-   "mode": "cheat",
-   "kind": "total",
-   "first_seen": "2026-12-05T18:11:31-05:00",
-   "week": "2026-12-05",
-   "player": "Army @ UAlbany",
-   "title": "Under 142.5",
-   "pkey": "401912234",
-   "stat": "total",
-   "stat_label": "Total",
-   "side": "under",
-   "line": 142.5,
-   "book": "draftkings",
-   "dec": 1.917,
-   "american": -109,
-   "units": 1.0,
-   "ev_pct": 0.13,
-   "fair_prob": 0.5223,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": null,
-   "opp": null,
-   "game_id": "401912234",
-   "home": "UAlbany",
-   "away": "Army",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.79,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5,
-   "clv_pct": -4.15
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-12-05T18:11:31-05:00",
-   "week": "2026-12-05",
-   "player": "Long Beach St @ Fullerton",
-   "title": "Fullerton -7.5",
-   "pkey": "401917381",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "home",
-   "line": -7.5,
-   "book": "draftkings",
-   "dec": 1.855,
-   "american": -117,
-   "units": 1.0,
-   "ev_pct": null,
-   "fair_prob": null,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "Fullerton",
-   "opp": "Long Beach St",
-   "game_id": "401917381",
-   "home": "Fullerton",
-   "away": "Long Beach St",
-   "tier": null,
-   "fair_source": null,
-   "min_ev": null,
-   "fair_method": null,
-   "result": null
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-12-05T18:32:17-05:00",
-   "week": "2026-12-05",
-   "player": "N'Western St @ Lamar",
-   "title": "Lamar -12.5",
-   "pkey": "401925015",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "home",
-   "line": -12.5,
-   "book": "draftkings",
-   "dec": 1.901,
-   "american": -111,
-   "units": 1.0,
-   "ev_pct": -4.11,
-   "fair_prob": 0.5044,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "Lamar",
-   "opp": "N'Western St",
-   "game_id": "401925015",
-   "home": "Lamar",
-   "away": "N'Western St",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.74,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.5044,
-   "clv_pct": -4.11
-  },
-  {
-   "mode": "cheat",
-   "kind": "spread",
-   "first_seen": "2026-12-05T18:42:44-05:00",
-   "week": "2026-12-05",
-   "player": "Kansas City @ Duquesne",
-   "title": "Kansas City +10.5",
-   "pkey": "401921011",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "side": "away",
-   "line": -10.5,
-   "book": "fanduel",
-   "dec": 1.909,
-   "american": -110,
-   "units": 1.0,
-   "ev_pct": -2.26,
-   "fair_prob": 0.512,
-   "kickoff": "2026-12-05T19:00:00-05:00",
-   "team": "Kansas City",
-   "opp": "Duquesne",
-   "game_id": "401921011",
-   "home": "Duquesne",
-   "away": "Kansas City",
-   "tier": "single",
-   "fair_source": "Pinnacle",
-   "min_ev": 1.76,
-   "fair_method": "multiplicative",
-   "result": null,
-   "close_fair_prob": 0.512,
-   "clv_pct": -2.26
   }
  ]
 }
