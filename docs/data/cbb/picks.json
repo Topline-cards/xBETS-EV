@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-05T21:41:15-05:00",
+ "generated_at": "2026-12-05T21:51:37-05:00",
  "season": 2027,
  "week": "2026-12-05",
  "day": "2026-12-05",
@@ -8,10 +8,11 @@
  "status": {
   "odds_checked": true,
   "book_game_lines": 18,
-  "book_unmatched": 37,
+  "book_unmatched": 39,
   "book_unmatched_games": [
    "American @ UCF",
    "Arkansas-Pine Bluff @ Texas A&M",
+   "Brown @ Central Connecticut",
    "Brown @ Central Connecticut State",
    "Butler @ North Carolina",
    "Davidson @ Charleston",
@@ -26,14 +27,13 @@
    "Marist @ Iona",
    "Maryland @ Ohio State",
    "Mississippi Valley @ North Texas",
+   "Mississippi Valley State @ North Texas",
    "Mount Saint Marys @ Canisius",
-   "Mt. St. Mary's @ Canisius",
-   "Murray State @ Georgia Tech",
-   "NC State @ Tennessee"
+   "Mt. St. Mary's @ Canisius"
   ],
   "pinnacle_game_lines": 38,
   "pinnacle_unmatched": 1,
-  "pinnacle_as_of": "2026-12-05T21:30:53-05:00"
+  "pinnacle_as_of": "2026-12-05T21:51:37-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -639,7 +639,113 @@
   }
  ],
  "combined": [],
- "ev": [],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-05",
+   "player": "Colorado St @ Colorado",
+   "pkey": "401909765",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Colorado St +4.5",
+   "line": -4.5,
+   "side": "away",
+   "team": "Colorado St",
+   "opp": "Colorado",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/20167118443752",
+   "game_id": "401909765",
+   "kickoff": "2026-12-05T22:00:00-05:00",
+   "home": "Colorado",
+   "away": "Colorado St",
+   "dec": 1.87,
+   "american": -115,
+   "game_model": {
+    "game_id": "401909765",
+    "home": "Colorado",
+    "away": "Colorado St",
+    "kickoff": "2026-12-05T22:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.5,
+    "proj_away": 72.9,
+    "proj_margin": 4.5,
+    "proj_total": 150.4,
+    "home_win_prob": 0.66,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 0.202,
+    "home_em": 8.9,
+    "away_em": 8.4,
+    "home_t": 69.2,
+    "away_t": 68.5,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.952,
+     "b": 1.87
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.12,
+     "b": 1.752
+    }
+   ],
+   "model_prob": 0.5,
+   "model_edge": -0.0,
+   "model_edge_txt": "-0.0 pts",
+   "cheat_side": null,
+   "cbb_tier": null,
+   "pinnacle_line": "Colorado -4.5 112 / Colorado St +4.5 -133",
+   "fair_prob": 0.5475,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5475,
+    0.5506
+   ],
+   "devig_all": {
+    "multiplicative": 0.5475,
+    "additive": 0.5495,
+    "power": 0.5506
+   },
+   "ev_pct": 2.39,
+   "min_ev": 1.64,
+   "units": 0.25,
+   "base_units": 0.5485893416927903,
+   "kelly_pct": 2.74,
+   "trusted_prob": 0.545,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.752,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 113,
+    "days": 6,
+    "ev_vs_close": -0.19,
+    "roi_pct": -23.1
+   },
+   "sizing": {
+    "base": 0.55,
+    "conf": 0.38,
+    "conf_why": [
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.21
+   },
+   "exp_profit_units": 0.006
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -812,38 +918,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.8,
-     "b": 2.07
+     "a": 1.775,
+     "b": 2.1
     }
    ],
    "model_prob": 0.611,
    "model_edge": 7.06,
    "model_edge_txt": "+7.1%",
    "cheat_side": "home",
-   "pinnacle_line": "UCLA -125 / Gonzaga +107",
-   "fair_prob": 0.5349,
+   "pinnacle_line": "UCLA -129 / Gonzaga +110",
+   "fair_prob": 0.5419,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5349,
-    0.5369
+    0.5419,
+    0.5444
    ],
    "devig_all": {
-    "multiplicative": 0.5349,
-    "additive": 0.5362,
-    "power": 0.5369
+    "multiplicative": 0.5419,
+    "additive": 0.5436,
+    "power": 0.5444
    },
-   "ev_pct": -5.38,
+   "ev_pct": -4.13,
    "min_ev": 1.32,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.99,
-   "trusted_prob": 0.541,
+   "kelly_pct": -5.37,
+   "trusted_prob": 0.5466,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.98,
-   "pinn_dec": 1.8
+   "pinn_dec": 1.775
   },
   {
    "kind": "ml",
@@ -894,8 +1000,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.568,
-     "b": 2.46
+     "a": 1.549,
+     "b": 2.5
     },
     {
      "book": "pinnacle",
@@ -929,7 +1035,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.16,
+   "second_ev": -1.09,
    "pinn_dec": 1.633
   },
   {
@@ -986,8 +1092,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.885,
-     "b": 1.971
+     "a": 1.862,
+     "b": 2.0
     }
    ],
    "model_prob": 0.558,
@@ -995,36 +1101,36 @@
    "model_edge_txt": "+1.6 pts \u00b7 LEAN",
    "cheat_side": "home",
    "cbb_tier": "LEAN",
-   "pinnacle_line": "UCLA -1.5 -113 / Gonzaga +1.5 -103",
-   "fair_prob": 0.5112,
+   "pinnacle_line": "UCLA -1.5 -116 / Gonzaga +1.5 100",
+   "fair_prob": 0.5179,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5112,
-    0.5118
+    0.5179,
+    0.5189
    ],
    "devig_all": {
-    "multiplicative": 0.5112,
-    "additive": 0.5116,
-    "power": 0.5118
+    "multiplicative": 0.5179,
+    "additive": 0.5185,
+    "power": 0.5189
    },
-   "ev_pct": -2.42,
+   "ev_pct": -1.14,
    "min_ev": 1.76,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.66,
-   "trusted_prob": 0.5137,
+   "kelly_pct": -1.25,
+   "trusted_prob": 0.5191,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.3,
-   "pinn_dec": 1.885
+   "pinn_dec": 1.862
   }
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
+  "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-05T21:41:15-05:00"
+ "odds_as_of": "2026-12-05T21:51:37-05:00"
 }
