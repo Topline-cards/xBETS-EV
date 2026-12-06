@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-05T19:46:41-05:00",
+ "generated_at": "2026-12-05T19:57:10-05:00",
  "season": 2027,
  "week": "2026-12-05",
  "day": "2026-12-05",
  "next_kickoff": "2026-12-05T20:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 101,
+  "book_game_lines": 102,
   "book_unmatched": 37,
   "book_unmatched_games": [
    "American @ UCF",
@@ -1002,8 +1002,434 @@
    "league_avg": 107.4
   }
  ],
- "combined": [],
- "ev": [],
+ "combined": [
+  {
+   "kind": "spread",
+   "week": "2026-12-05",
+   "player": "Hampton @ Howard",
+   "pkey": "401929290",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Howard -6.5",
+   "line": -6.5,
+   "side": "home",
+   "team": "Howard",
+   "opp": "Hampton",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/160502078998270",
+   "game_id": "401929290",
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "home": "Howard",
+   "away": "Hampton",
+   "dec": 1.833,
+   "american": -120,
+   "game_model": {
+    "game_id": "401929290",
+    "home": "Howard",
+    "away": "Hampton",
+    "kickoff": "2026-12-05T20:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 75.6,
+    "proj_away": 61.3,
+    "proj_margin": 14.3,
+    "proj_total": 136.9,
+    "home_win_prob": 0.904,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.878,
+    "home_em": -0.4,
+    "away_em": -12.4,
+    "home_t": 69.4,
+    "away_t": 65.2,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.833,
+     "b": 1.98
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.714,
+     "b": 2.17
+    }
+   ],
+   "model_prob": 0.761,
+   "model_edge": 7.8,
+   "model_edge_txt": "+7.8 pts \u00b7 STRONG",
+   "cheat_side": "home",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Howard -6.5 -140 / Hampton +6.5 117",
+   "fair_prob": 0.5587,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5587,
+    0.5626
+   ],
+   "devig_all": {
+    "multiplicative": 0.5587,
+    "additive": 0.5613,
+    "power": 0.5626
+   },
+   "ev_pct": 2.41,
+   "min_ev": 1.52,
+   "units": 0.25,
+   "base_units": 0.5786660699295132,
+   "kelly_pct": 2.89,
+   "trusted_prob": 0.5561,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.714,
+   "sizing": {
+    "base": 0.58,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.27
+   },
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 113,
+    "days": 6,
+    "ev_vs_close": -0.23,
+    "roi_pct": -23.1
+   },
+   "exp_profit_units": 0.006
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-05",
+   "player": "Southern Miss @ Oregon St",
+   "pkey": "401929193",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Southern Miss +18.5",
+   "line": -18.5,
+   "side": "away",
+   "team": "Southern Miss",
+   "opp": "Oregon St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/182200480874703",
+   "game_id": "401929193",
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "home": "Oregon St",
+   "away": "Southern Miss",
+   "dec": 1.893,
+   "american": -112,
+   "game_model": {
+    "game_id": "401929193",
+    "home": "Oregon St",
+    "away": "Southern Miss",
+    "kickoff": "2026-12-05T20:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 90.4,
+    "proj_away": 74.9,
+    "proj_margin": 15.4,
+    "proj_total": 165.3,
+    "home_win_prob": 0.92,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.63,
+    "home_em": 11.2,
+    "away_em": -8.2,
+    "home_t": 70.1,
+    "away_t": 72.3,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.08,
+     "b": 1.781
+    }
+   ],
+   "model_prob": 0.611,
+   "model_edge": 3.1,
+   "model_edge_txt": "+3.1 pts \u00b7 GOOD",
+   "cheat_side": "away",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Oregon St -18.5 108 / Southern Miss +18.5 -128",
+   "fair_prob": 0.5387,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5387,
+    0.5412
+   ],
+   "devig_all": {
+    "multiplicative": 0.5387,
+    "additive": 0.5404,
+    "power": 0.5412
+   },
+   "ev_pct": 1.98,
+   "min_ev": 1.71,
+   "units": 0.25,
+   "base_units": 0.4434038028662868,
+   "kelly_pct": 2.22,
+   "trusted_prob": 0.5366,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.781,
+   "sizing": {
+    "base": 0.44,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.21
+   },
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 113,
+    "days": 6,
+    "ev_vs_close": -0.23,
+    "roi_pct": -23.1
+   },
+   "exp_profit_units": 0.005
+  }
+ ],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-05",
+   "player": "Hampton @ Howard",
+   "pkey": "401929290",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Howard -6.5",
+   "line": -6.5,
+   "side": "home",
+   "team": "Howard",
+   "opp": "Hampton",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/160502078998270",
+   "game_id": "401929290",
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "home": "Howard",
+   "away": "Hampton",
+   "dec": 1.833,
+   "american": -120,
+   "game_model": {
+    "game_id": "401929290",
+    "home": "Howard",
+    "away": "Hampton",
+    "kickoff": "2026-12-05T20:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 75.6,
+    "proj_away": 61.3,
+    "proj_margin": 14.3,
+    "proj_total": 136.9,
+    "home_win_prob": 0.904,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.878,
+    "home_em": -0.4,
+    "away_em": -12.4,
+    "home_t": 69.4,
+    "away_t": 65.2,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.833,
+     "b": 1.98
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.714,
+     "b": 2.17
+    }
+   ],
+   "model_prob": 0.761,
+   "model_edge": 7.8,
+   "model_edge_txt": "+7.8 pts \u00b7 STRONG",
+   "cheat_side": "home",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Howard -6.5 -140 / Hampton +6.5 117",
+   "fair_prob": 0.5587,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5587,
+    0.5626
+   ],
+   "devig_all": {
+    "multiplicative": 0.5587,
+    "additive": 0.5613,
+    "power": 0.5626
+   },
+   "ev_pct": 2.41,
+   "min_ev": 1.52,
+   "units": 0.25,
+   "base_units": 0.5786660699295132,
+   "kelly_pct": 2.89,
+   "trusted_prob": 0.5561,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.714,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 113,
+    "days": 6,
+    "ev_vs_close": -0.23,
+    "roi_pct": -23.1
+   },
+   "sizing": {
+    "base": 0.58,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.27
+   },
+   "exp_profit_units": 0.006
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-05",
+   "player": "Southern Miss @ Oregon St",
+   "pkey": "401929193",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Southern Miss +18.5",
+   "line": -18.5,
+   "side": "away",
+   "team": "Southern Miss",
+   "opp": "Oregon St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/182200480874703",
+   "game_id": "401929193",
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "home": "Oregon St",
+   "away": "Southern Miss",
+   "dec": 1.893,
+   "american": -112,
+   "game_model": {
+    "game_id": "401929193",
+    "home": "Oregon St",
+    "away": "Southern Miss",
+    "kickoff": "2026-12-05T20:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 90.4,
+    "proj_away": 74.9,
+    "proj_margin": 15.4,
+    "proj_total": 165.3,
+    "home_win_prob": 0.92,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.63,
+    "home_em": 11.2,
+    "away_em": -8.2,
+    "home_t": 70.1,
+    "away_t": 72.3,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.08,
+     "b": 1.781
+    }
+   ],
+   "model_prob": 0.611,
+   "model_edge": 3.1,
+   "model_edge_txt": "+3.1 pts \u00b7 GOOD",
+   "cheat_side": "away",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Oregon St -18.5 108 / Southern Miss +18.5 -128",
+   "fair_prob": 0.5387,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5387,
+    0.5412
+   ],
+   "devig_all": {
+    "multiplicative": 0.5387,
+    "additive": 0.5404,
+    "power": 0.5412
+   },
+   "ev_pct": 1.98,
+   "min_ev": 1.71,
+   "units": 0.25,
+   "base_units": 0.4434038028662868,
+   "kelly_pct": 2.22,
+   "trusted_prob": 0.5366,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.781,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 113,
+    "days": 6,
+    "ev_vs_close": -0.23,
+    "roi_pct": -23.1
+   },
+   "sizing": {
+    "base": 0.44,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.21
+   },
+   "exp_profit_units": 0.005
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -1255,8 +1681,8 @@
    "kickoff": "2026-12-05T20:30:00-05:00",
    "home": "Howard",
    "away": "Hampton",
-   "dec": 1.313,
-   "american": -319,
+   "dec": 1.339,
+   "american": -295,
    "game_model": {
     "game_id": "401929290",
     "home": "Howard",
@@ -1286,8 +1712,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.313,
-     "b": 3.55
+     "a": 1.339,
+     "b": 3.4
     },
     {
      "book": "pinnacle",
@@ -1296,8 +1722,8 @@
     }
    ],
    "model_prob": 0.904,
-   "model_edge": 17.4,
-   "model_edge_txt": "+17.4%",
+   "model_edge": 18.65,
+   "model_edge_txt": "+18.7%",
    "cheat_side": "home",
    "pinnacle_line": "Howard -344 / Hampton +279",
    "fair_prob": 0.7459,
@@ -1312,16 +1738,16 @@
     "additive": 0.7554,
     "power": 0.7604
    },
-   "ev_pct": -2.06,
+   "ev_pct": -0.12,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.59,
-   "trusted_prob": 0.7491,
+   "kelly_pct": -0.36,
+   "trusted_prob": 0.7461,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.72,
+   "second_ev": -0.79,
    "pinn_dec": 1.291
   },
   {
@@ -1394,14 +1820,14 @@
    "side": "home",
    "team": "Pepperdine",
    "opp": "FGCU",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/115599509245189",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/16726146930990",
    "game_id": "401917559",
    "kickoff": "2026-12-05T20:00:00-05:00",
    "home": "Pepperdine",
    "away": "FGCU",
-   "dec": 1.215,
-   "american": -465,
+   "dec": 1.22,
+   "american": -455,
    "game_model": {
     "game_id": "401917559",
     "home": "Pepperdine",
@@ -1426,8 +1852,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.206,
-     "b": 4.7
+     "a": 1.22,
+     "b": 4.5
     },
     {
      "book": "fanduel",
@@ -1441,8 +1867,8 @@
     }
    ],
    "model_prob": 0.934,
-   "model_edge": 14.29,
-   "model_edge_txt": "+14.3%",
+   "model_edge": 14.73,
+   "model_edge_txt": "+14.7%",
    "cheat_side": "home",
    "pinnacle_line": "Pepperdine -488 / FGCU +379",
    "fair_prob": 0.799,
@@ -1457,16 +1883,16 @@
     "additive": 0.8106,
     "power": 0.817
    },
-   "ev_pct": -2.92,
+   "ev_pct": -2.52,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -13.59,
-   "trusted_prob": 0.8038,
+   "kelly_pct": -11.46,
+   "trusted_prob": 0.8031,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.31,
+   "second_ev": -3.49,
    "pinn_dec": 1.205
   },
   {
@@ -1513,8 +1939,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.645,
-     "b": 2.3
+     "a": 1.617,
+     "b": 2.36
     },
     {
      "book": "fanduel",
@@ -1553,95 +1979,8 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.81,
+   "second_ev": -1.08,
    "pinn_dec": 1.621
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-05",
-   "player": "East Texas A&M @ SF Austin",
-   "pkey": "401920985",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "SF Austin Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "SF Austin",
-   "opp": "East Texas A&M",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/264485207761930",
-   "game_id": "401920985",
-   "kickoff": "2026-12-05T20:00:00-05:00",
-   "home": "SF Austin",
-   "away": "East Texas A&M",
-   "dec": 1.125,
-   "american": -800,
-   "game_model": {
-    "game_id": "401920985",
-    "home": "SF Austin",
-    "away": "East Texas A&M",
-    "kickoff": "2026-12-05T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 82.4,
-    "proj_away": 60.7,
-    "proj_margin": 21.6,
-    "proj_total": 143.1,
-    "home_win_prob": 0.975,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 2.441,
-    "home_em": 2.7,
-    "away_em": -11.7,
-    "home_t": 67.8,
-    "away_t": 67.6,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.125,
-     "b": 6.5
-    },
-    {
-     "book": "fanduel",
-     "a": 1.114,
-     "b": 6.9
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.127,
-     "b": 6.61
-    }
-   ],
-   "model_prob": 0.975,
-   "model_edge": 12.25,
-   "model_edge_txt": "+12.3%",
-   "cheat_side": "home",
-   "pinnacle_line": "SF Austin -787 / East Texas A&M +561",
-   "fair_prob": 0.8543,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.8543,
-    0.8761
-   ],
-   "devig_all": {
-    "multiplicative": 0.8543,
-    "additive": 0.868,
-    "power": 0.8761
-   },
-   "ev_pct": -3.89,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -31.1,
-   "trusted_prob": 0.8612,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.14,
-   "pinn_dec": 1.127
   },
   {
    "kind": "spread",
@@ -1730,6 +2069,93 @@
    "tier": "single",
    "second_ev": -4.15,
    "pinn_dec": 1.909
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-05",
+   "player": "East Texas A&M @ SF Austin",
+   "pkey": "401920985",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "SF Austin Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "SF Austin",
+   "opp": "East Texas A&M",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/264485207761930",
+   "game_id": "401920985",
+   "kickoff": "2026-12-05T20:00:00-05:00",
+   "home": "SF Austin",
+   "away": "East Texas A&M",
+   "dec": 1.118,
+   "american": -847,
+   "game_model": {
+    "game_id": "401920985",
+    "home": "SF Austin",
+    "away": "East Texas A&M",
+    "kickoff": "2026-12-05T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 82.4,
+    "proj_away": 60.7,
+    "proj_margin": 21.6,
+    "proj_total": 143.1,
+    "home_win_prob": 0.975,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 2.441,
+    "home_em": 2.7,
+    "away_em": -11.7,
+    "home_t": 67.8,
+    "away_t": 67.6,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.118,
+     "b": 6.75
+    },
+    {
+     "book": "fanduel",
+     "a": 1.114,
+     "b": 6.9
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.127,
+     "b": 6.61
+    }
+   ],
+   "model_prob": 0.975,
+   "model_edge": 11.71,
+   "model_edge_txt": "+11.7%",
+   "cheat_side": "home",
+   "pinnacle_line": "SF Austin -787 / East Texas A&M +561",
+   "fair_prob": 0.8543,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.8543,
+    0.8761
+   ],
+   "devig_all": {
+    "multiplicative": 0.8543,
+    "additive": 0.868,
+    "power": 0.8761
+   },
+   "ev_pct": -4.49,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -38.01,
+   "trusted_prob": 0.8624,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.74,
+   "pinn_dec": 1.127
   },
   {
    "kind": "spread",
@@ -2054,6 +2480,89 @@
    "pinn_dec": 4.43
   },
   {
+   "kind": "spread",
+   "week": "2026-12-05",
+   "player": "Hampton @ Howard",
+   "pkey": "401929290",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Howard -6.5",
+   "line": -6.5,
+   "side": "home",
+   "team": "Howard",
+   "opp": "Hampton",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/160502078998270",
+   "game_id": "401929290",
+   "kickoff": "2026-12-05T20:30:00-05:00",
+   "home": "Howard",
+   "away": "Hampton",
+   "dec": 1.833,
+   "american": -120,
+   "game_model": {
+    "game_id": "401929290",
+    "home": "Howard",
+    "away": "Hampton",
+    "kickoff": "2026-12-05T20:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 75.6,
+    "proj_away": 61.3,
+    "proj_margin": 14.3,
+    "proj_total": 136.9,
+    "home_win_prob": 0.904,
+    "model": "FULL",
+    "slope": 7.63,
+    "matchup_x": 1.878,
+    "home_em": -0.4,
+    "away_em": -12.4,
+    "home_t": 69.4,
+    "away_t": 65.2,
+    "league_avg": 107.4
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.833,
+     "b": 1.98
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.714,
+     "b": 2.17
+    }
+   ],
+   "model_prob": 0.761,
+   "model_edge": 7.8,
+   "model_edge_txt": "+7.8 pts \u00b7 STRONG",
+   "cheat_side": "home",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Howard -6.5 -140 / Hampton +6.5 117",
+   "fair_prob": 0.5587,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5587,
+    0.5626
+   ],
+   "devig_all": {
+    "multiplicative": 0.5587,
+    "additive": 0.5613,
+    "power": 0.5626
+   },
+   "ev_pct": 2.41,
+   "min_ev": 1.52,
+   "units": 0.5786660699295132,
+   "base_units": 0.5786660699295132,
+   "kelly_pct": 2.89,
+   "trusted_prob": 0.5561,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.714
+  },
+  {
    "kind": "total",
    "week": "2026-12-05",
    "player": "Idaho St @ Utah Tech",
@@ -2314,94 +2823,6 @@
    "tier": "single",
    "second_ev": -3.98,
    "pinn_dec": 1.8
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-05",
-   "player": "Hampton @ Howard",
-   "pkey": "401929290",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Howard -7.5",
-   "line": -7.5,
-   "side": "home",
-   "team": "Howard",
-   "opp": "Hampton",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/160502078998270",
-   "game_id": "401929290",
-   "kickoff": "2026-12-05T20:30:00-05:00",
-   "home": "Howard",
-   "away": "Hampton",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401929290",
-    "home": "Howard",
-    "away": "Hampton",
-    "kickoff": "2026-12-05T20:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 75.6,
-    "proj_away": 61.3,
-    "proj_margin": 14.3,
-    "proj_total": 136.9,
-    "home_win_prob": 0.904,
-    "model": "FULL",
-    "slope": 7.63,
-    "matchup_x": 1.878,
-    "home_em": -0.4,
-    "away_em": -12.4,
-    "home_t": 69.4,
-    "away_t": 65.2,
-    "league_avg": 107.4
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.893,
-     "b": 1.926
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.885,
-     "b": 1.971
-    }
-   ],
-   "model_prob": 0.732,
-   "model_edge": 6.8,
-   "model_edge_txt": "+6.8 pts \u00b7 STRONG",
-   "cheat_side": "home",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "Howard -7.5 -113 / Hampton +7.5 -103",
-   "fair_prob": 0.5112,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5112,
-    0.5118
-   ],
-   "devig_all": {
-    "multiplicative": 0.5112,
-    "additive": 0.5116,
-    "power": 0.5118
-   },
-   "ev_pct": -2.42,
-   "min_ev": 1.76,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -2.66,
-   "trusted_prob": 0.5137,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.73,
-   "pinn_dec": 1.885
   },
   {
    "kind": "total",
@@ -2924,19 +3345,19 @@
    "pkey": "401929193",
    "stat": "spread",
    "stat_label": "Spread",
-   "title": "Southern Miss +17.5",
-   "line": -17.5,
+   "title": "Southern Miss +18.5",
+   "line": -18.5,
    "side": "away",
    "team": "Southern Miss",
    "opp": "Oregon St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/109637576739417",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/182200480874703",
    "game_id": "401929193",
    "kickoff": "2026-12-05T20:30:00-05:00",
    "home": "Oregon St",
    "away": "Southern Miss",
-   "dec": 1.98,
-   "american": -102,
+   "dec": 1.893,
+   "american": -112,
    "game_model": {
     "game_id": "401929193",
     "home": "Oregon St",
@@ -2961,49 +3382,44 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.877,
-     "b": 1.943
-    },
-    {
-     "book": "fanduel",
-     "a": 1.833,
-     "b": 1.98
+     "a": 1.926,
+     "b": 1.893
     },
     {
      "book": "pinnacle",
-     "a": 1.893,
-     "b": 1.962
+     "a": 2.08,
+     "b": 1.781
     }
    ],
-   "model_prob": 0.576,
-   "model_edge": 2.1,
-   "model_edge_txt": "+2.1 pts \u00b7 LEAN",
+   "model_prob": 0.611,
+   "model_edge": 3.1,
+   "model_edge_txt": "+3.1 pts \u00b7 GOOD",
    "cheat_side": "away",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Oregon St -17.5 -112 / Southern Miss +17.5 -104",
-   "fair_prob": 0.4905,
-   "fair_method": "power",
+   "cbb_tier": "GOOD",
+   "pinnacle_line": "Oregon St -18.5 108 / Southern Miss +18.5 -128",
+   "fair_prob": 0.5387,
+   "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4905,
-    0.4911
+    0.5387,
+    0.5412
    ],
    "devig_all": {
-    "multiplicative": 0.4911,
-    "additive": 0.4907,
-    "power": 0.4905
+    "multiplicative": 0.5387,
+    "additive": 0.5404,
+    "power": 0.5412
    },
-   "ev_pct": -2.87,
-   "min_ev": 1.99,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -2.93,
-   "trusted_prob": 0.4934,
+   "ev_pct": 1.98,
+   "min_ev": 1.71,
+   "units": 0.4434038028662868,
+   "base_units": 0.4434038028662868,
+   "kelly_pct": 2.22,
+   "trusted_prob": 0.5366,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.83,
-   "pinn_dec": 1.962
+   "second_ev": null,
+   "pinn_dec": 1.781
   },
   {
    "kind": "spread",
@@ -3096,8 +3512,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
-  "combined": 0
+  "ev": 0.5,
+  "combined": 0.5
  },
- "odds_as_of": "2026-12-05T19:46:41-05:00"
+ "odds_as_of": "2026-12-05T19:57:10-05:00"
 }
