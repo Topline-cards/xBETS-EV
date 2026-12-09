@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-09T11:30:46-05:00",
+ "generated_at": "2026-12-09T11:41:11-05:00",
  "season": 2027,
  "week": "2026-12-09",
  "day": "2026-12-09",
  "next_kickoff": "2026-12-09T14:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 204,
+  "book_game_lines": 206,
   "book_unmatched": 3,
   "book_unmatched_games": [
    "American @ GW Revolutionaries",
@@ -2709,8 +2709,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.465,
-     "b": 2.8
+     "a": 1.5,
+     "b": 2.64
     },
     {
      "book": "pinnacle",
@@ -2743,8 +2743,8 @@
    "trusted_prob": 0.3315,
    "unit_note": null,
    "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -4.78,
+   "tier": "prime",
+   "second_ev": 0.55,
    "pinn_dec": 2.86
   },
   {
@@ -3011,93 +3011,6 @@
   {
    "kind": "ml",
    "week": "2026-12-09",
-   "player": "Coastal @ East Carolina",
-   "pkey": "401918982",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "East Carolina Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "East Carolina",
-   "opp": "Coastal",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/45673461271626",
-   "game_id": "401918982",
-   "kickoff": "2026-12-09T19:00:00-05:00",
-   "home": "East Carolina",
-   "away": "Coastal",
-   "dec": 1.455,
-   "american": -220,
-   "game_model": {
-    "game_id": "401918982",
-    "home": "East Carolina",
-    "away": "Coastal",
-    "kickoff": "2026-12-09T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.1,
-    "proj_away": 68.3,
-    "proj_margin": 8.9,
-    "proj_total": 145.4,
-    "home_win_prob": 0.79,
-    "model": "FULL",
-    "slope": 7.62,
-    "matchup_x": 0.768,
-    "home_em": -3.0,
-    "away_em": -8.6,
-    "home_t": 69.4,
-    "away_t": 69.1,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.4,
-     "b": 3.05
-    },
-    {
-     "book": "fanduel",
-     "a": 1.455,
-     "b": 2.84
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.388,
-     "b": 3.14
-    }
-   ],
-   "model_prob": 0.79,
-   "model_edge": 12.88,
-   "model_edge_txt": "+12.9%",
-   "cheat_side": "home",
-   "pinnacle_line": "East Carolina -258 / Coastal +214",
-   "fair_prob": 0.6935,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6935,
-    0.7049
-   ],
-   "devig_all": {
-    "multiplicative": 0.6935,
-    "additive": 0.701,
-    "power": 0.7049
-   },
-   "ev_pct": 0.9,
-   "min_ev": 1.0,
-   "units": 0.3950996000466016,
-   "base_units": 0.3950996000466016,
-   "kelly_pct": 1.98,
-   "trusted_prob": 0.6922,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -0.28,
-   "pinn_dec": 1.388
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-09",
    "player": "E Illinois @ Kansas City",
    "pkey": "401921013",
    "stat": "ml",
@@ -3138,6 +3051,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.16,
+     "b": 5.55
+    },
+    {
      "book": "fanduel",
      "a": 1.172,
      "b": 5.4
@@ -3174,8 +3092,95 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.06,
    "pinn_dec": 1.153
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-09",
+   "player": "Coastal @ East Carolina",
+   "pkey": "401918982",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "East Carolina Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "East Carolina",
+   "opp": "Coastal",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/45673461271626",
+   "game_id": "401918982",
+   "kickoff": "2026-12-09T19:00:00-05:00",
+   "home": "East Carolina",
+   "away": "Coastal",
+   "dec": 1.444,
+   "american": -225,
+   "game_model": {
+    "game_id": "401918982",
+    "home": "East Carolina",
+    "away": "Coastal",
+    "kickoff": "2026-12-09T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.1,
+    "proj_away": 68.3,
+    "proj_margin": 8.9,
+    "proj_total": 145.4,
+    "home_win_prob": 0.79,
+    "model": "FULL",
+    "slope": 7.62,
+    "matchup_x": 0.768,
+    "home_em": -3.0,
+    "away_em": -8.6,
+    "home_t": 69.4,
+    "away_t": 69.1,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.4,
+     "b": 3.05
+    },
+    {
+     "book": "fanduel",
+     "a": 1.444,
+     "b": 2.88
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.388,
+     "b": 3.14
+    }
+   ],
+   "model_prob": 0.79,
+   "model_edge": 12.4,
+   "model_edge_txt": "+12.4%",
+   "cheat_side": "home",
+   "pinnacle_line": "East Carolina -258 / Coastal +214",
+   "fair_prob": 0.6935,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.6935,
+    0.7049
+   ],
+   "devig_all": {
+    "multiplicative": 0.6935,
+    "additive": 0.701,
+    "power": 0.7049
+   },
+   "ev_pct": 0.14,
+   "min_ev": 1.0,
+   "units": 0.061280361633722996,
+   "base_units": 0.061280361633722996,
+   "kelly_pct": 0.31,
+   "trusted_prob": 0.6933,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -1.03,
+   "pinn_dec": 1.388
   },
   {
    "kind": "spread",
@@ -4278,13 +4283,13 @@
    "team": null,
    "opp": null,
    "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/19088344669429",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/19940604835845",
    "game_id": "401921013",
    "kickoff": "2026-12-09T18:30:00-05:00",
    "home": "Kansas City",
    "away": "E Illinois",
-   "dec": 1.8,
-   "american": -125,
+   "dec": 1.901,
+   "american": -111,
    "game_model": {
     "game_id": "401921013",
     "home": "Kansas City",
@@ -4309,8 +4314,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.8,
-     "b": 1.952
+     "a": 1.901,
+     "b": 1.917
     },
     {
      "book": "pinnacle",
@@ -4335,12 +4340,12 @@
     "additive": 0.5258,
     "power": 0.5264
    },
-   "ev_pct": -5.59,
-   "min_ev": 1.42,
+   "ev_pct": -0.29,
+   "min_ev": 1.74,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.98,
-   "trusted_prob": 0.5307,
+   "kelly_pct": -0.32,
+   "trusted_prob": 0.5248,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
@@ -4472,6 +4477,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.877,
+     "b": 1.943
+    },
+    {
      "book": "fanduel",
      "a": 1.909,
      "b": 1.909
@@ -4509,7 +4519,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -2.9,
    "pinn_dec": 1.8
   },
   {
@@ -4560,11 +4570,6 @@
      "b": 1.893
     },
     {
-     "book": "fanduel",
-     "a": 1.952,
-     "b": 1.87
-    },
-    {
      "book": "pinnacle",
      "a": 1.99,
      "b": 1.847
@@ -4597,7 +4602,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.32,
+   "second_ev": null,
    "pinn_dec": 1.847
   },
   {
@@ -4932,8 +4937,8 @@
    "side": "under",
    "team": null,
    "opp": null,
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/127369584487741",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/157789782678984",
    "game_id": "401920745",
    "kickoff": "2026-12-09T19:30:00-05:00",
    "home": "Davidson",
@@ -4962,6 +4967,11 @@
     "league_avg": 106.6
    },
    "books": [
+    {
+     "book": "draftkings",
+     "a": 1.909,
+     "b": 1.909
+    },
     {
      "book": "fanduel",
      "a": 1.909,
@@ -4999,7 +5009,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -4.55,
    "pinn_dec": 1.917
   },
   {
@@ -5700,14 +5710,14 @@
    "side": "home",
    "team": "East Carolina",
    "opp": "Coastal",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/257989108168402",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/149931245861534",
    "game_id": "401918982",
    "kickoff": "2026-12-09T19:00:00-05:00",
    "home": "East Carolina",
    "away": "Coastal",
-   "dec": 1.943,
-   "american": -106,
+   "dec": 1.909,
+   "american": -110,
    "game_model": {
     "game_id": "401918982",
     "home": "East Carolina",
@@ -5737,8 +5747,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.943,
-     "b": 1.877
+     "a": 1.909,
+     "b": 1.909
     },
     {
      "book": "pinnacle",
@@ -5764,16 +5774,16 @@
     "additive": 0.5161,
     "power": 0.5164
    },
-   "ev_pct": 0.17,
-   "min_ev": 1.87,
-   "units": 0.03609909944560086,
-   "base_units": 0.03609909944560086,
-   "kelly_pct": 0.18,
-   "trusted_prob": 0.5154,
+   "ev_pct": -1.58,
+   "min_ev": 1.76,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -1.74,
+   "trusted_prob": 0.5172,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.85,
+   "second_ev": -4.55,
    "pinn_dec": 1.87
   },
   {
@@ -5876,14 +5886,14 @@
    "side": "away",
    "team": "Queens",
    "opp": "Baylor",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/117067446532994",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/19361739270891",
    "game_id": "401909755",
    "kickoff": "2026-12-09T20:00:00-05:00",
    "home": "Baylor",
    "away": "Queens",
-   "dec": 1.926,
-   "american": -108,
+   "dec": 1.909,
+   "american": -110,
    "game_model": {
     "game_id": "401909755",
     "home": "Baylor",
@@ -5908,8 +5918,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.893,
-     "b": 1.926
+     "a": 1.943,
+     "b": 1.877
     },
     {
      "book": "fanduel",
@@ -5940,16 +5950,16 @@
     "additive": 0.5046,
     "power": 0.5047
    },
-   "ev_pct": -2.85,
-   "min_ev": 1.82,
+   "ev_pct": -3.7,
+   "min_ev": 1.76,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.07,
-   "trusted_prob": 0.5074,
+   "kelly_pct": -4.07,
+   "trusted_prob": 0.5083,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.7,
+   "second_ev": -2.9,
    "pinn_dec": 1.901
   },
   {
@@ -6657,5 +6667,5 @@
   "ev": 0.25,
   "combined": 0.25
  },
- "odds_as_of": "2026-12-09T11:30:46-05:00"
+ "odds_as_of": "2026-12-09T11:41:11-05:00"
 }
