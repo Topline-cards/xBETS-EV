@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-08T20:46:57-05:00",
+ "generated_at": "2026-12-08T20:57:20-05:00",
  "season": 2027,
  "week": "2026-12-08",
  "day": "2026-12-08",
@@ -976,96 +976,233 @@
    "league_avg": 107.1
   }
  ],
- "combined": [],
- "ev": [],
- "cheat": [
+ "combined": [
   {
-   "kind": "ml",
+   "kind": "spread",
    "week": "2026-12-08",
-   "player": "N Dakota St @ Idaho",
-   "pkey": "401922265",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Idaho Moneyline",
-   "line": null,
+   "player": "Queens @ Colorado St",
+   "pkey": "401922234",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Colorado St -10.5",
+   "line": -10.5,
    "side": "home",
-   "team": "Idaho",
-   "opp": "N Dakota St",
+   "team": "Colorado St",
+   "opp": "Queens",
    "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/173878591684805",
-   "game_id": "401922265",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/233140115448353",
+   "game_id": "401922234",
    "kickoff": "2026-12-08T21:00:00-05:00",
-   "home": "Idaho",
-   "away": "N Dakota St",
-   "dec": 1.87,
-   "american": -115,
+   "home": "Colorado St",
+   "away": "Queens",
+   "dec": 1.909,
+   "american": -110,
    "game_model": {
-    "game_id": "401922265",
-    "home": "Idaho",
-    "away": "N Dakota St",
+    "game_id": "401922234",
+    "home": "Colorado St",
+    "away": "Queens",
     "kickoff": "2026-12-08T21:00:00-05:00",
     "neutral": false,
     "non_d1": null,
-    "proj_home": 80.9,
-    "proj_away": 69.6,
-    "proj_margin": 11.4,
-    "proj_total": 150.5,
-    "home_win_prob": 0.849,
+    "proj_home": 89.8,
+    "proj_away": 77.4,
+    "proj_margin": 12.3,
+    "proj_total": 167.2,
+    "home_win_prob": 0.869,
     "model": "FULL",
     "slope": 7.55,
-    "matchup_x": 1.106,
-    "home_em": -5.7,
-    "away_em": -5.4,
-    "home_t": 67.1,
-    "away_t": 67.5,
+    "matchup_x": 1.237,
+    "home_em": 7.1,
+    "away_em": -2.7,
+    "home_t": 68.7,
+    "away_t": 71.3,
     "league_avg": 107.1
    },
    "books": [
     {
      "book": "draftkings",
-     "a": 1.82,
-     "b": 2.02
+     "a": 1.877,
+     "b": 1.943
     },
     {
      "book": "fanduel",
-     "a": 1.87,
-     "b": 1.962
+     "a": 1.909,
+     "b": 1.909
     },
     {
      "book": "pinnacle",
-     "a": 1.826,
-     "b": 2.03
+     "a": 1.763,
+     "b": 2.1
     }
    ],
-   "model_prob": 0.849,
-   "model_edge": 33.7,
-   "model_edge_txt": "+33.7%",
+   "model_prob": 0.565,
+   "model_edge": 1.8,
+   "model_edge_txt": "+1.8 pts \u00b7 LEAN",
    "cheat_side": "home",
-   "pinnacle_line": "Idaho -121 / N Dakota St +103",
-   "fair_prob": 0.5265,
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Colorado St -10.5 -131 / Queens +10.5 110",
+   "fair_prob": 0.5436,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5265,
-    0.528
+    0.5436,
+    0.5465
    ],
    "devig_all": {
-    "multiplicative": 0.5265,
-    "additive": 0.5275,
-    "power": 0.528
+    "multiplicative": 0.5436,
+    "additive": 0.5455,
+    "power": 0.5465
    },
-   "ev_pct": -1.55,
-   "min_ev": 1.64,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -1.79,
-   "trusted_prob": 0.5281,
+   "ev_pct": 3.78,
+   "min_ev": 1.76,
+   "units": 0.5,
+   "base_units": 0.8309917194152765,
+   "kelly_pct": 4.15,
+   "trusted_prob": 0.5397,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.63,
-   "pinn_dec": 1.826
-  },
+   "second_ev": -2.9,
+   "pinn_dec": 1.763,
+   "sizing": {
+    "base": 0.83,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.39
+   },
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 167,
+    "days": 7,
+    "ev_vs_close": -0.19,
+    "roi_pct": -8.6
+   },
+   "exp_profit_units": 0.019
+  }
+ ],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-08",
+   "player": "Queens @ Colorado St",
+   "pkey": "401922234",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Colorado St -10.5",
+   "line": -10.5,
+   "side": "home",
+   "team": "Colorado St",
+   "opp": "Queens",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/233140115448353",
+   "game_id": "401922234",
+   "kickoff": "2026-12-08T21:00:00-05:00",
+   "home": "Colorado St",
+   "away": "Queens",
+   "dec": 1.909,
+   "american": -110,
+   "game_model": {
+    "game_id": "401922234",
+    "home": "Colorado St",
+    "away": "Queens",
+    "kickoff": "2026-12-08T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 89.8,
+    "proj_away": 77.4,
+    "proj_margin": 12.3,
+    "proj_total": 167.2,
+    "home_win_prob": 0.869,
+    "model": "FULL",
+    "slope": 7.55,
+    "matchup_x": 1.237,
+    "home_em": 7.1,
+    "away_em": -2.7,
+    "home_t": 68.7,
+    "away_t": 71.3,
+    "league_avg": 107.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.877,
+     "b": 1.943
+    },
+    {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.763,
+     "b": 2.1
+    }
+   ],
+   "model_prob": 0.565,
+   "model_edge": 1.8,
+   "model_edge_txt": "+1.8 pts \u00b7 LEAN",
+   "cheat_side": "home",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Colorado St -10.5 -131 / Queens +10.5 110",
+   "fair_prob": 0.5436,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5436,
+    0.5465
+   ],
+   "devig_all": {
+    "multiplicative": 0.5436,
+    "additive": 0.5455,
+    "power": 0.5465
+   },
+   "ev_pct": 3.78,
+   "min_ev": 1.76,
+   "units": 0.5,
+   "base_units": 0.8309917194152765,
+   "kelly_pct": 4.15,
+   "trusted_prob": 0.5397,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -2.9,
+   "pinn_dec": 1.763,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 167,
+    "days": 7,
+    "ev_vs_close": -0.19,
+    "roi_pct": -8.6
+   },
+   "sizing": {
+    "base": 0.83,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.39
+   },
+   "exp_profit_units": 0.019
+  }
+ ],
+ "cheat": [
   {
    "kind": "ml",
    "week": "2026-12-08",
@@ -1156,6 +1293,93 @@
   {
    "kind": "ml",
    "week": "2026-12-08",
+   "player": "N Dakota St @ Idaho",
+   "pkey": "401922265",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Idaho Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Idaho",
+   "opp": "N Dakota St",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/173878591684805",
+   "game_id": "401922265",
+   "kickoff": "2026-12-08T21:00:00-05:00",
+   "home": "Idaho",
+   "away": "N Dakota St",
+   "dec": 1.769,
+   "american": -130,
+   "game_model": {
+    "game_id": "401922265",
+    "home": "Idaho",
+    "away": "N Dakota St",
+    "kickoff": "2026-12-08T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 80.9,
+    "proj_away": 69.6,
+    "proj_margin": 11.4,
+    "proj_total": 150.5,
+    "home_win_prob": 0.849,
+    "model": "FULL",
+    "slope": 7.55,
+    "matchup_x": 1.106,
+    "home_em": -5.7,
+    "away_em": -5.4,
+    "home_t": 67.1,
+    "away_t": 67.5,
+    "league_avg": 107.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.769,
+     "b": 2.1
+    },
+    {
+     "book": "fanduel",
+     "a": 1.769,
+     "b": 2.08
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.826,
+     "b": 2.03
+    }
+   ],
+   "model_prob": 0.849,
+   "model_edge": 30.86,
+   "model_edge_txt": "+30.9%",
+   "cheat_side": "home",
+   "pinnacle_line": "Idaho -121 / N Dakota St +103",
+   "fair_prob": 0.5265,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5265,
+    0.528
+   ],
+   "devig_all": {
+    "multiplicative": 0.5265,
+    "additive": 0.5275,
+    "power": 0.528
+   },
+   "ev_pct": -6.87,
+   "min_ev": 1.32,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -8.93,
+   "trusted_prob": 0.5342,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.98,
+   "pinn_dec": 1.826
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-08",
    "player": "IU Indy @ Kansas St",
    "pkey": "401909802",
    "stat": "ml",
@@ -1165,14 +1389,14 @@
    "side": "away",
    "team": "IU Indy",
    "opp": "Kansas St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/11609199940778",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/101302013612781",
    "game_id": "401909802",
    "kickoff": "2026-12-08T21:00:00-05:00",
    "home": "Kansas St",
    "away": "IU Indy",
-   "dec": 10.5,
-   "american": 950,
+   "dec": 11.0,
+   "american": 1000,
    "game_model": {
     "game_id": "401909802",
     "home": "Kansas St",
@@ -1197,8 +1421,8 @@
    "books": [
     {
      "book": "fanduel",
-     "a": 1.056,
-     "b": 10.2
+     "a": 1.05,
+     "b": 11.0
     },
     {
      "book": "draftkings",
@@ -1212,8 +1436,8 @@
     }
    ],
    "model_prob": 0.385,
-   "model_edge": 29.32,
-   "model_edge_txt": "+29.3%",
+   "model_edge": 29.79,
+   "model_edge_txt": "+29.8%",
    "cheat_side": "away",
    "pinnacle_line": "Kansas St -1754 / IU Indy +974",
    "fair_prob": 0.0626,
@@ -1228,16 +1452,16 @@
     "additive": 0.0735,
     "power": 0.0626
    },
-   "ev_pct": -34.23,
+   "ev_pct": -31.09,
    "min_ev": 10.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.6,
-   "trusted_prob": 0.0692,
+   "kelly_pct": -3.11,
+   "trusted_prob": 0.0683,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -34.0,
+   "second_ev": -27.27,
    "pinn_dec": 10.74
   },
   {
@@ -1457,8 +1681,8 @@
    "kickoff": "2026-12-08T21:00:00-05:00",
    "home": "Idaho",
    "away": "N Dakota St",
-   "dec": 1.952,
-   "american": -105,
+   "dec": 1.87,
+   "american": -115,
    "game_model": {
     "game_id": "401922265",
     "home": "Idaho",
@@ -1483,13 +1707,13 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.926,
-     "b": 1.893
+     "a": 1.862,
+     "b": 1.962
     },
     {
      "book": "fanduel",
-     "a": 1.952,
-     "b": 1.87
+     "a": 1.87,
+     "b": 1.952
     },
     {
      "book": "pinnacle",
@@ -1515,17 +1739,70 @@
     "additive": 0.4977,
     "power": 0.4976
    },
-   "ev_pct": -2.86,
-   "min_ev": 1.9,
+   "ev_pct": -6.94,
+   "min_ev": 1.64,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.0,
-   "trusted_prob": 0.5006,
+   "kelly_pct": -7.98,
+   "trusted_prob": 0.5051,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.3,
+   "second_ev": -4.05,
    "pinn_dec": 1.926
+  },
+  {
+   "kind": "total",
+   "week": "2026-12-08",
+   "player": "IU Indy @ Kansas St",
+   "pkey": "401909802",
+   "stat": "total",
+   "stat_label": "Total",
+   "title": "Under 169.5",
+   "line": 169.5,
+   "side": "under",
+   "team": null,
+   "opp": null,
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/262806908710438",
+   "game_id": "401909802",
+   "kickoff": "2026-12-08T21:00:00-05:00",
+   "home": "Kansas St",
+   "away": "IU Indy",
+   "dec": 1.885,
+   "american": -113,
+   "game_model": {
+    "game_id": "401909802",
+    "home": "Kansas St",
+    "away": "IU Indy",
+    "kickoff": "2026-12-08T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 81.8,
+    "proj_away": 78.5,
+    "proj_margin": 3.2,
+    "proj_total": 160.3,
+    "home_win_prob": 0.615,
+    "model": "FULL",
+    "slope": 7.55,
+    "matchup_x": 0.031,
+    "home_em": 5.6,
+    "away_em": -9.7,
+    "home_t": 70.6,
+    "away_t": 70.2,
+    "league_avg": 107.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
+    }
+   ],
+   "model_prob": 0.73,
+   "model_edge": 9.2,
+   "model_edge_txt": "+9.2 pts",
+   "cheat_side": "under"
   },
   {
    "kind": "spread",
@@ -1964,88 +2241,6 @@
    "pinn_dec": 1.901
   },
   {
-   "kind": "total",
-   "week": "2026-12-08",
-   "player": "IU Indy @ Kansas St",
-   "pkey": "401909802",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 166.5",
-   "line": 166.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/24400554532437",
-   "game_id": "401909802",
-   "kickoff": "2026-12-08T21:00:00-05:00",
-   "home": "Kansas St",
-   "away": "IU Indy",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401909802",
-    "home": "Kansas St",
-    "away": "IU Indy",
-    "kickoff": "2026-12-08T21:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 81.8,
-    "proj_away": 78.5,
-    "proj_margin": 3.2,
-    "proj_total": 160.3,
-    "home_win_prob": 0.615,
-    "model": "FULL",
-    "slope": 7.55,
-    "matchup_x": 0.031,
-    "home_em": 5.6,
-    "away_em": -9.7,
-    "home_t": 70.6,
-    "away_t": 70.2,
-    "league_avg": 107.1
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.917,
-     "b": 1.885
-    }
-   ],
-   "model_prob": 0.66,
-   "model_edge": 6.2,
-   "model_edge_txt": "+6.2 pts",
-   "cheat_side": "under",
-   "pinnacle_line": "166.5 o-109/u-113",
-   "fair_prob": 0.5042,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5042,
-    0.5045
-   ],
-   "devig_all": {
-    "multiplicative": 0.5042,
-    "additive": 0.5044,
-    "power": 0.5045
-   },
-   "ev_pct": -3.75,
-   "min_ev": 1.76,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.12,
-   "trusted_prob": 0.5081,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.885
-  },
-  {
    "kind": "spread",
    "week": "2026-12-08",
    "player": "Mercer @ Arizona St",
@@ -2277,6 +2472,93 @@
    "model_edge": 5.06,
    "model_edge_txt": "+5.1%",
    "cheat_side": "away"
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-08",
+   "player": "Queens @ Colorado St",
+   "pkey": "401922234",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Colorado St Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Colorado St",
+   "opp": "Queens",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/119291985898485",
+   "game_id": "401922234",
+   "kickoff": "2026-12-08T21:00:00-05:00",
+   "home": "Colorado St",
+   "away": "Queens",
+   "dec": 1.172,
+   "american": -581,
+   "game_model": {
+    "game_id": "401922234",
+    "home": "Colorado St",
+    "away": "Queens",
+    "kickoff": "2026-12-08T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 89.8,
+    "proj_away": 77.4,
+    "proj_margin": 12.3,
+    "proj_total": 167.2,
+    "home_win_prob": 0.869,
+    "model": "FULL",
+    "slope": 7.55,
+    "matchup_x": 1.237,
+    "home_em": 7.1,
+    "away_em": -2.7,
+    "home_t": 68.7,
+    "away_t": 71.3,
+    "league_avg": 107.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.154,
+     "b": 5.7
+    },
+    {
+     "book": "fanduel",
+     "a": 1.172,
+     "b": 5.3
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.158,
+     "b": 5.69
+    }
+   ],
+   "model_prob": 0.869,
+   "model_edge": 5.01,
+   "model_edge_txt": "+5.0%",
+   "cheat_side": "home",
+   "pinnacle_line": "Colorado St -633 / Queens +469",
+   "fair_prob": 0.8309,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.8309,
+    0.8514
+   ],
+   "devig_all": {
+    "multiplicative": 0.8309,
+    "additive": 0.8439,
+    "power": 0.8514
+   },
+   "ev_pct": -2.62,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -15.22,
+   "trusted_prob": 0.8354,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -2.53,
+   "pinn_dec": 1.158
   },
   {
    "kind": "spread",
@@ -2624,12 +2906,100 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.84
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-08",
+   "player": "Queens @ Colorado St",
+   "pkey": "401922234",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Colorado St -10.5",
+   "line": -10.5,
+   "side": "home",
+   "team": "Colorado St",
+   "opp": "Queens",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/233140115448353",
+   "game_id": "401922234",
+   "kickoff": "2026-12-08T21:00:00-05:00",
+   "home": "Colorado St",
+   "away": "Queens",
+   "dec": 1.909,
+   "american": -110,
+   "game_model": {
+    "game_id": "401922234",
+    "home": "Colorado St",
+    "away": "Queens",
+    "kickoff": "2026-12-08T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 89.8,
+    "proj_away": 77.4,
+    "proj_margin": 12.3,
+    "proj_total": 167.2,
+    "home_win_prob": 0.869,
+    "model": "FULL",
+    "slope": 7.55,
+    "matchup_x": 1.237,
+    "home_em": 7.1,
+    "away_em": -2.7,
+    "home_t": 68.7,
+    "away_t": 71.3,
+    "league_avg": 107.1
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.877,
+     "b": 1.943
+    },
+    {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.763,
+     "b": 2.1
+    }
+   ],
+   "model_prob": 0.565,
+   "model_edge": 1.8,
+   "model_edge_txt": "+1.8 pts \u00b7 LEAN",
+   "cheat_side": "home",
+   "cbb_tier": "LEAN",
+   "pinnacle_line": "Colorado St -10.5 -131 / Queens +10.5 110",
+   "fair_prob": 0.5436,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5436,
+    0.5465
+   ],
+   "devig_all": {
+    "multiplicative": 0.5436,
+    "additive": 0.5455,
+    "power": 0.5465
+   },
+   "ev_pct": 3.78,
+   "min_ev": 1.76,
+   "units": 0.8309917194152765,
+   "base_units": 0.8309917194152765,
+   "kelly_pct": 4.15,
+   "trusted_prob": 0.5397,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -2.9,
+   "pinn_dec": 1.763
   }
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
-  "combined": 0
+  "ev": 0.5,
+  "combined": 0.5
  },
- "odds_as_of": "2026-12-08T20:46:57-05:00"
+ "odds_as_of": "2026-12-08T20:57:20-05:00"
 }
