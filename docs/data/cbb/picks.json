@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-09T10:07:38-05:00",
+ "generated_at": "2026-12-09T10:18:03-05:00",
  "season": 2027,
  "week": "2026-12-09",
  "day": "2026-12-09",
  "next_kickoff": "2026-12-09T11:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 209,
+  "book_game_lines": 212,
   "book_unmatched": 3,
   "book_unmatched_games": [
    "American @ GW Revolutionaries",
@@ -1992,6 +1992,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
+    },
+    {
      "book": "fanduel",
      "a": 1.909,
      "b": 1.909
@@ -2029,7 +2034,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.3,
    "pinn_dec": 1.794,
    "lane": "cbb:spread",
    "lane_status": "testing",
@@ -3650,6 +3655,93 @@
    "pinn_dec": 1.546
   },
   {
+   "kind": "ml",
+   "week": "2026-12-09",
+   "player": "Duquesne @ Robert Morris",
+   "pkey": "401921688",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Duquesne Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Duquesne",
+   "opp": "Robert Morris",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/124895358081672",
+   "game_id": "401921688",
+   "kickoff": "2026-12-09T20:30:00-05:00",
+   "home": "Robert Morris",
+   "away": "Duquesne",
+   "dec": 1.222,
+   "american": -450,
+   "game_model": {
+    "game_id": "401921688",
+    "home": "Robert Morris",
+    "away": "Duquesne",
+    "kickoff": "2026-12-09T20:30:00-05:00",
+    "neutral": true,
+    "non_d1": null,
+    "proj_home": 60.3,
+    "proj_away": 73.0,
+    "proj_margin": -12.7,
+    "proj_total": 133.4,
+    "home_win_prob": 0.124,
+    "model": "FULL",
+    "slope": 7.62,
+    "matchup_x": -1.671,
+    "home_em": -9.8,
+    "away_em": 1.7,
+    "home_t": 66.9,
+    "away_t": 65.4,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 5.25,
+     "b": 1.174
+    },
+    {
+     "book": "fanduel",
+     "a": 4.5,
+     "b": 1.222
+    },
+    {
+     "book": "pinnacle",
+     "a": 5.03,
+     "b": 1.191
+    }
+   ],
+   "model_prob": 0.876,
+   "model_edge": 8.96,
+   "model_edge_txt": "+9.0%",
+   "cheat_side": "away",
+   "pinnacle_line": "Robert Morris +403 / Duquesne -524",
+   "fair_prob": 0.8086,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.8086,
+    0.8271
+   ],
+   "devig_all": {
+    "multiplicative": 0.8086,
+    "additive": 0.8204,
+    "power": 0.8271
+   },
+   "ev_pct": -1.19,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -5.38,
+   "trusted_prob": 0.8105,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -0.13,
+   "pinn_dec": 1.191
+  },
+  {
    "kind": "spread",
    "week": "2026-12-09",
    "player": "James Madison @ NC A&T",
@@ -3818,93 +3910,6 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.077
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-09",
-   "player": "Duquesne @ Robert Morris",
-   "pkey": "401921688",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Duquesne Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Duquesne",
-   "opp": "Robert Morris",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/124895358081672",
-   "game_id": "401921688",
-   "kickoff": "2026-12-09T20:30:00-05:00",
-   "home": "Robert Morris",
-   "away": "Duquesne",
-   "dec": 1.215,
-   "american": -465,
-   "game_model": {
-    "game_id": "401921688",
-    "home": "Robert Morris",
-    "away": "Duquesne",
-    "kickoff": "2026-12-09T20:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 60.3,
-    "proj_away": 73.0,
-    "proj_margin": -12.7,
-    "proj_total": 133.4,
-    "home_win_prob": 0.124,
-    "model": "FULL",
-    "slope": 7.62,
-    "matchup_x": -1.671,
-    "home_em": -9.8,
-    "away_em": 1.7,
-    "home_t": 66.9,
-    "away_t": 65.4,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 5.25,
-     "b": 1.174
-    },
-    {
-     "book": "fanduel",
-     "a": 4.6,
-     "b": 1.215
-    },
-    {
-     "book": "pinnacle",
-     "a": 5.03,
-     "b": 1.191
-    }
-   ],
-   "model_prob": 0.876,
-   "model_edge": 8.49,
-   "model_edge_txt": "+8.5%",
-   "cheat_side": "away",
-   "pinnacle_line": "Robert Morris +403 / Duquesne -524",
-   "fair_prob": 0.8086,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.8086,
-    0.8271
-   ],
-   "devig_all": {
-    "multiplicative": 0.8086,
-    "additive": 0.8204,
-    "power": 0.8271
-   },
-   "ev_pct": -1.76,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -8.19,
-   "trusted_prob": 0.8115,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -0.7,
-   "pinn_dec": 1.191
   },
   {
    "kind": "spread",
@@ -5255,93 +5260,6 @@
    "pinn_dec": 3.6
   },
   {
-   "kind": "ml",
-   "week": "2026-12-09",
-   "player": "UT Martin @ North Alabama",
-   "pkey": "401926736",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "North Alabama Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "North Alabama",
-   "opp": "UT Martin",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/241767684585706",
-   "game_id": "401926736",
-   "kickoff": "2026-12-09T19:30:00-05:00",
-   "home": "North Alabama",
-   "away": "UT Martin",
-   "dec": 2.76,
-   "american": 176,
-   "game_model": {
-    "game_id": "401926736",
-    "home": "North Alabama",
-    "away": "UT Martin",
-    "kickoff": "2026-12-09T19:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 70.4,
-    "proj_away": 73.2,
-    "proj_margin": -2.8,
-    "proj_total": 143.6,
-    "home_win_prob": 0.398,
-    "model": "BASE",
-    "slope": 11.46,
-    "matchup_x": -0.51,
-    "home_em": -9.5,
-    "away_em": -3.0,
-    "home_t": 69.5,
-    "away_t": 65.7,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 2.7,
-     "b": 1.488
-    },
-    {
-     "book": "fanduel",
-     "a": 2.76,
-     "b": 1.465
-    },
-    {
-     "book": "pinnacle",
-     "a": 2.74,
-     "b": 1.485
-    }
-   ],
-   "model_prob": 0.398,
-   "model_edge": 5.13,
-   "model_edge_txt": "+5.1%",
-   "cheat_side": "home",
-   "pinnacle_line": "North Alabama +174 / UT Martin -206",
-   "fair_prob": 0.3429,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.3429,
-    0.3515
-   ],
-   "devig_all": {
-    "multiplicative": 0.3515,
-    "additive": 0.3458,
-    "power": 0.3429
-   },
-   "ev_pct": -5.36,
-   "min_ev": 5.02,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.05,
-   "trusted_prob": 0.3468,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -4.5,
-   "pinn_dec": 2.74
-  },
-  {
    "kind": "spread",
    "week": "2026-12-09",
    "player": "Rider @ Georgetown",
@@ -5770,60 +5688,6 @@
    "tier": "single",
    "second_ev": -2.49,
    "pinn_dec": 1.917
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-09",
-   "player": "Coastal @ East Carolina",
-   "pkey": "401918982",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "East Carolina -5.5",
-   "line": -5.5,
-   "side": "home",
-   "team": "East Carolina",
-   "opp": "Coastal",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/149931245861534",
-   "game_id": "401918982",
-   "kickoff": "2026-12-09T19:00:00-05:00",
-   "home": "East Carolina",
-   "away": "Coastal",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401918982",
-    "home": "East Carolina",
-    "away": "Coastal",
-    "kickoff": "2026-12-09T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.1,
-    "proj_away": 68.3,
-    "proj_margin": 8.9,
-    "proj_total": 145.4,
-    "home_win_prob": 0.79,
-    "model": "FULL",
-    "slope": 7.62,
-    "matchup_x": 0.768,
-    "home_em": -3.0,
-    "away_em": -8.6,
-    "home_t": 69.4,
-    "away_t": 69.1,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.87,
-     "b": 1.952
-    }
-   ],
-   "model_prob": 0.621,
-   "model_edge": 3.4,
-   "model_edge_txt": "+3.4 pts \u00b7 GOOD",
-   "cheat_side": "home",
-   "cbb_tier": "GOOD"
   },
   {
    "kind": "spread",
@@ -6356,6 +6220,60 @@
   {
    "kind": "spread",
    "week": "2026-12-09",
+   "player": "Coastal @ East Carolina",
+   "pkey": "401918982",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "East Carolina -6.5",
+   "line": -6.5,
+   "side": "home",
+   "team": "East Carolina",
+   "opp": "Coastal",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/257989108168402",
+   "game_id": "401918982",
+   "kickoff": "2026-12-09T19:00:00-05:00",
+   "home": "East Carolina",
+   "away": "Coastal",
+   "dec": 1.962,
+   "american": -104,
+   "game_model": {
+    "game_id": "401918982",
+    "home": "East Carolina",
+    "away": "Coastal",
+    "kickoff": "2026-12-09T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.1,
+    "proj_away": 68.3,
+    "proj_margin": 8.9,
+    "proj_total": 145.4,
+    "home_win_prob": 0.79,
+    "model": "FULL",
+    "slope": 7.62,
+    "matchup_x": 0.768,
+    "home_em": -3.0,
+    "away_em": -8.6,
+    "home_t": 69.4,
+    "away_t": 69.1,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.962,
+     "b": 1.847
+    }
+   ],
+   "model_prob": 0.586,
+   "model_edge": 2.4,
+   "model_edge_txt": "+2.4 pts \u00b7 LEAN",
+   "cheat_side": "home",
+   "cbb_tier": "LEAN"
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-09",
    "player": "Sam Houston @ Denver",
    "pkey": "401926230",
    "stat": "spread",
@@ -6618,5 +6536,5 @@
   "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-09T10:07:38-05:00"
+ "odds_as_of": "2026-12-09T10:18:03-05:00"
 }
