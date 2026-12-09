@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-09T07:00:00-05:00",
+ "generated_at": "2026-12-09T07:00:48-05:00",
  "season": 2027,
  "week": "2026-12-09",
  "day": "2026-12-09",
  "next_kickoff": "2026-12-09T11:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 212,
+  "book_game_lines": 213,
   "book_unmatched": 3,
   "book_unmatched_games": [
    "American @ GW Revolutionaries",
@@ -2034,10 +2034,10 @@
    "lane": "cbb:spread",
    "lane_status": "testing",
    "lane_info": {
-    "graded": 167,
-    "days": 7,
-    "ev_vs_close": -0.16,
-    "roi_pct": -8.6
+    "graded": 175,
+    "days": 8,
+    "ev_vs_close": -0.15,
+    "roi_pct": -10.3
    },
    "sizing": {
     "base": 0.67,
@@ -3667,6 +3667,93 @@
    "pinn_dec": 2.17
   },
   {
+   "kind": "ml",
+   "week": "2026-12-09",
+   "player": "Coastal @ East Carolina",
+   "pkey": "401918982",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "East Carolina Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "East Carolina",
+   "opp": "Coastal",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/45673461271626",
+   "game_id": "401918982",
+   "kickoff": "2026-12-09T19:00:00-05:00",
+   "home": "East Carolina",
+   "away": "Coastal",
+   "dec": 1.377,
+   "american": -265,
+   "game_model": {
+    "game_id": "401918982",
+    "home": "East Carolina",
+    "away": "Coastal",
+    "kickoff": "2026-12-09T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 77.1,
+    "proj_away": 68.3,
+    "proj_margin": 8.9,
+    "proj_total": 145.4,
+    "home_win_prob": 0.79,
+    "model": "FULL",
+    "slope": 7.62,
+    "matchup_x": 0.768,
+    "home_em": -3.0,
+    "away_em": -8.6,
+    "home_t": 69.4,
+    "away_t": 69.1,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.36,
+     "b": 3.25
+    },
+    {
+     "book": "fanduel",
+     "a": 1.377,
+     "b": 3.15
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.341,
+     "b": 3.41
+    }
+   ],
+   "model_prob": 0.79,
+   "model_edge": 9.42,
+   "model_edge_txt": "+9.4%",
+   "cheat_side": "home",
+   "pinnacle_line": "East Carolina -293 / Coastal +241",
+   "fair_prob": 0.7177,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.7177,
+    0.7307
+   ],
+   "devig_all": {
+    "multiplicative": 0.7177,
+    "additive": 0.7262,
+    "power": 0.7307
+   },
+   "ev_pct": -1.17,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.09,
+   "trusted_prob": 0.7194,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -2.92,
+   "pinn_dec": 1.341
+  },
+  {
    "kind": "spread",
    "week": "2026-12-09",
    "player": "American @ G Washington",
@@ -3894,88 +3981,6 @@
    "tier": "single",
    "second_ev": -3.73,
    "pinn_dec": 1.549
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-09",
-   "player": "Coastal @ East Carolina",
-   "pkey": "401918982",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "East Carolina Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "East Carolina",
-   "opp": "Coastal",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/81984310550235",
-   "game_id": "401918982",
-   "kickoff": "2026-12-09T19:00:00-05:00",
-   "home": "East Carolina",
-   "away": "Coastal",
-   "dec": 1.36,
-   "american": -278,
-   "game_model": {
-    "game_id": "401918982",
-    "home": "East Carolina",
-    "away": "Coastal",
-    "kickoff": "2026-12-09T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 77.1,
-    "proj_away": 68.3,
-    "proj_margin": 8.9,
-    "proj_total": 145.4,
-    "home_win_prob": 0.79,
-    "model": "FULL",
-    "slope": 7.62,
-    "matchup_x": 0.768,
-    "home_em": -3.0,
-    "away_em": -8.6,
-    "home_t": 69.4,
-    "away_t": 69.1,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.36,
-     "b": 3.25
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.341,
-     "b": 3.41
-    }
-   ],
-   "model_prob": 0.79,
-   "model_edge": 8.5,
-   "model_edge_txt": "+8.5%",
-   "cheat_side": "home",
-   "pinnacle_line": "East Carolina -293 / Coastal +241",
-   "fair_prob": 0.7177,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.7177,
-    0.7307
-   ],
-   "devig_all": {
-    "multiplicative": 0.7177,
-    "additive": 0.7262,
-    "power": 0.7307
-   },
-   "ev_pct": -2.39,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -6.63,
-   "trusted_prob": 0.7213,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.341
   },
   {
    "kind": "spread",
@@ -6287,5 +6292,5 @@
   "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-09T07:00:00-05:00"
+ "odds_as_of": "2026-12-09T07:00:48-05:00"
 }
