@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-09T17:05:18-05:00",
+ "generated_at": "2026-12-09T17:15:45-05:00",
  "season": 2027,
  "week": "2026-12-09",
  "day": "2026-12-09",
  "next_kickoff": "2026-12-09T18:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 192,
+  "book_game_lines": 194,
   "book_unmatched": 15,
   "book_unmatched_games": [
    "Air Force @ Austin Peay",
@@ -1856,7 +1856,113 @@
   }
  ],
  "combined": [],
- "ev": [],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-09",
+   "player": "Northeastern @ Boston College",
+   "pkey": "401909558",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Boston College -14.5",
+   "line": -14.5,
+   "side": "home",
+   "team": "Boston College",
+   "opp": "Northeastern",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/273230919700552",
+   "game_id": "401909558",
+   "kickoff": "2026-12-09T21:00:00-05:00",
+   "home": "Boston College",
+   "away": "Northeastern",
+   "dec": 1.833,
+   "american": -120,
+   "game_model": {
+    "game_id": "401909558",
+    "home": "Boston College",
+    "away": "Northeastern",
+    "kickoff": "2026-12-09T21:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 78.5,
+    "proj_away": 63.1,
+    "proj_margin": 15.4,
+    "proj_total": 141.6,
+    "home_win_prob": 0.919,
+    "model": "FULL",
+    "slope": 7.62,
+    "matchup_x": 1.624,
+    "home_em": 9.2,
+    "away_em": -4.0,
+    "home_t": 62.0,
+    "away_t": 70.4,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.833,
+     "b": 1.98
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.73,
+     "b": 2.15
+    }
+   ],
+   "model_prob": 0.533,
+   "model_edge": 0.9,
+   "model_edge_txt": "+0.9 pts \u00b7 PASS",
+   "cheat_side": null,
+   "cbb_tier": "PASS",
+   "pinnacle_line": "Boston College -14.5 -137 / Northeastern +14.5 115",
+   "fair_prob": 0.5541,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5541,
+    0.5576
+   ],
+   "devig_all": {
+    "multiplicative": 0.5541,
+    "additive": 0.5565,
+    "power": 0.5576
+   },
+   "ev_pct": 1.57,
+   "min_ev": 1.52,
+   "units": 0.25,
+   "base_units": 0.37716117374785196,
+   "kelly_pct": 1.89,
+   "trusted_prob": 0.5524,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.73,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 175,
+    "days": 8,
+    "ev_vs_close": -0.34,
+    "roi_pct": -10.3
+   },
+   "sizing": {
+    "base": 0.38,
+    "conf": 0.38,
+    "conf_why": [
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.14
+   },
+   "exp_profit_units": 0.004
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -2081,8 +2187,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.667,
-     "b": 2.26
+     "a": 1.641,
+     "b": 2.3
     },
     {
      "book": "pinnacle",
@@ -2116,7 +2222,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.79,
+   "second_ev": -3.87,
    "pinn_dec": 2.33
   },
   {
@@ -2951,6 +3057,11 @@
      "b": 1.645
     },
     {
+     "book": "fanduel",
+     "a": 2.25,
+     "b": 1.667
+    },
+    {
      "book": "pinnacle",
      "a": 2.32,
      "b": 1.649
@@ -2982,7 +3093,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -4.1,
    "pinn_dec": 2.32
   },
   {
@@ -3115,6 +3226,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.98,
+     "b": 1.847
+    },
+    {
      "book": "fanduel",
      "a": 1.952,
      "b": 1.87
@@ -3152,7 +3268,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.25,
    "pinn_dec": 1.84
   },
   {
@@ -4166,87 +4282,91 @@
    "pinn_dec": 1.193
   },
   {
-   "kind": "spread",
+   "kind": "total",
    "week": "2026-12-09",
-   "player": "Utah State @ BYU",
-   "pkey": "401921743",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Utah State +5.5",
-   "line": -5.5,
-   "side": "away",
-   "team": "Utah State",
-   "opp": "BYU",
+   "player": "E Michigan @ Toledo",
+   "pkey": "401911045",
+   "stat": "total",
+   "stat_label": "Total",
+   "title": "Under 144.5",
+   "line": 144.5,
+   "side": "under",
+   "team": null,
+   "opp": null,
    "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/225149033488604",
-   "game_id": "401921743",
-   "kickoff": "2026-12-09T22:00:00-05:00",
-   "home": "BYU",
-   "away": "Utah State",
-   "dec": 1.87,
-   "american": -115,
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/211674882031817",
+   "game_id": "401911045",
+   "kickoff": "2026-12-09T19:00:00-05:00",
+   "home": "Toledo",
+   "away": "E Michigan",
+   "dec": 1.926,
+   "american": -108,
    "game_model": {
-    "game_id": "401921743",
-    "home": "BYU",
-    "away": "Utah State",
-    "kickoff": "2026-12-09T22:00:00-05:00",
+    "game_id": "401911045",
+    "home": "Toledo",
+    "away": "E Michigan",
+    "kickoff": "2026-12-09T19:00:00-05:00",
     "neutral": false,
     "non_d1": null,
-    "proj_home": 81.1,
-    "proj_away": 83.0,
-    "proj_margin": -1.9,
-    "proj_total": 164.1,
-    "home_win_prob": 0.431,
+    "proj_home": 64.8,
+    "proj_away": 72.3,
+    "proj_margin": -7.5,
+    "proj_total": 137.2,
+    "home_win_prob": 0.248,
     "model": "FULL",
     "slope": 7.62,
-    "matchup_x": -0.644,
-    "home_em": 22.6,
-    "away_em": 22.9,
-    "home_t": 70.9,
-    "away_t": 69.9,
+    "matchup_x": -1.375,
+    "home_em": -2.7,
+    "away_em": -2.8,
+    "home_t": 70.3,
+    "away_t": 64.9,
     "league_avg": 106.6
    },
    "books": [
     {
      "book": "draftkings",
-     "a": 1.952,
-     "b": 1.87
+     "a": 1.901,
+     "b": 1.926
+    },
+    {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
     },
     {
      "book": "pinnacle",
-     "a": 2.0,
-     "b": 1.84
+     "a": 1.98,
+     "b": 1.833
     }
    ],
-   "model_prob": 0.749,
-   "model_edge": 7.4,
-   "model_edge_txt": "+7.4 pts \u00b7 STRONG",
-   "cheat_side": "away",
-   "cbb_tier": "STRONG",
-   "pinnacle_line": "BYU -5.5 100 / Utah State +5.5 -119",
-   "fair_prob": 0.5208,
+   "model_prob": 0.687,
+   "model_edge": 7.3,
+   "model_edge_txt": "+7.3 pts",
+   "cheat_side": "under",
+   "pinnacle_line": "144.5 o-102/u-120",
+   "fair_prob": 0.5193,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5208,
-    0.5222
+    0.5193,
+    0.5208
    ],
    "devig_all": {
-    "multiplicative": 0.5208,
-    "additive": 0.5217,
-    "power": 0.5222
+    "multiplicative": 0.5193,
+    "additive": 0.5203,
+    "power": 0.5208
    },
-   "ev_pct": -2.6,
-   "min_ev": 1.64,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -2.99,
-   "trusted_prob": 0.5236,
+   "ev_pct": 0.01,
+   "min_ev": 1.82,
+   "units": 0.002718901291984236,
+   "base_units": 0.002718901291984236,
+   "kelly_pct": 0.01,
+   "trusted_prob": 0.5193,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.84
+   "second_ev": -3.7,
+   "pinn_dec": 1.833
   },
   {
    "kind": "spread",
@@ -4651,91 +4771,87 @@
    "cheat_side": "home"
   },
   {
-   "kind": "total",
+   "kind": "spread",
    "week": "2026-12-09",
-   "player": "E Michigan @ Toledo",
-   "pkey": "401911045",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Under 143.5",
-   "line": 143.5,
-   "side": "under",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/103892498158735",
-   "game_id": "401911045",
-   "kickoff": "2026-12-09T19:00:00-05:00",
-   "home": "Toledo",
-   "away": "E Michigan",
-   "dec": 1.935,
-   "american": -107,
+   "player": "Utah State @ BYU",
+   "pkey": "401921743",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Utah State +4.5",
+   "line": -4.5,
+   "side": "away",
+   "team": "Utah State",
+   "opp": "BYU",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/218924153336086",
+   "game_id": "401921743",
+   "kickoff": "2026-12-09T22:00:00-05:00",
+   "home": "BYU",
+   "away": "Utah State",
+   "dec": 1.943,
+   "american": -106,
    "game_model": {
-    "game_id": "401911045",
-    "home": "Toledo",
-    "away": "E Michigan",
-    "kickoff": "2026-12-09T19:00:00-05:00",
+    "game_id": "401921743",
+    "home": "BYU",
+    "away": "Utah State",
+    "kickoff": "2026-12-09T22:00:00-05:00",
     "neutral": false,
     "non_d1": null,
-    "proj_home": 64.8,
-    "proj_away": 72.3,
-    "proj_margin": -7.5,
-    "proj_total": 137.2,
-    "home_win_prob": 0.248,
+    "proj_home": 81.1,
+    "proj_away": 83.0,
+    "proj_margin": -1.9,
+    "proj_total": 164.1,
+    "home_win_prob": 0.431,
     "model": "FULL",
     "slope": 7.62,
-    "matchup_x": -1.375,
-    "home_em": -2.7,
-    "away_em": -2.8,
-    "home_t": 70.3,
-    "away_t": 64.9,
+    "matchup_x": -0.644,
+    "home_em": 22.6,
+    "away_em": 22.9,
+    "home_t": 70.9,
+    "away_t": 69.9,
     "league_avg": 106.6
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.885,
-     "b": 1.935
-    },
-    {
      "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
+     "a": 1.877,
+     "b": 1.943
     },
     {
      "book": "pinnacle",
-     "a": 1.893,
-     "b": 1.926
+     "a": 1.813,
+     "b": 2.03
     }
    ],
-   "model_prob": 0.663,
-   "model_edge": 6.3,
-   "model_edge_txt": "+6.3 pts",
-   "cheat_side": "under",
-   "pinnacle_line": "143.5 o-112/u-108",
-   "fair_prob": 0.4954,
+   "model_prob": 0.72,
+   "model_edge": 6.4,
+   "model_edge_txt": "+6.4 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "BYU -4.5 -123 / Utah State +4.5 103",
+   "fair_prob": 0.4699,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4954,
-    0.4957
+    0.4699,
+    0.4718
    ],
    "devig_all": {
-    "multiplicative": 0.4957,
-    "additive": 0.4955,
-    "power": 0.4954
+    "multiplicative": 0.4718,
+    "additive": 0.4705,
+    "power": 0.4699
    },
-   "ev_pct": -4.15,
-   "min_ev": 1.85,
+   "ev_pct": -8.7,
+   "min_ev": 1.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.43,
-   "trusted_prob": 0.4997,
+   "kelly_pct": -9.23,
+   "trusted_prob": 0.4788,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.25,
-   "pinn_dec": 1.926
+   "second_ev": null,
+   "pinn_dec": 2.03
   },
   {
    "kind": "ml",
@@ -4923,8 +5039,8 @@
    "side": "away",
    "team": "Rider",
    "opp": "Georgetown",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/260148477692559",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/131937846572453",
    "game_id": "401909519",
    "kickoff": "2026-12-09T18:30:00-05:00",
    "home": "Georgetown",
@@ -4955,8 +5071,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.917,
-     "b": 1.901
+     "a": 1.862,
+     "b": 1.952
     },
     {
      "book": "fanduel",
@@ -4996,7 +5112,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.99,
+   "second_ev": -4.64,
    "pinn_dec": 1.926
   },
   {
@@ -6141,8 +6257,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
+  "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-09T17:05:18-05:00"
+ "odds_as_of": "2026-12-09T17:15:45-05:00"
 }
