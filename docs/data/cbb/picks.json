@@ -1,14 +1,14 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-09T21:16:49-05:00",
+ "generated_at": "2026-12-09T21:27:08-05:00",
  "season": 2027,
  "week": "2026-12-09",
  "day": "2026-12-09",
  "next_kickoff": "2026-12-09T21:30:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 24,
-  "book_unmatched": 17,
+  "book_game_lines": 22,
+  "book_unmatched": 20,
   "book_unmatched_games": [
    "Air Force @ Austin Peay",
    "Bryant @ Fordham",
@@ -19,12 +19,15 @@
    "Long Beach State @ Illinois State",
    "Loyola Chicago @ Howard",
    "MD Eastern Shore @ Virginia Tech",
+   "Maryland-Eastern Shore @ Virginia Tech",
    "Mount Saint Marys @ Coppin State",
+   "Mt. St. Mary's @ Coppin State",
    "Nicholls @ Rice",
    "Nicholls State @ Rice",
    "SE Louisiana @ California",
    "Southern Miss @ McNeese",
    "UNC Asheville @ Saint Thomas MN",
+   "UNC Asheville @ St Thomas",
    "Vermont @ Merrimack",
    "William & Mary @ Delaware"
   ],
@@ -714,7 +717,114 @@
   }
  ],
  "combined": [],
- "ev": [],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-09",
+   "player": "Prairie View @ Pepperdine",
+   "pkey": "401926120",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Prairie View +20.5",
+   "line": -20.5,
+   "side": "away",
+   "team": "Prairie View",
+   "opp": "Pepperdine",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/17340245291702",
+   "game_id": "401926120",
+   "kickoff": "2026-12-09T21:30:00-05:00",
+   "home": "Pepperdine",
+   "away": "Prairie View",
+   "dec": 1.909,
+   "american": -110,
+   "game_model": {
+    "game_id": "401926120",
+    "home": "Pepperdine",
+    "away": "Prairie View",
+    "kickoff": "2026-12-09T21:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 87.8,
+    "proj_away": 59.3,
+    "proj_margin": 28.5,
+    "proj_total": 147.1,
+    "home_win_prob": 0.995,
+    "model": "FULL",
+    "slope": 7.62,
+    "matchup_x": 3.348,
+    "home_em": 0.2,
+    "away_em": -10.9,
+    "home_t": 67.3,
+    "away_t": 68.8,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.909,
+     "b": 1.909
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.14,
+     "b": 1.735
+    }
+   ],
+   "model_prob": 0.234,
+   "model_edge": -8.0,
+   "model_edge_txt": "-8.0 pts",
+   "cheat_side": null,
+   "cbb_tier": null,
+   "pinnacle_line": "Pepperdine -20.5 114 / Prairie View +20.5 -136",
+   "fair_prob": 0.5523,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5523,
+    0.5557
+   ],
+   "devig_all": {
+    "multiplicative": 0.5523,
+    "additive": 0.5545,
+    "power": 0.5557
+   },
+   "ev_pct": 5.43,
+   "min_ev": 1.76,
+   "units": 0.25,
+   "base_units": 1.19385357890628,
+   "kelly_pct": 5.97,
+   "trusted_prob": 0.5466,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.735,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 175,
+    "days": 8,
+    "ev_vs_close": -0.34,
+    "roi_pct": -10.3
+   },
+   "sizing": {
+    "base": 1.19,
+    "conf": 0.22,
+    "conf_why": [
+     "matchup points the other way",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.27
+   },
+   "exp_profit_units": 0.014
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -810,8 +920,8 @@
    "pkey": "401926120",
    "stat": "spread",
    "stat_label": "Spread",
-   "title": "Pepperdine -19.5",
-   "line": -19.5,
+   "title": "Pepperdine -20.5",
+   "line": -20.5,
    "side": "home",
    "team": "Pepperdine",
    "opp": "Prairie View",
@@ -846,50 +956,45 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.885,
-     "b": 1.935
-    },
-    {
      "book": "fanduel",
      "a": 1.909,
      "b": 1.909
     },
     {
      "book": "pinnacle",
-     "a": 1.943,
-     "b": 1.901
+     "a": 2.14,
+     "b": 1.735
     }
    ],
-   "model_prob": 0.793,
-   "model_edge": 9.0,
-   "model_edge_txt": "+9.0 pts \u00b7 STRONG",
+   "model_prob": 0.766,
+   "model_edge": 8.0,
+   "model_edge_txt": "+8.0 pts \u00b7 STRONG",
    "cheat_side": "home",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "Pepperdine -19.5 -106 / Prairie View +19.5 -111",
-   "fair_prob": 0.4942,
+   "pinnacle_line": "Pepperdine -20.5 114 / Prairie View +20.5 -136",
+   "fair_prob": 0.4443,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4942,
-    0.4945
+    0.4443,
+    0.4477
    ],
    "devig_all": {
-    "multiplicative": 0.4945,
-    "additive": 0.4943,
-    "power": 0.4942
+    "multiplicative": 0.4477,
+    "additive": 0.4455,
+    "power": 0.4443
    },
-   "ev_pct": -5.66,
+   "ev_pct": -15.18,
    "min_ev": 1.76,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.22,
-   "trusted_prob": 0.5001,
+   "kelly_pct": -16.7,
+   "trusted_prob": 0.4602,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.3,
-   "pinn_dec": 1.943
+   "second_ev": null,
+   "pinn_dec": 2.14
   },
   {
    "kind": "ml",
@@ -1110,8 +1215,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.029,
-     "b": 15.0
+     "a": 1.022,
+     "b": 17.0
     }
    ],
    "model_prob": 0.995,
@@ -1292,8 +1397,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
+  "ev": 0.25,
   "combined": 0
  },
- "odds_as_of": "2026-12-09T21:16:49-05:00"
+ "odds_as_of": "2026-12-09T21:27:08-05:00"
 }
