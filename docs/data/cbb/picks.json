@@ -1,36 +1,39 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-09T20:24:54-05:00",
+ "generated_at": "2026-12-09T20:35:18-05:00",
  "season": 2027,
  "week": "2026-12-09",
  "day": "2026-12-09",
- "next_kickoff": "2026-12-09T20:30:00-05:00",
+ "next_kickoff": "2026-12-09T21:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 58,
-  "book_unmatched": 17,
+  "book_game_lines": 46,
+  "book_unmatched": 20,
   "book_unmatched_games": [
    "Air Force @ Austin Peay",
    "Bryant @ Fordham",
    "CSU Fullerton @ Idaho State",
    "Cal State Fullerton @ Idaho State",
+   "Duquesne @ Robert Morris",
    "Iowa State @ Iowa",
    "Lamar @ Portland",
    "Long Beach State @ Illinois State",
    "Loyola Chicago @ Howard",
    "MD Eastern Shore @ Virginia Tech",
+   "Michigan State @ Maryland",
    "Mount Saint Marys @ Coppin State",
    "Nicholls @ Rice",
    "Nicholls State @ Rice",
+   "Robert Morris @ Duquesne",
    "SE Louisiana @ California",
    "Southern Miss @ McNeese",
    "UNC Asheville @ Saint Thomas MN",
    "Vermont @ Merrimack",
    "William & Mary @ Delaware"
   ],
-  "pinnacle_game_lines": 160,
-  "pinnacle_unmatched": 10,
-  "pinnacle_as_of": "2026-12-09T20:14:30-05:00"
+  "pinnacle_game_lines": 141,
+  "pinnacle_unmatched": 5,
+  "pinnacle_as_of": "2026-12-09T20:35:18-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -555,16 +558,6 @@
  },
  "games": [
   {
-   "game_id": "401921688",
-   "label": "Duquesne @ Robert Morris",
-   "kickoff": "2026-12-09T20:30:00-05:00"
-  },
-  {
-   "game_id": "401921886",
-   "label": "Michigan St @ Maryland",
-   "kickoff": "2026-12-09T20:30:00-05:00"
-  },
-  {
    "game_id": "401937682",
    "label": "West Oregon @ Oregon",
    "kickoff": "2026-12-09T21:00:00-05:00"
@@ -621,48 +614,6 @@
   }
  ],
  "game_model": [
-  {
-   "game_id": "401921688",
-   "home": "Robert Morris",
-   "away": "Duquesne",
-   "kickoff": "2026-12-09T20:30:00-05:00",
-   "neutral": true,
-   "non_d1": null,
-   "proj_home": 60.3,
-   "proj_away": 73.0,
-   "proj_margin": -12.7,
-   "proj_total": 133.4,
-   "home_win_prob": 0.124,
-   "model": "FULL",
-   "slope": 7.62,
-   "matchup_x": -1.671,
-   "home_em": -9.8,
-   "away_em": 1.7,
-   "home_t": 66.9,
-   "away_t": 65.4,
-   "league_avg": 106.6
-  },
-  {
-   "game_id": "401921886",
-   "home": "Maryland",
-   "away": "Michigan St",
-   "kickoff": "2026-12-09T20:30:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 70.7,
-   "proj_away": 76.3,
-   "proj_margin": -5.6,
-   "proj_total": 147.0,
-   "home_win_prob": 0.306,
-   "model": "FULL",
-   "slope": 7.62,
-   "matchup_x": -1.127,
-   "home_em": 13.5,
-   "away_em": 23.6,
-   "home_t": 68.0,
-   "away_t": 68.0,
-   "league_avg": 106.6
-  },
   {
    "game_id": "401937682",
    "home": "Oregon",
@@ -1127,38 +1078,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.877,
-     "b": 1.943
+     "a": 1.862,
+     "b": 1.962
     }
    ],
    "model_prob": 0.701,
    "model_edge": 7.9,
    "model_edge_txt": "+7.9 pts",
    "cheat_side": "under",
-   "pinnacle_line": "136.5 o-114/u-106",
-   "fair_prob": 0.4907,
+   "pinnacle_line": "136.5 o-116/u-104",
+   "fair_prob": 0.486,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4907,
-    0.4914
+    0.486,
+    0.4869
    ],
    "devig_all": {
-    "multiplicative": 0.4914,
-    "additive": 0.491,
-    "power": 0.4907
+    "multiplicative": 0.4869,
+    "additive": 0.4863,
+    "power": 0.486
    },
-   "ev_pct": -6.32,
+   "ev_pct": -7.22,
    "min_ev": 1.76,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.95,
-   "trusted_prob": 0.4974,
+   "kelly_pct": -7.95,
+   "trusted_prob": 0.4936,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.3,
-   "pinn_dec": 1.943
+   "pinn_dec": 1.962
   },
   {
    "kind": "ml",
@@ -1246,151 +1197,6 @@
    "tier": "single",
    "second_ev": -10.07,
    "pinn_dec": 7.8
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-09",
-   "player": "Michigan St @ Maryland",
-   "pkey": "401921886",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Michigan St Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Michigan St",
-   "opp": "Maryland",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/190208736650407",
-   "game_id": "401921886",
-   "kickoff": "2026-12-09T20:30:00-05:00",
-   "home": "Maryland",
-   "away": "Michigan St",
-   "dec": 1.549,
-   "american": -182,
-   "game_model": {
-    "game_id": "401921886",
-    "home": "Maryland",
-    "away": "Michigan St",
-    "kickoff": "2026-12-09T20:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 70.7,
-    "proj_away": 76.3,
-    "proj_margin": -5.6,
-    "proj_total": 147.0,
-    "home_win_prob": 0.306,
-    "model": "FULL",
-    "slope": 7.62,
-    "matchup_x": -1.127,
-    "home_em": 13.5,
-    "away_em": 23.6,
-    "home_t": 68.0,
-    "away_t": 68.0,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 2.55,
-     "b": 1.532
-    },
-    {
-     "book": "fanduel",
-     "a": 2.52,
-     "b": 1.549
-    }
-   ],
-   "model_prob": 0.694,
-   "model_edge": 7.47,
-   "model_edge_txt": "+7.5%",
-   "cheat_side": "away"
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-09",
-   "player": "Duquesne @ Robert Morris",
-   "pkey": "401921688",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Duquesne Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Duquesne",
-   "opp": "Robert Morris",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/124895358081672",
-   "game_id": "401921688",
-   "kickoff": "2026-12-09T20:30:00-05:00",
-   "home": "Robert Morris",
-   "away": "Duquesne",
-   "dec": 1.2,
-   "american": -500,
-   "game_model": {
-    "game_id": "401921688",
-    "home": "Robert Morris",
-    "away": "Duquesne",
-    "kickoff": "2026-12-09T20:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 60.3,
-    "proj_away": 73.0,
-    "proj_margin": -12.7,
-    "proj_total": 133.4,
-    "home_win_prob": 0.124,
-    "model": "FULL",
-    "slope": 7.62,
-    "matchup_x": -1.671,
-    "home_em": -9.8,
-    "away_em": 1.7,
-    "home_t": 66.9,
-    "away_t": 65.4,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 4.85,
-     "b": 1.2
-    },
-    {
-     "book": "draftkings",
-     "a": 5.27,
-     "b": 1.179
-    },
-    {
-     "book": "pinnacle",
-     "a": 5.03,
-     "b": 1.191
-    }
-   ],
-   "model_prob": 0.876,
-   "model_edge": 7.43,
-   "model_edge_txt": "+7.4%",
-   "cheat_side": "away",
-   "pinnacle_line": "Robert Morris +403 / Duquesne -524",
-   "fair_prob": 0.8086,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.8086,
-    0.8271
-   ],
-   "devig_all": {
-    "multiplicative": 0.8086,
-    "additive": 0.8204,
-    "power": 0.8271
-   },
-   "ev_pct": -2.97,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -14.87,
-   "trusted_prob": 0.8135,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -1.94,
-   "pinn_dec": 1.191
   },
   {
    "kind": "spread",
@@ -1588,37 +1394,37 @@
     {
      "book": "pinnacle",
      "a": 1.087,
-     "b": 8.44
+     "b": 8.43
     }
    ],
    "model_prob": 0.174,
    "model_edge": 5.3,
    "model_edge_txt": "+5.3%",
    "cheat_side": "away",
-   "pinnacle_line": "Utah -1149 / CA Baptist +744",
+   "pinnacle_line": "Utah -1149 / CA Baptist +743",
    "fair_prob": 0.0899,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
     0.0899,
-    0.1141
+    0.1142
    ],
    "devig_all": {
-    "multiplicative": 0.1141,
+    "multiplicative": 0.1142,
     "additive": 0.0993,
     "power": 0.0899
    },
-   "ev_pct": -28.07,
+   "ev_pct": -28.04,
    "min_ev": 10.0,
    "units": 0.0,
    "base_units": 0.0,
    "kelly_pct": -4.01,
-   "trusted_prob": 0.0969,
+   "trusted_prob": 0.097,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -18.56,
-   "pinn_dec": 8.44
+   "pinn_dec": 8.43
   },
   {
    "kind": "spread",
@@ -1711,94 +1517,6 @@
   {
    "kind": "spread",
    "week": "2026-12-09",
-   "player": "Duquesne @ Robert Morris",
-   "pkey": "401921688",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Duquesne -9.5",
-   "line": 9.5,
-   "side": "away",
-   "team": "Duquesne",
-   "opp": "Robert Morris",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/215602102536118",
-   "game_id": "401921688",
-   "kickoff": "2026-12-09T20:30:00-05:00",
-   "home": "Robert Morris",
-   "away": "Duquesne",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401921688",
-    "home": "Robert Morris",
-    "away": "Duquesne",
-    "kickoff": "2026-12-09T20:30:00-05:00",
-    "neutral": true,
-    "non_d1": null,
-    "proj_home": 60.3,
-    "proj_away": 73.0,
-    "proj_margin": -12.7,
-    "proj_total": 133.4,
-    "home_win_prob": 0.124,
-    "model": "FULL",
-    "slope": 7.62,
-    "matchup_x": -1.671,
-    "home_em": -9.8,
-    "away_em": 1.7,
-    "home_t": 66.9,
-    "away_t": 65.4,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.962,
-     "b": 1.847
-    },
-    {
-     "book": "draftkings",
-     "a": 1.952,
-     "b": 1.87
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.952,
-     "b": 1.885
-    }
-   ],
-   "model_prob": 0.614,
-   "model_edge": 3.2,
-   "model_edge_txt": "+3.2 pts \u00b7 GOOD",
-   "cheat_side": "away",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Robert Morris +9.5 -105 / Duquesne -9.5 -113",
-   "fair_prob": 0.5087,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5087,
-    0.5093
-   ],
-   "devig_all": {
-    "multiplicative": 0.5087,
-    "additive": 0.5091,
-    "power": 0.5093
-   },
-   "ev_pct": -4.87,
-   "min_ev": 1.64,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.59,
-   "trusted_prob": 0.5139,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.68,
-   "pinn_dec": 1.885
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-09",
    "player": "CA Baptist @ Utah",
    "pkey": "401920346",
    "stat": "spread",
@@ -1883,60 +1601,6 @@
    "tier": "single",
    "second_ev": -4.09,
    "pinn_dec": 1.926
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-09",
-   "player": "Michigan St @ Maryland",
-   "pkey": "401921886",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Michigan St -3.5",
-   "line": 3.5,
-   "side": "away",
-   "team": "Michigan St",
-   "opp": "Maryland",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/215634808665576",
-   "game_id": "401921886",
-   "kickoff": "2026-12-09T20:30:00-05:00",
-   "home": "Maryland",
-   "away": "Michigan St",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401921886",
-    "home": "Maryland",
-    "away": "Michigan St",
-    "kickoff": "2026-12-09T20:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 70.7,
-    "proj_away": 76.3,
-    "proj_margin": -5.6,
-    "proj_total": 147.0,
-    "home_win_prob": 0.306,
-    "model": "FULL",
-    "slope": 7.62,
-    "matchup_x": -1.127,
-    "home_em": 13.5,
-    "away_em": 23.6,
-    "home_t": 68.0,
-    "away_t": 68.0,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.943,
-     "b": 1.87
-    }
-   ],
-   "model_prob": 0.576,
-   "model_edge": 2.1,
-   "model_edge_txt": "+2.1 pts \u00b7 LEAN",
-   "cheat_side": "away",
-   "cbb_tier": "LEAN"
   }
  ],
  "matchups": [],
@@ -1944,5 +1608,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-09T20:24:54-05:00"
+ "odds_as_of": "2026-12-09T20:35:18-05:00"
 }
