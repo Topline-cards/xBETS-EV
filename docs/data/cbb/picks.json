@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-11T08:53:16-05:00",
+ "generated_at": "2026-12-11T09:03:39-05:00",
  "season": 2027,
  "week": "2026-12-11",
  "day": "2026-12-11",
  "next_kickoff": "2026-12-11T12:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 80,
+  "book_game_lines": 83,
   "book_unmatched": 8,
   "book_unmatched_games": [
    "Gonzaga @ Creighton",
@@ -21,7 +21,7 @@
   ],
   "pinnacle_game_lines": 124,
   "pinnacle_unmatched": 2,
-  "pinnacle_as_of": "2026-12-11T08:42:51-05:00"
+  "pinnacle_as_of": "2026-12-11T09:03:39-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -1179,14 +1179,14 @@
    "side": "away",
    "team": "NC Central",
    "opp": "Drake",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/52264164168553",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/171252255100546",
    "game_id": "401927355",
    "kickoff": "2026-12-11T19:30:00-05:00",
    "home": "Drake",
    "away": "NC Central",
-   "dec": 12.6,
-   "american": 1160,
+   "dec": 13.8,
+   "american": 1280,
    "game_model": {
     "game_id": "401927355",
     "home": "Drake",
@@ -1210,14 +1210,19 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.045,
+     "b": 13.8
+    },
+    {
      "book": "fanduel",
      "a": 1.036,
      "b": 12.6
     }
    ],
    "model_prob": 0.283,
-   "model_edge": 20.7,
-   "model_edge_txt": "+20.7%",
+   "model_edge": 21.26,
+   "model_edge_txt": "+21.3%",
    "cheat_side": "away"
   },
   {
@@ -1368,6 +1373,64 @@
   {
    "kind": "ml",
    "week": "2026-12-11",
+   "player": "Lamar @ Oregon St",
+   "pkey": "401925016",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Lamar Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Lamar",
+   "opp": "Oregon St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/248914561256075",
+   "game_id": "401925016",
+   "kickoff": "2026-12-11T21:30:00-05:00",
+   "home": "Oregon St",
+   "away": "Lamar",
+   "dec": 8.8,
+   "american": 780,
+   "game_model": {
+    "game_id": "401925016",
+    "home": "Oregon St",
+    "away": "Lamar",
+    "kickoff": "2026-12-11T21:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 90.2,
+    "proj_away": 82.4,
+    "proj_margin": 7.8,
+    "proj_total": 172.6,
+    "home_win_prob": 0.76,
+    "model": "FULL",
+    "slope": 7.58,
+    "matchup_x": 0.629,
+    "home_em": 10.5,
+    "away_em": -1.3,
+    "home_t": 70.4,
+    "away_t": 74.3,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.088,
+     "b": 8.8
+    },
+    {
+     "book": "fanduel",
+     "a": 1.091,
+     "b": 8.2
+    }
+   ],
+   "model_prob": 0.24,
+   "model_edge": 13.0,
+   "model_edge_txt": "+13.0%",
+   "cheat_side": "away"
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-11",
    "player": "Grand Canyon @ Memphis",
    "pkey": "401911402",
    "stat": "ml",
@@ -1451,59 +1514,6 @@
    "tier": "single",
    "second_ev": -2.96,
    "pinn_dec": 2.09
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-11",
-   "player": "Lamar @ Oregon St",
-   "pkey": "401925016",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Lamar Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Lamar",
-   "opp": "Oregon St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/109550577975851",
-   "game_id": "401925016",
-   "kickoff": "2026-12-11T21:30:00-05:00",
-   "home": "Oregon St",
-   "away": "Lamar",
-   "dec": 8.4,
-   "american": 740,
-   "game_model": {
-    "game_id": "401925016",
-    "home": "Oregon St",
-    "away": "Lamar",
-    "kickoff": "2026-12-11T21:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 90.2,
-    "proj_away": 82.4,
-    "proj_margin": 7.8,
-    "proj_total": 172.6,
-    "home_win_prob": 0.76,
-    "model": "FULL",
-    "slope": 7.58,
-    "matchup_x": 0.629,
-    "home_em": 10.5,
-    "away_em": -1.3,
-    "home_t": 70.4,
-    "away_t": 74.3,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "fanduel",
-     "a": 1.083,
-     "b": 8.4
-    }
-   ],
-   "model_prob": 0.24,
-   "model_edge": 12.58,
-   "model_edge_txt": "+12.6%",
-   "cheat_side": "away"
   },
   {
    "kind": "ml",
@@ -1664,6 +1674,11 @@
     "league_avg": 106.6
    },
    "books": [
+    {
+     "book": "draftkings",
+     "a": 1.181,
+     "b": 5.23
+    },
     {
      "book": "fanduel",
      "a": 1.167,
@@ -2149,8 +2164,8 @@
    "side": "away",
    "team": "UNC Greensboro",
    "opp": "NC State",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/158694853571332",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/189966941132920",
    "game_id": "401918963",
    "kickoff": "2026-12-11T19:00:00-05:00",
    "home": "NC State",
@@ -2181,8 +2196,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.87,
-     "b": 1.943
+     "a": 1.926,
+     "b": 1.893
     },
     {
      "book": "fanduel",
@@ -2191,8 +2206,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.794,
-     "b": 2.06
+     "a": 1.909,
+     "b": 1.943
     }
    ],
    "model_prob": 0.755,
@@ -2200,30 +2215,30 @@
    "model_edge_txt": "+7.6 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "NC State -23.5 -126 / UNC Greensboro +23.5 106",
-   "fair_prob": 0.4633,
+   "pinnacle_line": "NC State -23.5 -110 / UNC Greensboro +23.5 -106",
+   "fair_prob": 0.4953,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4633,
-    0.4655
+    0.4953,
+    0.4956
    ],
    "devig_all": {
-    "multiplicative": 0.4655,
-    "additive": 0.464,
-    "power": 0.4633
+    "multiplicative": 0.4956,
+    "additive": 0.4954,
+    "power": 0.4953
    },
-   "ev_pct": -9.99,
+   "ev_pct": -3.76,
    "min_ev": 1.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -10.59,
-   "trusted_prob": 0.4735,
+   "kelly_pct": -3.98,
+   "trusted_prob": 0.4992,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -4.65,
-   "pinn_dec": 2.06
+   "second_ev": -2.01,
+   "pinn_dec": 1.943
   },
   {
    "kind": "spread",
@@ -2314,64 +2329,6 @@
    "pinn_dec": 1.862
   },
   {
-   "kind": "total",
-   "week": "2026-12-11",
-   "player": "Lamar @ Oregon St",
-   "pkey": "401925016",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Over 165.5",
-   "line": 165.5,
-   "side": "over",
-   "team": null,
-   "opp": null,
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/187108228608812",
-   "game_id": "401925016",
-   "kickoff": "2026-12-11T21:30:00-05:00",
-   "home": "Oregon St",
-   "away": "Lamar",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401925016",
-    "home": "Oregon St",
-    "away": "Lamar",
-    "kickoff": "2026-12-11T21:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 90.2,
-    "proj_away": 82.4,
-    "proj_margin": 7.8,
-    "proj_total": 172.6,
-    "home_win_prob": 0.76,
-    "model": "FULL",
-    "slope": 7.58,
-    "matchup_x": 0.629,
-    "home_em": 10.5,
-    "away_em": -1.3,
-    "home_t": 70.4,
-    "away_t": 74.3,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.87,
-     "b": 1.952
-    },
-    {
-     "book": "fanduel",
-     "a": 1.87,
-     "b": 1.952
-    }
-   ],
-   "model_prob": 0.682,
-   "model_edge": 7.1,
-   "model_edge_txt": "+7.1 pts",
-   "cheat_side": "over"
-  },
-  {
    "kind": "spread",
    "week": "2026-12-11",
    "player": "Denver @ UTSA",
@@ -2424,6 +2381,59 @@
    "model_edge_txt": "+6.2 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG"
+  },
+  {
+   "kind": "total",
+   "week": "2026-12-11",
+   "player": "Lamar @ Oregon St",
+   "pkey": "401925016",
+   "stat": "total",
+   "stat_label": "Total",
+   "title": "Over 166.5",
+   "line": 166.5,
+   "side": "over",
+   "team": null,
+   "opp": null,
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/163019056431116",
+   "game_id": "401925016",
+   "kickoff": "2026-12-11T21:30:00-05:00",
+   "home": "Oregon St",
+   "away": "Lamar",
+   "dec": 1.87,
+   "american": -115,
+   "game_model": {
+    "game_id": "401925016",
+    "home": "Oregon St",
+    "away": "Lamar",
+    "kickoff": "2026-12-11T21:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 90.2,
+    "proj_away": 82.4,
+    "proj_margin": 7.8,
+    "proj_total": 172.6,
+    "home_win_prob": 0.76,
+    "model": "FULL",
+    "slope": 7.58,
+    "matchup_x": 0.629,
+    "home_em": 10.5,
+    "away_em": -1.3,
+    "home_t": 70.4,
+    "away_t": 74.3,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "a": 1.87,
+     "b": 1.952
+    }
+   ],
+   "model_prob": 0.658,
+   "model_edge": 6.1,
+   "model_edge_txt": "+6.1 pts",
+   "cheat_side": "over"
   },
   {
    "kind": "spread",
@@ -2528,8 +2538,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.901,
-     "b": 1.917
+     "a": 1.87,
+     "b": 1.943
     },
     {
      "book": "fanduel",
@@ -2891,5 +2901,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-11T08:53:16-05:00"
+ "odds_as_of": "2026-12-11T09:03:39-05:00"
 }
