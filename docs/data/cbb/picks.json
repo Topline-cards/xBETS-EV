@@ -1,19 +1,22 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-11T17:27:54-05:00",
+ "generated_at": "2026-12-11T17:38:33-05:00",
  "season": 2027,
  "week": "2026-12-11",
  "day": "2026-12-11",
  "next_kickoff": "2026-12-11T19:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 75,
-  "book_unmatched": 70,
+  "book_game_lines": 77,
+  "book_unmatched": 83,
   "book_unmatched_games": [
+   "Arkansas State @ Saint Thomas MN",
    "Arkansas State @ St Thomas",
    "Butler @ Providence",
    "CSU Fullerton @ BYU",
+   "Cal State Fullerton @ BYU",
    "Canisius @ Duquesne",
+   "Central Arkansas @ Colorado",
    "Central Michigan @ Eastern Michigan",
    "Clemson @ TCU",
    "Colgate @ Iona",
@@ -26,10 +29,7 @@
    "Florida State @ Texas A&M",
    "GW Revolutionaries @ Boston College",
    "George Washington @ Boston College",
-   "Georgia Tech @ Florida",
-   "Gonzaga @ Creighton",
-   "Hofstra @ Quinnipiac",
-   "IU Indianapolis @ Loyola Chicago"
+   "Georgia Tech @ Florida"
   ],
   "pinnacle_game_lines": 177,
   "pinnacle_unmatched": 1,
@@ -1083,6 +1083,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 3.27,
+     "b": 1.357
+    },
+    {
      "book": "fanduel",
      "a": 3.2,
      "b": 1.364
@@ -1119,7 +1124,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.6,
    "pinn_dec": 1.366
   },
   {
@@ -1717,6 +1722,11 @@
    },
    "books": [
     {
+     "book": "draftkings",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
      "book": "fanduel",
      "a": 1.909,
      "b": 1.909
@@ -1754,7 +1764,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.73,
    "pinn_dec": 1.909
   },
   {
@@ -2034,11 +2044,6 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.926,
-     "b": 1.893
-    },
-    {
      "book": "fanduel",
      "a": 1.877,
      "b": 1.943
@@ -2076,8 +2081,95 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.01,
+   "second_ev": null,
    "pinn_dec": 1.893
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-11",
+   "player": "SC State @ N Kentucky",
+   "pkey": "401925928",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "N Kentucky Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "N Kentucky",
+   "opp": "SC State",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/145622602669957",
+   "game_id": "401925928",
+   "kickoff": "2026-12-11T19:00:00-05:00",
+   "home": "N Kentucky",
+   "away": "SC State",
+   "dec": 1.244,
+   "american": -410,
+   "game_model": {
+    "game_id": "401925928",
+    "home": "N Kentucky",
+    "away": "SC State",
+    "kickoff": "2026-12-11T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 78.2,
+    "proj_away": 67.0,
+    "proj_margin": 11.3,
+    "proj_total": 145.2,
+    "home_win_prob": 0.847,
+    "model": "FULL",
+    "slope": 7.58,
+    "matchup_x": 1.089,
+    "home_em": -9.2,
+    "away_em": -14.0,
+    "home_t": 70.7,
+    "away_t": 71.1,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.242,
+     "b": 4.25
+    },
+    {
+     "book": "fanduel",
+     "a": 1.244,
+     "b": 4.2
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.239,
+     "b": 4.32
+    }
+   ],
+   "model_prob": 0.847,
+   "model_edge": 7.55,
+   "model_edge_txt": "+7.6%",
+   "cheat_side": "home",
+   "pinnacle_line": "N Kentucky -418 / SC State +332",
+   "fair_prob": 0.7771,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.7771,
+    0.7936
+   ],
+   "devig_all": {
+    "multiplicative": 0.7771,
+    "additive": 0.7878,
+    "power": 0.7936
+   },
+   "ev_pct": -3.33,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -13.63,
+   "trusted_prob": 0.7825,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.73,
+   "pinn_dec": 1.239
   },
   {
    "kind": "ml",
@@ -2165,88 +2257,6 @@
    "tier": "single",
    "second_ev": -8.25,
    "pinn_dec": 6.19
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-11",
-   "player": "SC State @ N Kentucky",
-   "pkey": "401925928",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "N Kentucky Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "N Kentucky",
-   "opp": "SC State",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/234920764320644",
-   "game_id": "401925928",
-   "kickoff": "2026-12-11T19:00:00-05:00",
-   "home": "N Kentucky",
-   "away": "SC State",
-   "dec": 1.242,
-   "american": -413,
-   "game_model": {
-    "game_id": "401925928",
-    "home": "N Kentucky",
-    "away": "SC State",
-    "kickoff": "2026-12-11T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 78.2,
-    "proj_away": 67.0,
-    "proj_margin": 11.3,
-    "proj_total": 145.2,
-    "home_win_prob": 0.847,
-    "model": "FULL",
-    "slope": 7.58,
-    "matchup_x": 1.089,
-    "home_em": -9.2,
-    "away_em": -14.0,
-    "home_t": 70.7,
-    "away_t": 71.1,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.242,
-     "b": 4.25
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.239,
-     "b": 4.32
-    }
-   ],
-   "model_prob": 0.847,
-   "model_edge": 7.31,
-   "model_edge_txt": "+7.3%",
-   "cheat_side": "home",
-   "pinnacle_line": "N Kentucky -418 / SC State +332",
-   "fair_prob": 0.7771,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.7771,
-    0.7936
-   ],
-   "devig_all": {
-    "multiplicative": 0.7771,
-    "additive": 0.7878,
-    "power": 0.7936
-   },
-   "ev_pct": -3.48,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -14.39,
-   "trusted_prob": 0.7827,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.239
   },
   {
    "kind": "total",
@@ -3080,6 +3090,11 @@
      "b": 1.926
     },
     {
+     "book": "fanduel",
+     "a": 1.833,
+     "b": 1.98
+    },
+    {
      "book": "pinnacle",
      "a": 1.885,
      "b": 1.971
@@ -3112,7 +3127,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -1.7,
    "pinn_dec": 1.885
   }
  ],
@@ -3121,5 +3136,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-11T17:27:54-05:00"
+ "odds_as_of": "2026-12-11T17:38:33-05:00"
 }
