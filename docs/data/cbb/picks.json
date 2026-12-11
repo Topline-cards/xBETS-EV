@@ -1,29 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-11T11:50:11-05:00",
+ "generated_at": "2026-12-11T12:00:36-05:00",
  "season": 2027,
  "week": "2026-12-11",
  "day": "2026-12-11",
- "next_kickoff": "2026-12-11T12:00:00-05:00",
+ "next_kickoff": "2026-12-11T19:00:00-05:00",
  "status": {
-  "odds_checked": true,
-  "book_game_lines": 83,
-  "book_unmatched": 10,
-  "book_unmatched_games": [
-   "Gonzaga @ Creighton",
-   "Kansas @ Connecticut",
-   "Kansas @ UConn",
-   "Louisville @ Kentucky",
-   "Miami @ Texas",
-   "Miami FL @ Texas",
-   "North Carolina @ Georgetown",
-   "Oklahoma State @ Oklahoma",
-   "St. John's @ Alabama",
-   "St. Johns @ Alabama"
-  ],
-  "pinnacle_game_lines": 177,
-  "pinnacle_unmatched": 1,
-  "pinnacle_as_of": "2026-12-11T11:50:11-05:00"
+  "odds_checked": false,
+  "reason": "no game within 4h"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -548,16 +532,6 @@
  },
  "games": [
   {
-   "game_id": "401926231",
-   "label": "Denver @ UTSA",
-   "kickoff": "2026-12-11T12:00:00-05:00"
-  },
-  {
-   "game_id": "401927372",
-   "label": "Brescia @ Evansville",
-   "kickoff": "2026-12-11T12:00:00-05:00"
-  },
-  {
    "game_id": "401926798",
    "label": "KCU @ Liberty",
    "kickoff": "2026-12-11T19:00:00-05:00"
@@ -634,48 +608,6 @@
   }
  ],
  "game_model": [
-  {
-   "game_id": "401926231",
-   "home": "UTSA",
-   "away": "Denver",
-   "kickoff": "2026-12-11T12:00:00-05:00",
-   "neutral": false,
-   "non_d1": null,
-   "proj_home": 69.7,
-   "proj_away": 73.4,
-   "proj_margin": -3.7,
-   "proj_total": 143.1,
-   "home_win_prob": 0.367,
-   "model": "FULL",
-   "slope": 7.58,
-   "matchup_x": -0.891,
-   "home_em": -9.4,
-   "away_em": -5.5,
-   "home_t": 70.8,
-   "away_t": 65.4,
-   "league_avg": 106.6
-  },
-  {
-   "game_id": "401927372",
-   "home": "Evansville",
-   "away": "Brescia",
-   "kickoff": "2026-12-11T12:00:00-05:00",
-   "neutral": false,
-   "non_d1": "away",
-   "proj_home": 86.4,
-   "proj_away": 55.5,
-   "proj_margin": 30.9,
-   "proj_total": 141.9,
-   "home_win_prob": 0.997,
-   "model": "FULL",
-   "slope": 7.58,
-   "matchup_x": 3.675,
-   "home_em": -5.6,
-   "away_em": -29.1,
-   "home_t": 67.9,
-   "away_t": 68.2,
-   "league_avg": 106.6
-  },
   {
    "game_id": "401926798",
    "home": "Liberty",
@@ -1225,64 +1157,6 @@
    "model_prob": 0.283,
    "model_edge": 21.26,
    "model_edge_txt": "+21.3%",
-   "cheat_side": "away"
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-11",
-   "player": "Denver @ UTSA",
-   "pkey": "401926231",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Denver Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Denver",
-   "opp": "UTSA",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/262608772566218",
-   "game_id": "401926231",
-   "kickoff": "2026-12-11T12:00:00-05:00",
-   "home": "UTSA",
-   "away": "Denver",
-   "dec": 2.04,
-   "american": 104,
-   "game_model": {
-    "game_id": "401926231",
-    "home": "UTSA",
-    "away": "Denver",
-    "kickoff": "2026-12-11T12:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 69.7,
-    "proj_away": 73.4,
-    "proj_margin": -3.7,
-    "proj_total": 143.1,
-    "home_win_prob": 0.367,
-    "model": "FULL",
-    "slope": 7.58,
-    "matchup_x": -0.891,
-    "home_em": -9.4,
-    "away_em": -5.5,
-    "home_t": 70.8,
-    "away_t": 65.4,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.877,
-     "b": 1.943
-    },
-    {
-     "book": "fanduel",
-     "a": 1.794,
-     "b": 2.04
-    }
-   ],
-   "model_prob": 0.633,
-   "model_edge": 16.51,
-   "model_edge_txt": "+16.5%",
    "cheat_side": "away"
   },
   {
@@ -2682,65 +2556,6 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.87
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-11",
-   "player": "Denver @ UTSA",
-   "pkey": "401926231",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Denver +1.5",
-   "line": -1.5,
-   "side": "away",
-   "team": "Denver",
-   "opp": "UTSA",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/236616613103415",
-   "game_id": "401926231",
-   "kickoff": "2026-12-11T12:00:00-05:00",
-   "home": "UTSA",
-   "away": "Denver",
-   "dec": 1.952,
-   "american": -105,
-   "game_model": {
-    "game_id": "401926231",
-    "home": "UTSA",
-    "away": "Denver",
-    "kickoff": "2026-12-11T12:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 69.7,
-    "proj_away": 73.4,
-    "proj_margin": -3.7,
-    "proj_total": 143.1,
-    "home_win_prob": 0.367,
-    "model": "FULL",
-    "slope": 7.58,
-    "matchup_x": -0.891,
-    "home_em": -9.4,
-    "away_em": -5.5,
-    "home_t": 70.8,
-    "away_t": 65.4,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.943,
-     "b": 1.877
-    },
-    {
-     "book": "fanduel",
-     "a": 1.87,
-     "b": 1.952
-    }
-   ],
-   "model_prob": 0.682,
-   "model_edge": 5.2,
-   "model_edge_txt": "+5.2 pts \u00b7 GOOD",
-   "cheat_side": "away",
-   "cbb_tier": "GOOD"
   },
   {
    "kind": "total",
