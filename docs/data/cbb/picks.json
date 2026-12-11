@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-11T09:24:29-05:00",
+ "generated_at": "2026-12-11T09:34:54-05:00",
  "season": 2027,
  "week": "2026-12-11",
  "day": "2026-12-11",
  "next_kickoff": "2026-12-11T12:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 84,
+  "book_game_lines": 83,
   "book_unmatched": 8,
   "book_unmatched_games": [
    "Gonzaga @ Creighton",
@@ -990,8 +990,222 @@
    "league_avg": 106.6
   }
  ],
- "combined": [],
- "ev": [],
+ "combined": [
+  {
+   "kind": "spread",
+   "week": "2026-12-11",
+   "player": "Lamar @ Oregon St",
+   "pkey": "401925016",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Lamar +14.5",
+   "line": -14.5,
+   "side": "away",
+   "team": "Lamar",
+   "opp": "Oregon St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/29495443155192",
+   "game_id": "401925016",
+   "kickoff": "2026-12-11T21:30:00-05:00",
+   "home": "Oregon St",
+   "away": "Lamar",
+   "dec": 1.855,
+   "american": -117,
+   "game_model": {
+    "game_id": "401925016",
+    "home": "Oregon St",
+    "away": "Lamar",
+    "kickoff": "2026-12-11T21:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 90.2,
+    "proj_away": 82.4,
+    "proj_margin": 7.8,
+    "proj_total": 172.6,
+    "home_win_prob": 0.76,
+    "model": "FULL",
+    "slope": 7.58,
+    "matchup_x": 0.629,
+    "home_em": 10.5,
+    "away_em": -1.3,
+    "home_t": 70.4,
+    "away_t": 74.3,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.971,
+     "b": 1.855
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.14,
+     "b": 1.725
+    }
+   ],
+   "model_prob": 0.729,
+   "model_edge": 6.7,
+   "model_edge_txt": "+6.7 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Oregon St -14.5 114 / Lamar +14.5 -138",
+   "fair_prob": 0.5537,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5537,
+    0.5575
+   ],
+   "devig_all": {
+    "multiplicative": 0.5537,
+    "additive": 0.5562,
+    "power": 0.5575
+   },
+   "ev_pct": 2.71,
+   "min_ev": 1.59,
+   "units": 0.25,
+   "base_units": 0.6336669617121737,
+   "kelly_pct": 3.17,
+   "trusted_prob": 0.5508,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.725,
+   "sizing": {
+    "base": 0.63,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.3
+   },
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 204,
+    "days": 9,
+    "ev_vs_close": -0.29,
+    "roi_pct": -4.1
+   },
+   "exp_profit_units": 0.007
+  }
+ ],
+ "ev": [
+  {
+   "kind": "spread",
+   "week": "2026-12-11",
+   "player": "Lamar @ Oregon St",
+   "pkey": "401925016",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Lamar +14.5",
+   "line": -14.5,
+   "side": "away",
+   "team": "Lamar",
+   "opp": "Oregon St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/29495443155192",
+   "game_id": "401925016",
+   "kickoff": "2026-12-11T21:30:00-05:00",
+   "home": "Oregon St",
+   "away": "Lamar",
+   "dec": 1.855,
+   "american": -117,
+   "game_model": {
+    "game_id": "401925016",
+    "home": "Oregon St",
+    "away": "Lamar",
+    "kickoff": "2026-12-11T21:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 90.2,
+    "proj_away": 82.4,
+    "proj_margin": 7.8,
+    "proj_total": 172.6,
+    "home_win_prob": 0.76,
+    "model": "FULL",
+    "slope": 7.58,
+    "matchup_x": 0.629,
+    "home_em": 10.5,
+    "away_em": -1.3,
+    "home_t": 70.4,
+    "away_t": 74.3,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.971,
+     "b": 1.855
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.14,
+     "b": 1.725
+    }
+   ],
+   "model_prob": 0.729,
+   "model_edge": 6.7,
+   "model_edge_txt": "+6.7 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Oregon St -14.5 114 / Lamar +14.5 -138",
+   "fair_prob": 0.5537,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5537,
+    0.5575
+   ],
+   "devig_all": {
+    "multiplicative": 0.5537,
+    "additive": 0.5562,
+    "power": 0.5575
+   },
+   "ev_pct": 2.71,
+   "min_ev": 1.59,
+   "units": 0.25,
+   "base_units": 0.6336669617121737,
+   "kelly_pct": 3.17,
+   "trusted_prob": 0.5508,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.725,
+   "lane": "cbb:spread",
+   "lane_status": "testing",
+   "lane_info": {
+    "graded": 204,
+    "days": 9,
+    "ev_vs_close": -0.29,
+    "roi_pct": -4.1
+   },
+   "sizing": {
+    "base": 0.63,
+    "conf": 0.47,
+    "conf_why": [
+     "cheat sheet agrees",
+     "one sharp source only",
+     "lane still testing"
+    ],
+    "game_bets": 1,
+    "player_bets": 1,
+    "corr": 1.0,
+    "cap": 2.0,
+    "raw": 0.3
+   },
+   "exp_profit_units": 0.007
+  }
+ ],
  "cheat": [
   {
    "kind": "ml",
@@ -1037,8 +1251,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.909,
-     "b": 1.917
+     "a": 1.943,
+     "b": 1.877
     },
     {
      "book": "fanduel",
@@ -1077,7 +1291,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.92,
+   "second_ev": -2.04,
    "pinn_dec": 1.901
   },
   {
@@ -1295,14 +1509,14 @@
    "side": "away",
    "team": "Montana St",
    "opp": "San Diego St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/120751169685811",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/188157491119148",
    "game_id": "401925883",
    "kickoff": "2026-12-11T22:00:00-05:00",
    "home": "San Diego St",
    "away": "Montana St",
-   "dec": 9.0,
-   "american": 800,
+   "dec": 8.6,
+   "american": 760,
    "game_model": {
     "game_id": "401925883",
     "home": "San Diego St",
@@ -1326,11 +1540,6 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.085,
-     "b": 9.0
-    },
-    {
      "book": "fanduel",
      "a": 1.08,
      "b": 8.6
@@ -1342,8 +1551,8 @@
     }
    ],
    "model_prob": 0.256,
-   "model_edge": 14.84,
-   "model_edge_txt": "+14.8%",
+   "model_edge": 14.44,
+   "model_edge_txt": "+14.4%",
    "cheat_side": "away",
    "pinnacle_line": "San Diego St -1176 / Montana St +756",
    "fair_prob": 0.0882,
@@ -1358,16 +1567,16 @@
     "additive": 0.0976,
     "power": 0.0882
    },
-   "ev_pct": -20.66,
+   "ev_pct": -24.19,
    "min_ev": 10.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.58,
-   "trusted_prob": 0.0927,
+   "kelly_pct": -3.18,
+   "trusted_prob": 0.0938,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -23.89,
+   "second_ev": null,
    "pinn_dec": 8.56
   },
   {
@@ -1388,8 +1597,8 @@
    "kickoff": "2026-12-11T21:30:00-05:00",
    "home": "Oregon St",
    "away": "Lamar",
-   "dec": 8.8,
-   "american": 780,
+   "dec": 9.5,
+   "american": 850,
    "game_model": {
     "game_id": "401925016",
     "home": "Oregon St",
@@ -1414,13 +1623,13 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.088,
-     "b": 8.8
+     "a": 1.079,
+     "b": 9.5
     },
     {
      "book": "fanduel",
-     "a": 1.091,
-     "b": 8.2
+     "a": 1.08,
+     "b": 8.6
     },
     {
      "book": "pinnacle",
@@ -1429,8 +1638,8 @@
     }
    ],
    "model_prob": 0.24,
-   "model_edge": 13.0,
-   "model_edge_txt": "+13.0%",
+   "model_edge": 13.8,
+   "model_edge_txt": "+13.8%",
    "cheat_side": "away",
    "pinnacle_line": "Oregon St -1136 / Lamar +707",
    "fair_prob": 0.0919,
@@ -1445,16 +1654,16 @@
     "additive": 0.1024,
     "power": 0.0919
    },
-   "ev_pct": -19.12,
+   "ev_pct": -12.69,
    "min_ev": 10.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -2.45,
-   "trusted_prob": 0.0963,
+   "kelly_pct": -1.49,
+   "trusted_prob": 0.0946,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -17.76,
+   "second_ev": -19.67,
    "pinn_dec": 8.07
   },
   {
@@ -2363,19 +2572,19 @@
    "pkey": "401925883",
    "stat": "spread",
    "stat_label": "Spread",
-   "title": "Montana St +13.5",
-   "line": -13.5,
+   "title": "Montana St +14.5",
+   "line": -14.5,
    "side": "away",
    "team": "Montana St",
    "opp": "San Diego St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/249301135848818",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/35874224258973",
    "game_id": "401925883",
    "kickoff": "2026-12-11T22:00:00-05:00",
    "home": "San Diego St",
    "away": "Montana St",
-   "dec": 1.952,
-   "american": -105,
+   "dec": 1.769,
+   "american": -130,
    "game_model": {
     "game_id": "401925883",
     "home": "San Diego St",
@@ -2400,49 +2609,127 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.885,
-     "b": 1.935
-    },
-    {
-     "book": "fanduel",
-     "a": 1.87,
-     "b": 1.952
+     "a": 1.962,
+     "b": 1.769
     },
     {
      "book": "pinnacle",
-     "a": 1.87,
-     "b": 1.971
+     "a": 2.07,
+     "b": 1.787
     }
    ],
-   "model_prob": 0.717,
-   "model_edge": 6.3,
-   "model_edge_txt": "+6.3 pts \u00b7 STRONG",
+   "model_prob": 0.747,
+   "model_edge": 7.3,
+   "model_edge_txt": "+7.3 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "San Diego St -13.5 -115 / Montana St +13.5 -103",
-   "fair_prob": 0.486,
-   "fair_method": "power",
+   "pinnacle_line": "San Diego St -14.5 107 / Montana St +14.5 -127",
+   "fair_prob": 0.5367,
+   "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.486,
-    0.4869
+    0.5367,
+    0.539
    ],
    "devig_all": {
-    "multiplicative": 0.4869,
-    "additive": 0.4863,
-    "power": 0.486
+    "multiplicative": 0.5367,
+    "additive": 0.5383,
+    "power": 0.539
    },
-   "ev_pct": -5.13,
-   "min_ev": 1.9,
+   "ev_pct": -5.06,
+   "min_ev": 1.32,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.39,
-   "trusted_prob": 0.4913,
+   "kelly_pct": -6.58,
+   "trusted_prob": 0.5424,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.77,
-   "pinn_dec": 1.971
+   "second_ev": null,
+   "pinn_dec": 1.787
+  },
+  {
+   "kind": "spread",
+   "week": "2026-12-11",
+   "player": "Lamar @ Oregon St",
+   "pkey": "401925016",
+   "stat": "spread",
+   "stat_label": "Spread",
+   "title": "Lamar +14.5",
+   "line": -14.5,
+   "side": "away",
+   "team": "Lamar",
+   "opp": "Oregon St",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/29495443155192",
+   "game_id": "401925016",
+   "kickoff": "2026-12-11T21:30:00-05:00",
+   "home": "Oregon St",
+   "away": "Lamar",
+   "dec": 1.855,
+   "american": -117,
+   "game_model": {
+    "game_id": "401925016",
+    "home": "Oregon St",
+    "away": "Lamar",
+    "kickoff": "2026-12-11T21:30:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 90.2,
+    "proj_away": 82.4,
+    "proj_margin": 7.8,
+    "proj_total": 172.6,
+    "home_win_prob": 0.76,
+    "model": "FULL",
+    "slope": 7.58,
+    "matchup_x": 0.629,
+    "home_em": 10.5,
+    "away_em": -1.3,
+    "home_t": 70.4,
+    "away_t": 74.3,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.971,
+     "b": 1.855
+    },
+    {
+     "book": "pinnacle",
+     "a": 2.14,
+     "b": 1.725
+    }
+   ],
+   "model_prob": 0.729,
+   "model_edge": 6.7,
+   "model_edge_txt": "+6.7 pts \u00b7 STRONG",
+   "cheat_side": "away",
+   "cbb_tier": "STRONG",
+   "pinnacle_line": "Oregon St -14.5 114 / Lamar +14.5 -138",
+   "fair_prob": 0.5537,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5537,
+    0.5575
+   ],
+   "devig_all": {
+    "multiplicative": 0.5537,
+    "additive": 0.5562,
+    "power": 0.5575
+   },
+   "ev_pct": 2.71,
+   "min_ev": 1.59,
+   "units": 0.6336669617121737,
+   "base_units": 0.6336669617121737,
+   "kelly_pct": 3.17,
+   "trusted_prob": 0.5508,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.725
   },
   {
    "kind": "spread",
@@ -2666,94 +2953,6 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.862
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-11",
-   "player": "Lamar @ Oregon St",
-   "pkey": "401925016",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Lamar +13.5",
-   "line": -13.5,
-   "side": "away",
-   "team": "Lamar",
-   "opp": "Oregon St",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/197588830223015",
-   "game_id": "401925016",
-   "kickoff": "2026-12-11T21:30:00-05:00",
-   "home": "Oregon St",
-   "away": "Lamar",
-   "dec": 1.909,
-   "american": -110,
-   "game_model": {
-    "game_id": "401925016",
-    "home": "Oregon St",
-    "away": "Lamar",
-    "kickoff": "2026-12-11T21:30:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 90.2,
-    "proj_away": 82.4,
-    "proj_margin": 7.8,
-    "proj_total": 172.6,
-    "home_win_prob": 0.76,
-    "model": "FULL",
-    "slope": 7.58,
-    "matchup_x": 0.629,
-    "home_em": 10.5,
-    "away_em": -1.3,
-    "home_t": 70.4,
-    "away_t": 74.3,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.926,
-     "b": 1.893
-    },
-    {
-     "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.943,
-     "b": 1.893
-    }
-   ],
-   "model_prob": 0.698,
-   "model_edge": 5.7,
-   "model_edge_txt": "+5.7 pts \u00b7 GOOD",
-   "cheat_side": "away",
-   "cbb_tier": "GOOD",
-   "pinnacle_line": "Oregon St -13.5 -106 / Lamar +13.5 -112",
-   "fair_prob": 0.5065,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5065,
-    0.5069
-   ],
-   "devig_all": {
-    "multiplicative": 0.5065,
-    "additive": 0.5068,
-    "power": 0.5069
-   },
-   "ev_pct": -3.31,
-   "min_ev": 1.76,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -3.64,
-   "trusted_prob": 0.51,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.73,
-   "pinn_dec": 1.893
   },
   {
    "kind": "total",
@@ -3275,8 +3474,8 @@
  ],
  "matchups": [],
  "slate_units": {
-  "ev": 0,
-  "combined": 0
+  "ev": 0.25,
+  "combined": 0.25
  },
- "odds_as_of": "2026-12-11T09:24:29-05:00"
+ "odds_as_of": "2026-12-11T09:34:54-05:00"
 }
