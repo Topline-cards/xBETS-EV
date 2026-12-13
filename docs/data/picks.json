@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:51:33-05:00",
+ "generated_at": "2026-12-13T18:02:05-05:00",
  "season": 2026,
  "week": 14,
  "stats_mode": "current_only",
@@ -7,7 +7,7 @@
  "status": {
   "odds_checked": true,
   "book_props": 290,
-  "book_game_lines": 58,
+  "book_game_lines": 74,
   "pinnacle_props": 340,
   "pinnacle_game_lines": 53,
   "pinnacle_as_of": "2026-12-13T17:51:33-05:00"
@@ -99,9 +99,9 @@
    "pkey": "josh jacobs",
    "stat": "rush_yds",
    "stat_label": "Rushing Yards",
-   "line": 55.5,
+   "line": 54.5,
    "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/33045565128756",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/105419161621667",
    "team": "GB",
    "opp": "BUF",
    "position": "RB",
@@ -111,14 +111,19 @@
    "books": [
     {
      "book": "draftkings",
-     "over": 1.901,
-     "under": 1.885
+     "over": 1.893,
+     "under": 1.893
+    },
+    {
+     "book": "pinnacle",
+     "over": 1.909,
+     "under": 1.909
     }
    ],
    "cheat_side": "under",
-   "proj_edge_pct": -37.7,
+   "proj_edge_pct": -36.5,
    "hit_rate_over": 0.25,
-   "model_prob_over": 0.213,
+   "model_prob_over": 0.224,
    "projection": 34.6,
    "baseline": 37.2,
    "matchup_pct": -14.2,
@@ -219,9 +224,34 @@
    "league_avg": 93.4,
    "games": 4,
    "side": "under",
-   "dec": 1.885,
-   "american": -113,
-   "title": "Under 55.5 Rushing Yards"
+   "dec": 1.893,
+   "american": -112,
+   "title": "Under 54.5 Rushing Yards",
+   "pinnacle_line": "54.5 o-110/u-110",
+   "fair_prob": 0.5,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.5,
+    0.5
+   ],
+   "devig_all": {
+    "multiplicative": 0.5,
+    "additive": 0.5,
+    "power": 0.5,
+    "shin": 0.5
+   },
+   "ev_pct": -5.35,
+   "min_ev": 1.71,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -5.99,
+   "trusted_prob": 0.5141,
+   "unit_note": null,
+   "edge_trust": 0.5,
+   "tier": "single",
+   "second_ev": null,
+   "pinn_dec": 1.909
   },
   {
    "kind": "prop",
@@ -854,7 +884,7 @@
     },
     {
      "book": "fanduel",
-     "over": 1.606,
+     "over": 1.588,
      "under": null
     },
     {
@@ -1018,23 +1048,23 @@
    "dec": 1.625,
    "american": -160,
    "title": "Anytime TD",
-   "pinnacle_line": "FanDuel Yes -165",
-   "fair_prob": 0.5765,
+   "pinnacle_line": "FanDuel Yes -170",
+   "fair_prob": 0.5831,
    "fair_method": "assumed vig",
    "fair_source": "FanDuel",
    "devig_range": null,
    "devig_all": {},
-   "ev_pct": -6.31,
+   "ev_pct": -5.25,
    "min_ev": 3.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -10.1,
-   "trusted_prob": 0.6018,
+   "kelly_pct": -8.4,
+   "trusted_prob": 0.6041,
    "unit_note": null,
    "edge_trust": 0.35,
    "tier": "single",
    "second_ev": null,
-   "pinn_dec": 1.606
+   "pinn_dec": 1.588
   },
   {
    "kind": "prop",
@@ -1831,19 +1861,19 @@
    "pkey": "2026_14_BUF_GB",
    "stat": "total",
    "stat_label": "Total",
-   "title": "Under 51.5",
-   "line": 51.5,
+   "title": "Under 52.5",
+   "line": 52.5,
    "side": "under",
    "team": null,
    "opp": null,
    "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/170120933381057",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/163381843582562",
    "game_id": "2026_14_BUF_GB",
    "kickoff": "2026-12-13T20:20:00-05:00",
    "home": "GB",
    "away": "BUF",
-   "dec": 1.901,
-   "american": -111,
+   "dec": 1.769,
+   "american": -130,
    "game_model": {
     "game_id": "2026_14_BUF_GB",
     "home": "GB",
@@ -1865,48 +1895,43 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.926,
-     "b": 1.901
-    },
-    {
-     "book": "fanduel",
-     "a": 1.943,
-     "b": 1.877
+     "a": 1.98,
+     "b": 1.769
     },
     {
      "book": "pinnacle",
-     "a": 1.926,
-     "b": 1.962
+     "a": 2.06,
+     "b": 1.82
     }
    ],
-   "model_prob": 0.627,
-   "model_edge": 4.2,
-   "model_edge_txt": "+4.2 pts",
+   "model_prob": 0.655,
+   "model_edge": 5.2,
+   "model_edge_txt": "+5.2 pts",
    "cheat_side": "under",
-   "pinnacle_line": "51.5 o-108/u-104",
-   "fair_prob": 0.4952,
-   "fair_method": "power",
+   "pinnacle_line": "52.5 o106/u-122",
+   "fair_prob": 0.5309,
+   "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4952,
-    0.4954
+    0.5309,
+    0.5325
    ],
    "devig_all": {
-    "multiplicative": 0.4954,
-    "additive": 0.4952,
-    "power": 0.4952
+    "multiplicative": 0.5309,
+    "additive": 0.532,
+    "power": 0.5325
    },
-   "ev_pct": -5.87,
-   "min_ev": 1.74,
+   "ev_pct": -6.08,
+   "min_ev": 1.32,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.51,
-   "trusted_prob": 0.5013,
+   "kelly_pct": -7.9,
+   "trusted_prob": 0.5378,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -3.31,
-   "pinn_dec": 1.962
+   "second_ev": null,
+   "pinn_dec": 1.82
   }
  ],
  "matchups": [
@@ -11083,5 +11108,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-13T17:51:33-05:00"
+ "odds_as_of": "2026-12-13T18:02:05-05:00"
 }
