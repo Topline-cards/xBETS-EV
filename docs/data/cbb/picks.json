@@ -1,16 +1,19 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-15T13:41:11-05:00",
+ "generated_at": "2026-12-15T13:51:29-05:00",
  "season": 2027,
  "week": "2026-12-15",
  "day": "2026-12-15",
  "next_kickoff": "2026-12-15T17:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 194,
-  "book_unmatched": 1,
+  "book_game_lines": 195,
+  "book_unmatched": 4,
   "book_unmatched_games": [
-   "Mississippi Valley @ Mississippi State"
+   "Dartmouth @ Temple",
+   "Mississippi Valley @ Mississippi State",
+   "Saint Peter's @ Rutgers",
+   "West Georgia @ Georgia"
   ],
   "pinnacle_game_lines": 446,
   "pinnacle_unmatched": 3,
@@ -3751,93 +3754,6 @@
    "pinn_dec": 1.855
   },
   {
-   "kind": "ml",
-   "week": "2026-12-15",
-   "player": "Siena @ Monmouth",
-   "pkey": "401924885",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Siena Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Siena",
-   "opp": "Monmouth",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/158509727711982",
-   "game_id": "401924885",
-   "kickoff": "2026-12-15T17:00:00-05:00",
-   "home": "Monmouth",
-   "away": "Siena",
-   "dec": 1.341,
-   "american": -293,
-   "game_model": {
-    "game_id": "401924885",
-    "home": "Monmouth",
-    "away": "Siena",
-    "kickoff": "2026-12-15T17:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.5,
-    "proj_away": 88.8,
-    "proj_margin": -8.3,
-    "proj_total": 169.3,
-    "home_win_prob": 0.226,
-    "model": "FULL",
-    "slope": 7.73,
-    "matchup_x": -1.46,
-    "home_em": -8.6,
-    "away_em": 0.5,
-    "home_t": 69.6,
-    "away_t": 78.2,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 3.37,
-     "b": 1.341
-    },
-    {
-     "book": "fanduel",
-     "a": 3.45,
-     "b": 1.333
-    },
-    {
-     "book": "pinnacle",
-     "a": 3.38,
-     "b": 1.346
-    }
-   ],
-   "model_prob": 0.774,
-   "model_edge": 5.87,
-   "model_edge_txt": "+5.9%",
-   "cheat_side": "away",
-   "pinnacle_line": "Monmouth +238 / Siena -289",
-   "fair_prob": 0.7152,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.7152,
-    0.7279
-   ],
-   "devig_all": {
-    "multiplicative": 0.7152,
-    "additive": 0.7235,
-    "power": 0.7279
-   },
-   "ev_pct": -4.09,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -12.0,
-   "trusted_prob": 0.7213,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -3.27,
-   "pinn_dec": 1.346
-  },
-  {
    "kind": "total",
    "week": "2026-12-15",
    "player": "C Connecticut @ VCU",
@@ -4266,6 +4182,93 @@
    "tier": "single",
    "second_ev": -4.05,
    "pinn_dec": 1.877
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-15",
+   "player": "Siena @ Monmouth",
+   "pkey": "401924885",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Siena Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Siena",
+   "opp": "Monmouth",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/107758435659850",
+   "game_id": "401924885",
+   "kickoff": "2026-12-15T17:00:00-05:00",
+   "home": "Monmouth",
+   "away": "Siena",
+   "dec": 1.333,
+   "american": -300,
+   "game_model": {
+    "game_id": "401924885",
+    "home": "Monmouth",
+    "away": "Siena",
+    "kickoff": "2026-12-15T17:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 80.5,
+    "proj_away": 88.8,
+    "proj_margin": -8.3,
+    "proj_total": 169.3,
+    "home_win_prob": 0.226,
+    "model": "FULL",
+    "slope": 7.73,
+    "matchup_x": -1.46,
+    "home_em": -8.6,
+    "away_em": 0.5,
+    "home_t": 69.6,
+    "away_t": 78.2,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 3.47,
+     "b": 1.326
+    },
+    {
+     "book": "fanduel",
+     "a": 3.45,
+     "b": 1.333
+    },
+    {
+     "book": "pinnacle",
+     "a": 3.38,
+     "b": 1.346
+    }
+   ],
+   "model_prob": 0.774,
+   "model_edge": 5.27,
+   "model_edge_txt": "+5.3%",
+   "cheat_side": "away",
+   "pinnacle_line": "Monmouth +238 / Siena -289",
+   "fair_prob": 0.7152,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.7152,
+    0.7279
+   ],
+   "devig_all": {
+    "multiplicative": 0.7152,
+    "additive": 0.7235,
+    "power": 0.7279
+   },
+   "ev_pct": -4.66,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -14.01,
+   "trusted_prob": 0.7222,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -3.55,
+   "pinn_dec": 1.346
   },
   {
    "kind": "spread",
@@ -5343,5 +5346,5 @@
   "ev": 0.25,
   "combined": 0.25
  },
- "odds_as_of": "2026-12-15T13:41:11-05:00"
+ "odds_as_of": "2026-12-15T13:51:29-05:00"
 }
