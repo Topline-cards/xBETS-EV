@@ -1,20 +1,20 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-15T11:00:38-05:00",
+ "generated_at": "2026-12-15T11:11:03-05:00",
  "season": 2027,
  "week": "2026-12-15",
  "day": "2026-12-15",
  "next_kickoff": "2026-12-15T12:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 194,
+  "book_game_lines": 193,
   "book_unmatched": 1,
   "book_unmatched_games": [
    "Mississippi Valley @ Mississippi State"
   ],
   "pinnacle_game_lines": 436,
   "pinnacle_unmatched": 3,
-  "pinnacle_as_of": "2026-12-15T10:50:13-05:00"
+  "pinnacle_as_of": "2026-12-15T11:11:03-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -1922,101 +1922,96 @@
    "exp_profit_units": 0.005
   },
   {
-   "kind": "total",
+   "kind": "ml",
    "week": "2026-12-15",
-   "player": "Mercer @ New Mexico",
-   "pkey": "401924900",
-   "stat": "total",
-   "stat_label": "Total",
-   "title": "Over 163.5",
-   "line": 163.5,
-   "side": "over",
-   "team": null,
-   "opp": null,
+   "player": "Pacific @ New Mexico St",
+   "pkey": "401917575",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "New Mexico St Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "New Mexico St",
+   "opp": "Pacific",
    "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/149981701288030",
-   "game_id": "401924900",
-   "kickoff": "2026-12-15T21:00:00-05:00",
-   "home": "New Mexico",
-   "away": "Mercer",
-   "dec": 1.952,
-   "american": -105,
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/144892574674442",
+   "game_id": "401917575",
+   "kickoff": "2026-12-15T20:30:00-05:00",
+   "home": "New Mexico St",
+   "away": "Pacific",
+   "dec": 1.885,
+   "american": -113,
    "game_model": {
-    "game_id": "401924900",
-    "home": "New Mexico",
-    "away": "Mercer",
-    "kickoff": "2026-12-15T21:00:00-05:00",
+    "game_id": "401917575",
+    "home": "New Mexico St",
+    "away": "Pacific",
+    "kickoff": "2026-12-15T20:30:00-05:00",
     "neutral": false,
     "non_d1": null,
-    "proj_home": 86.6,
-    "proj_away": 73.3,
-    "proj_margin": 13.3,
-    "proj_total": 160.0,
-    "home_win_prob": 0.887,
+    "proj_home": 57.8,
+    "proj_away": 73.0,
+    "proj_margin": -15.2,
+    "proj_total": 130.8,
+    "home_win_prob": 0.084,
     "model": "FULL",
     "slope": 7.72,
-    "matchup_x": 1.333,
-    "home_em": 12.3,
-    "away_em": -6.0,
-    "home_t": 69.8,
-    "away_t": 71.8,
+    "matchup_x": -2.354,
+    "home_em": -2.5,
+    "away_em": 2.7,
+    "home_t": 67.3,
+    "away_t": 64.9,
     "league_avg": 106.6
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.893,
-     "b": 1.926
-    },
-    {
      "book": "fanduel",
-     "a": 1.952,
-     "b": 1.87
+     "a": 1.885,
+     "b": 1.943
     },
     {
      "book": "pinnacle",
-     "a": 1.82,
-     "b": 1.99
+     "a": 1.781,
+     "b": 2.09
     }
    ],
-   "model_prob": 0.408,
-   "model_edge": -3.5,
-   "model_edge_txt": "-3.5 pts",
+   "model_prob": 0.084,
+   "model_edge": -42.36,
+   "model_edge_txt": "-42.4%",
    "cheat_side": null,
-   "pinnacle_line": "163.5 o-122/u-101",
-   "fair_prob": 0.5223,
+   "pinnacle_line": "New Mexico St -128 / Pacific +109",
+   "fair_prob": 0.5399,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5223,
-    0.5241
+    0.5399,
+    0.5423
    ],
    "devig_all": {
-    "multiplicative": 0.5223,
-    "additive": 0.5235,
-    "power": 0.5241
+    "multiplicative": 0.5399,
+    "additive": 0.5415,
+    "power": 0.5423
    },
-   "ev_pct": 1.95,
-   "min_ev": 1.9,
+   "ev_pct": 1.77,
+   "min_ev": 1.69,
    "units": 0.25,
-   "base_units": 0.4106839586228185,
-   "kelly_pct": 2.05,
-   "trusted_prob": 0.5203,
+   "base_units": 0.40077820443774537,
+   "kelly_pct": 2.0,
+   "trusted_prob": 0.538,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -1.56,
-   "pinn_dec": 1.82,
-   "lane": "cbb:total",
+   "second_ev": null,
+   "pinn_dec": 1.781,
+   "lane": "cbb:ml",
    "lane_status": "testing",
    "lane_info": {
-    "graded": 151,
+    "graded": 37,
     "days": 9,
-    "ev_vs_close": -1.3,
-    "roi_pct": -0.2
+    "ev_vs_close": 0.68,
+    "roi_pct": -5.6
    },
    "sizing": {
-    "base": 0.41,
+    "base": 0.4,
     "conf": 0.22,
     "conf_why": [
      "matchup points the other way",
@@ -2029,7 +2024,7 @@
     "cap": 2.0,
     "raw": 0.09
    },
-   "exp_profit_units": 0.005
+   "exp_profit_units": 0.004
   }
  ],
  "cheat": [
@@ -2103,14 +2098,14 @@
    "side": "away",
    "team": "Pacific",
    "opp": "New Mexico St",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/147396056995911",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/144892574674442",
    "game_id": "401917575",
    "kickoff": "2026-12-15T20:30:00-05:00",
    "home": "New Mexico St",
    "away": "Pacific",
-   "dec": 1.99,
-   "american": -101,
+   "dec": 1.943,
+   "american": -106,
    "game_model": {
     "game_id": "401917575",
     "home": "New Mexico St",
@@ -2134,49 +2129,44 @@
    },
    "books": [
     {
-     "book": "draftkings",
-     "a": 1.84,
-     "b": 1.99
-    },
-    {
      "book": "fanduel",
      "a": 1.885,
      "b": 1.943
     },
     {
      "book": "pinnacle",
-     "a": 1.877,
-     "b": 1.98
+     "a": 1.781,
+     "b": 2.09
     }
    ],
    "model_prob": 0.916,
-   "model_edge": 43.56,
-   "model_edge_txt": "+43.6%",
+   "model_edge": 42.36,
+   "model_edge_txt": "+42.4%",
    "cheat_side": "away",
-   "pinnacle_line": "New Mexico St -114 / Pacific -102",
-   "fair_prob": 0.4859,
+   "pinnacle_line": "New Mexico St -128 / Pacific +109",
+   "fair_prob": 0.4577,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4859,
-    0.4866
+    0.4577,
+    0.4601
    ],
    "devig_all": {
-    "multiplicative": 0.4866,
-    "additive": 0.4861,
-    "power": 0.4859
+    "multiplicative": 0.4601,
+    "additive": 0.4585,
+    "power": 0.4577
    },
-   "ev_pct": -3.31,
-   "min_ev": 2.02,
+   "ev_pct": -11.07,
+   "min_ev": 1.87,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.34,
-   "trusted_prob": 0.4892,
+   "kelly_pct": -11.74,
+   "trusted_prob": 0.4691,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.11,
-   "pinn_dec": 1.98
+   "second_ev": null,
+   "pinn_dec": 2.09
   },
   {
    "kind": "ml",
@@ -2232,38 +2222,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.649,
-     "b": 2.32
+     "a": 1.613,
+     "b": 2.39
     }
    ],
    "model_prob": 0.857,
    "model_edge": 27.34,
    "model_edge_txt": "+27.3%",
    "cheat_side": "home",
-   "pinnacle_line": "South Carolina -154 / Clemson +132",
-   "fair_prob": 0.5845,
+   "pinnacle_line": "South Carolina -163 / Clemson +139",
+   "fair_prob": 0.5971,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5845,
-    0.5893
+    0.5971,
+    0.6026
    ],
    "devig_all": {
-    "multiplicative": 0.5845,
-    "additive": 0.5877,
-    "power": 0.5893
+    "multiplicative": 0.5971,
+    "additive": 0.6008,
+    "power": 0.6026
    },
-   "ev_pct": -4.08,
+   "ev_pct": -2.02,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.36,
-   "trusted_prob": 0.5895,
+   "kelly_pct": -3.16,
+   "trusted_prob": 0.5995,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -2.96,
-   "pinn_dec": 1.649
+   "pinn_dec": 1.613
   },
   {
    "kind": "ml",
@@ -2319,38 +2309,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.833,
-     "b": 2.03
+     "a": 1.847,
+     "b": 2.01
     }
    ],
    "model_prob": 0.673,
    "model_edge": 16.97,
    "model_edge_txt": "+17.0%",
    "cheat_side": "home",
-   "pinnacle_line": "NC State -120 / North Carolina +103",
-   "fair_prob": 0.5255,
+   "pinnacle_line": "NC State -118 / North Carolina +101",
+   "fair_prob": 0.5211,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5255,
-    0.527
+    0.5211,
+    0.5224
    ],
    "devig_all": {
-    "multiplicative": 0.5255,
-    "additive": 0.5265,
-    "power": 0.527
+    "multiplicative": 0.5211,
+    "additive": 0.522,
+    "power": 0.5224
    },
-   "ev_pct": -0.1,
+   "ev_pct": -0.93,
    "min_ev": 1.74,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -0.11,
-   "trusted_prob": 0.5256,
+   "kelly_pct": -1.04,
+   "trusted_prob": 0.5221,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -0.23,
-   "pinn_dec": 1.833
+   "pinn_dec": 1.847
   },
   {
    "kind": "ml",
@@ -2451,14 +2441,14 @@
    "side": "home",
    "team": "Little Rock",
    "opp": "Milwaukee",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/172035410962668",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/152533723407137",
    "game_id": "401926872",
    "kickoff": "2026-12-15T20:00:00-05:00",
    "home": "Little Rock",
    "away": "Milwaukee",
-   "dec": 1.518,
-   "american": -193,
+   "dec": 1.521,
+   "american": -192,
    "game_model": {
     "game_id": "401926872",
     "home": "Little Rock",
@@ -2483,8 +2473,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.518,
-     "b": 2.58
+     "a": 1.5,
+     "b": 2.64
     },
     {
      "book": "fanduel",
@@ -2493,8 +2483,8 @@
     }
    ],
    "model_prob": 0.762,
-   "model_edge": 13.24,
-   "model_edge_txt": "+13.2%",
+   "model_edge": 13.11,
+   "model_edge_txt": "+13.1%",
    "cheat_side": "home"
   },
   {
@@ -2918,8 +2908,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.971,
-     "b": 1.862
+     "a": 1.98,
+     "b": 1.855
     }
    ],
    "model_prob": 0.801,
@@ -2927,30 +2917,30 @@
    "model_edge_txt": "+9.3 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "Saint Louis -40.5 -103 / Florida A&M +40.5 -116",
-   "fair_prob": 0.5142,
+   "pinnacle_line": "Saint Louis -40.5 -102 / Florida A&M +40.5 -117",
+   "fair_prob": 0.5163,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5142,
-    0.5152
+    0.5163,
+    0.5174
    ],
    "devig_all": {
-    "multiplicative": 0.5142,
-    "additive": 0.5149,
-    "power": 0.5152
+    "multiplicative": 0.5163,
+    "additive": 0.517,
+    "power": 0.5174
    },
-   "ev_pct": -3.84,
+   "ev_pct": -3.45,
    "min_ev": 1.64,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.42,
-   "trusted_prob": 0.5183,
+   "kelly_pct": -3.97,
+   "trusted_prob": 0.52,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": null,
-   "pinn_dec": 1.862
+   "pinn_dec": 1.855
   },
   {
    "kind": "spread",
@@ -3226,8 +3216,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 2.02,
-     "b": 1.826
+     "a": 1.952,
+     "b": 1.877
     }
    ],
    "model_prob": 0.772,
@@ -3235,30 +3225,30 @@
    "model_edge_txt": "+8.2 pts \u00b7 STRONG",
    "cheat_side": "home",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "South Carolina -3.5 102 / Clemson +3.5 -121",
-   "fair_prob": 0.4732,
+   "pinnacle_line": "South Carolina -3.5 -105 / Clemson +3.5 -114",
+   "fair_prob": 0.4895,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4732,
-    0.4748
+    0.4895,
+    0.4902
    ],
    "devig_all": {
-    "multiplicative": 0.4748,
-    "additive": 0.4737,
-    "power": 0.4732
+    "multiplicative": 0.4902,
+    "additive": 0.4898,
+    "power": 0.4895
    },
-   "ev_pct": -7.64,
+   "ev_pct": -4.44,
    "min_ev": 1.9,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -8.02,
-   "trusted_prob": 0.481,
+   "kelly_pct": -4.67,
+   "trusted_prob": 0.4941,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -2.4,
-   "pinn_dec": 2.02
+   "pinn_dec": 1.952
   },
   {
    "kind": "spread",
@@ -3402,8 +3392,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.962,
-     "b": 1.893
+     "a": 1.885,
+     "b": 1.971
     }
    ],
    "model_prob": 0.761,
@@ -3411,30 +3401,30 @@
    "model_edge_txt": "+7.8 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "Texas Tech -34.5 -104 / Incarnate Word +34.5 -112",
-   "fair_prob": 0.5089,
-   "fair_method": "multiplicative",
+   "pinnacle_line": "Texas Tech -34.5 -113 / Incarnate Word +34.5 -103",
+   "fair_prob": 0.4882,
+   "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5089,
-    0.5095
+    0.4882,
+    0.4888
    ],
    "devig_all": {
-    "multiplicative": 0.5089,
-    "additive": 0.5093,
-    "power": 0.5095
+    "multiplicative": 0.4888,
+    "additive": 0.4884,
+    "power": 0.4882
    },
-   "ev_pct": 0.77,
+   "ev_pct": -3.33,
    "min_ev": 1.99,
-   "units": 0.15754784404034267,
-   "base_units": 0.15754784404034267,
-   "kelly_pct": 0.79,
-   "trusted_prob": 0.5082,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.4,
+   "trusted_prob": 0.4916,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -1.92,
-   "pinn_dec": 1.893
+   "pinn_dec": 1.971
   },
   {
    "kind": "spread",
@@ -3666,8 +3656,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.935,
-     "b": 1.901
+     "a": 1.943,
+     "b": 1.893
     }
    ],
    "model_prob": 0.741,
@@ -3675,30 +3665,30 @@
    "model_edge_txt": "+7.1 pts \u00b7 STRONG",
    "cheat_side": "away",
    "cbb_tier": "STRONG",
-   "pinnacle_line": "Ole Miss -27.5 -107 / Youngstown St +27.5 -111",
-   "fair_prob": 0.5044,
+   "pinnacle_line": "Ole Miss -27.5 -106 / Youngstown St +27.5 -112",
+   "fair_prob": 0.5065,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5044,
-    0.5047
+    0.5065,
+    0.5069
    ],
    "devig_all": {
-    "multiplicative": 0.5044,
-    "additive": 0.5046,
-    "power": 0.5047
+    "multiplicative": 0.5065,
+    "additive": 0.5068,
+    "power": 0.5069
    },
-   "ev_pct": -1.53,
+   "ev_pct": -1.13,
    "min_ev": 1.9,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -1.61,
-   "trusted_prob": 0.506,
+   "kelly_pct": -1.18,
+   "trusted_prob": 0.5077,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -4.64,
-   "pinn_dec": 1.901
+   "pinn_dec": 1.893
   },
   {
    "kind": "spread",
@@ -3842,38 +3832,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.901,
-     "b": 1.917
+     "a": 1.909,
+     "b": 1.909
     }
    ],
    "model_prob": 0.672,
    "model_edge": 6.7,
    "model_edge_txt": "+6.7 pts",
    "cheat_side": "under",
-   "pinnacle_line": "137.5 o-111/u-109",
-   "fair_prob": 0.4978,
-   "fair_method": "power",
+   "pinnacle_line": "137.5 o-110/u-110",
+   "fair_prob": 0.5,
+   "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4978,
-    0.4979
+    0.5,
+    0.5
    ],
    "devig_all": {
-    "multiplicative": 0.4979,
-    "additive": 0.4978,
-    "power": 0.4978
+    "multiplicative": 0.5,
+    "additive": 0.5,
+    "power": 0.5
    },
-   "ev_pct": -4.58,
+   "ev_pct": -4.15,
    "min_ev": 1.79,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -5.0,
-   "trusted_prob": 0.5025,
+   "kelly_pct": -4.53,
+   "trusted_prob": 0.5043,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -4.15,
-   "pinn_dec": 1.917
+   "pinn_dec": 1.909
   },
   {
    "kind": "ml",
@@ -4219,38 +4209,38 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.099,
-     "b": 7.77
+     "a": 1.1,
+     "b": 7.71
     }
    ],
    "model_prob": 0.931,
    "model_edge": 5.69,
    "model_edge_txt": "+5.7%",
    "cheat_side": "home",
-   "pinnacle_line": "Charlotte -1010 / Iona +677",
-   "fair_prob": 0.8761,
+   "pinnacle_line": "Charlotte -1000 / Iona +671",
+   "fair_prob": 0.8751,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.8761,
-    0.8996
+    0.8751,
+    0.8987
    ],
    "devig_all": {
-    "multiplicative": 0.8761,
-    "additive": 0.8906,
-    "power": 0.8996
+    "multiplicative": 0.8751,
+    "additive": 0.8897,
+    "power": 0.8987
    },
-   "ev_pct": -4.07,
+   "ev_pct": -4.17,
    "min_ev": 1.0,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -42.83,
-   "trusted_prob": 0.8835,
+   "kelly_pct": -43.92,
+   "trusted_prob": 0.8828,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -3.74,
-   "pinn_dec": 1.099
+   "pinn_dec": 1.1
   },
   {
    "kind": "total",
@@ -4729,8 +4719,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.781,
-     "b": 2.07
+     "a": 1.794,
+     "b": 2.06
     }
    ],
    "model_prob": 0.635,
@@ -4738,30 +4728,30 @@
    "model_edge_txt": "+3.8 pts \u00b7 GOOD",
    "cheat_side": "home",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "Charlotte -12.5 -128 / Iona +12.5 107",
-   "fair_prob": 0.5375,
+   "pinnacle_line": "Charlotte -12.5 -126 / Iona +12.5 106",
+   "fair_prob": 0.5345,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5375,
-    0.54
+    0.5345,
+    0.5367
    ],
    "devig_all": {
-    "multiplicative": 0.5375,
-    "additive": 0.5392,
-    "power": 0.54
+    "multiplicative": 0.5345,
+    "additive": 0.536,
+    "power": 0.5367
    },
-   "ev_pct": -1.47,
+   "ev_pct": -2.02,
    "min_ev": 1.52,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -1.77,
-   "trusted_prob": 0.5391,
+   "kelly_pct": -2.43,
+   "trusted_prob": 0.5367,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": null,
-   "pinn_dec": 1.781
+   "pinn_dec": 1.794
   },
   {
    "kind": "spread",
@@ -4817,8 +4807,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.926,
-     "b": 1.909
+     "a": 1.943,
+     "b": 1.893
     }
    ],
    "model_prob": 0.621,
@@ -4826,30 +4816,30 @@
    "model_edge_txt": "+3.4 pts \u00b7 GOOD",
    "cheat_side": "home",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "NC State -1.5 -108 / North Carolina +1.5 -110",
-   "fair_prob": 0.4976,
+   "pinnacle_line": "NC State -1.5 -106 / North Carolina +1.5 -112",
+   "fair_prob": 0.4931,
    "fair_method": "power",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.4976,
-    0.4978
+    0.4931,
+    0.4935
    ],
    "devig_all": {
-    "multiplicative": 0.4978,
-    "additive": 0.4977,
-    "power": 0.4976
+    "multiplicative": 0.4935,
+    "additive": 0.4932,
+    "power": 0.4931
    },
-   "ev_pct": -0.47,
+   "ev_pct": -1.39,
    "min_ev": 2.05,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -0.47,
-   "trusted_prob": 0.4981,
+   "kelly_pct": -1.39,
+   "trusted_prob": 0.4944,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -2.8,
-   "pinn_dec": 1.926
+   "pinn_dec": 1.943
   },
   {
    "kind": "spread",
@@ -5310,89 +5300,6 @@
    "tier": "single",
    "second_ev": null,
    "pinn_dec": 1.847
-  },
-  {
-   "kind": "spread",
-   "week": "2026-12-15",
-   "player": "Siena @ Monmouth",
-   "pkey": "401924885",
-   "stat": "spread",
-   "stat_label": "Spread",
-   "title": "Siena -6.5",
-   "line": 6.5,
-   "side": "away",
-   "team": "Siena",
-   "opp": "Monmouth",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/243219852395900",
-   "game_id": "401924885",
-   "kickoff": "2026-12-15T17:00:00-05:00",
-   "home": "Monmouth",
-   "away": "Siena",
-   "dec": 1.87,
-   "american": -115,
-   "game_model": {
-    "game_id": "401924885",
-    "home": "Monmouth",
-    "away": "Siena",
-    "kickoff": "2026-12-15T17:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 80.5,
-    "proj_away": 88.8,
-    "proj_margin": -8.3,
-    "proj_total": 169.3,
-    "home_win_prob": 0.226,
-    "model": "FULL",
-    "slope": 7.72,
-    "matchup_x": -1.46,
-    "home_em": -8.6,
-    "away_em": 0.5,
-    "home_t": 69.6,
-    "away_t": 78.2,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.952,
-     "b": 1.87
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.98,
-     "b": 1.877
-    }
-   ],
-   "model_prob": 0.565,
-   "model_edge": 1.8,
-   "model_edge_txt": "+1.8 pts \u00b7 LEAN",
-   "cheat_side": "away",
-   "cbb_tier": "LEAN",
-   "pinnacle_line": "Monmouth +6.5 -102 / Siena -6.5 -114",
-   "fair_prob": 0.5134,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.5134,
-    0.5141
-   ],
-   "devig_all": {
-    "multiplicative": 0.5134,
-    "additive": 0.5139,
-    "power": 0.5141
-   },
-   "ev_pct": -4.0,
-   "min_ev": 1.64,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -4.6,
-   "trusted_prob": 0.5176,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.877
   }
  ],
  "matchups": [],
@@ -5400,5 +5307,5 @@
   "ev": 0.5,
   "combined": 0.25
  },
- "odds_as_of": "2026-12-15T11:00:38-05:00"
+ "odds_as_of": "2026-12-15T11:11:03-05:00"
 }
