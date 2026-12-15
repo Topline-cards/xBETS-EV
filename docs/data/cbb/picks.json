@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-15T13:20:37-05:00",
+ "generated_at": "2026-12-15T13:30:54-05:00",
  "season": 2027,
  "week": "2026-12-15",
  "day": "2026-12-15",
  "next_kickoff": "2026-12-15T17:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 193,
+  "book_game_lines": 195,
   "book_unmatched": 1,
   "book_unmatched_games": [
    "Mississippi Valley @ Mississippi State"
@@ -1725,7 +1725,7 @@
    "lane_info": {
     "graded": 241,
     "days": 11,
-    "ev_vs_close": -0.03,
+    "ev_vs_close": -0.06,
     "roi_pct": -1.8
    },
    "exp_profit_units": 0.005
@@ -1824,7 +1824,7 @@
    "lane_info": {
     "graded": 241,
     "days": 11,
-    "ev_vs_close": -0.03,
+    "ev_vs_close": -0.06,
     "roi_pct": -1.8
    },
    "sizing": {
@@ -2399,6 +2399,93 @@
   {
    "kind": "ml",
    "week": "2026-12-15",
+   "player": "UC San Diego @ St Thomas",
+   "pkey": "401920375",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "St Thomas Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "St Thomas",
+   "opp": "UC San Diego",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/25204020192796",
+   "game_id": "401920375",
+   "kickoff": "2026-12-15T20:00:00-05:00",
+   "home": "St Thomas",
+   "away": "UC San Diego",
+   "dec": 1.417,
+   "american": -240,
+   "game_model": {
+    "game_id": "401920375",
+    "home": "St Thomas",
+    "away": "UC San Diego",
+    "kickoff": "2026-12-15T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 83.1,
+    "proj_away": 74.5,
+    "proj_margin": 8.6,
+    "proj_total": 157.6,
+    "home_win_prob": 0.784,
+    "model": "FULL",
+    "slope": 7.73,
+    "matchup_x": 0.73,
+    "home_em": -0.3,
+    "away_em": -4.4,
+    "home_t": 67.6,
+    "away_t": 69.5,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.394,
+     "b": 3.07
+    },
+    {
+     "book": "fanduel",
+     "a": 1.417,
+     "b": 2.95
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.413,
+     "b": 3.01
+    }
+   ],
+   "model_prob": 0.784,
+   "model_edge": 10.85,
+   "model_edge_txt": "+10.8%",
+   "cheat_side": "home",
+   "pinnacle_line": "St Thomas -242 / UC San Diego +201",
+   "fair_prob": 0.6805,
+   "fair_method": "multiplicative",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.6805,
+    0.6915
+   ],
+   "devig_all": {
+    "multiplicative": 0.6805,
+    "additive": 0.6877,
+    "power": 0.6915
+   },
+   "ev_pct": -3.57,
+   "min_ev": 1.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -8.56,
+   "trusted_prob": 0.6856,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -2.55,
+   "pinn_dec": 1.413
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-15",
    "player": "East Texas A&M @ C Arkansas",
    "pkey": "401917943",
    "stat": "ml",
@@ -2593,88 +2680,6 @@
    "model_edge": 9.99,
    "model_edge_txt": "+10.0%",
    "cheat_side": "away"
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-15",
-   "player": "UC San Diego @ St Thomas",
-   "pkey": "401920375",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "St Thomas Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "St Thomas",
-   "opp": "UC San Diego",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/108473347609838",
-   "game_id": "401920375",
-   "kickoff": "2026-12-15T20:00:00-05:00",
-   "home": "St Thomas",
-   "away": "UC San Diego",
-   "dec": 1.394,
-   "american": -254,
-   "game_model": {
-    "game_id": "401920375",
-    "home": "St Thomas",
-    "away": "UC San Diego",
-    "kickoff": "2026-12-15T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 83.1,
-    "proj_away": 74.5,
-    "proj_margin": 8.6,
-    "proj_total": 157.6,
-    "home_win_prob": 0.784,
-    "model": "FULL",
-    "slope": 7.73,
-    "matchup_x": 0.73,
-    "home_em": -0.3,
-    "away_em": -4.4,
-    "home_t": 67.6,
-    "away_t": 69.5,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.394,
-     "b": 3.07
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.413,
-     "b": 3.01
-    }
-   ],
-   "model_prob": 0.784,
-   "model_edge": 9.63,
-   "model_edge_txt": "+9.6%",
-   "cheat_side": "home",
-   "pinnacle_line": "St Thomas -242 / UC San Diego +201",
-   "fair_prob": 0.6805,
-   "fair_method": "multiplicative",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.6805,
-    0.6915
-   ],
-   "devig_all": {
-    "multiplicative": 0.6805,
-    "additive": 0.6877,
-    "power": 0.6915
-   },
-   "ev_pct": -5.13,
-   "min_ev": 1.0,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -13.03,
-   "trusted_prob": 0.6879,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": null,
-   "pinn_dec": 1.413
   },
   {
    "kind": "spread",
@@ -4945,6 +4950,11 @@
      "b": 1.935
     },
     {
+     "book": "fanduel",
+     "a": 1.87,
+     "b": 1.952
+    },
+    {
      "book": "pinnacle",
      "a": 1.917,
      "b": 1.935
@@ -4977,7 +4987,7 @@
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.73,
    "pinn_dec": 1.917
   },
   {
@@ -5328,5 +5338,5 @@
   "ev": 0.25,
   "combined": 0.25
  },
- "odds_as_of": "2026-12-15T13:20:37-05:00"
+ "odds_as_of": "2026-12-15T13:30:54-05:00"
 }
