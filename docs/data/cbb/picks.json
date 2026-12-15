@@ -1,13 +1,13 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-15T16:27:52-05:00",
+ "generated_at": "2026-12-15T16:38:34-05:00",
  "season": 2027,
  "week": "2026-12-15",
  "day": "2026-12-15",
  "next_kickoff": "2026-12-15T17:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 192,
+  "book_game_lines": 195,
   "book_unmatched": 48,
   "book_unmatched_games": [
    "Akron @ Buffalo",
@@ -1977,8 +1977,8 @@
    "kickoff": "2026-12-15T19:00:00-05:00",
    "home": "NC State",
    "away": "North Carolina",
-   "dec": 1.82,
-   "american": -122,
+   "dec": 1.794,
+   "american": -126,
    "game_model": {
     "game_id": "401912713",
     "home": "NC State",
@@ -2008,8 +2008,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.82,
-     "b": 2.02
+     "a": 1.794,
+     "b": 2.04
     },
     {
      "book": "pinnacle",
@@ -2018,8 +2018,8 @@
     }
    ],
    "model_prob": 0.673,
-   "model_edge": 14.7,
-   "model_edge_txt": "+14.7%",
+   "model_edge": 14.09,
+   "model_edge_txt": "+14.1%",
    "cheat_side": "home",
    "pinnacle_line": "NC State -129 / North Carolina +110",
    "fair_prob": 0.5419,
@@ -2034,17 +2034,75 @@
     "additive": 0.5436,
     "power": 0.5444
    },
-   "ev_pct": -1.37,
-   "min_ev": 1.48,
+   "ev_pct": -2.78,
+   "min_ev": 1.4,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -1.67,
-   "trusted_prob": 0.5434,
+   "kelly_pct": -3.5,
+   "trusted_prob": 0.545,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -0.78,
+   "second_ev": -2.2,
    "pinn_dec": 1.775
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-15",
+   "player": "Milwaukee @ Little Rock",
+   "pkey": "401926872",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Little Rock Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Little Rock",
+   "opp": "Milwaukee",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/152533723407137",
+   "game_id": "401926872",
+   "kickoff": "2026-12-15T20:00:00-05:00",
+   "home": "Little Rock",
+   "away": "Milwaukee",
+   "dec": 1.532,
+   "american": -188,
+   "game_model": {
+    "game_id": "401926872",
+    "home": "Little Rock",
+    "away": "Milwaukee",
+    "kickoff": "2026-12-15T20:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 81.5,
+    "proj_away": 73.6,
+    "proj_margin": 7.9,
+    "proj_total": 155.1,
+    "home_win_prob": 0.763,
+    "model": "FULL",
+    "slope": 7.73,
+    "matchup_x": 0.63,
+    "home_em": -9.7,
+    "away_em": -7.2,
+    "home_t": 68.3,
+    "away_t": 67.2,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.478,
+     "b": 2.71
+    },
+    {
+     "book": "fanduel",
+     "a": 1.532,
+     "b": 2.58
+    }
+   ],
+   "model_prob": 0.763,
+   "model_edge": 13.56,
+   "model_edge_txt": "+13.6%",
+   "cheat_side": "home"
   },
   {
    "kind": "ml",
@@ -2132,64 +2190,6 @@
    "tier": "single",
    "second_ev": -6.47,
    "pinn_dec": 4.01
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-15",
-   "player": "Milwaukee @ Little Rock",
-   "pkey": "401926872",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Little Rock Moneyline",
-   "line": null,
-   "side": "home",
-   "team": "Little Rock",
-   "opp": "Milwaukee",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/152533723407137",
-   "game_id": "401926872",
-   "kickoff": "2026-12-15T20:00:00-05:00",
-   "home": "Little Rock",
-   "away": "Milwaukee",
-   "dec": 1.5,
-   "american": -200,
-   "game_model": {
-    "game_id": "401926872",
-    "home": "Little Rock",
-    "away": "Milwaukee",
-    "kickoff": "2026-12-15T20:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 81.5,
-    "proj_away": 73.6,
-    "proj_margin": 7.9,
-    "proj_total": 155.1,
-    "home_win_prob": 0.763,
-    "model": "FULL",
-    "slope": 7.73,
-    "matchup_x": 0.63,
-    "home_em": -9.7,
-    "away_em": -7.2,
-    "home_t": 68.3,
-    "away_t": 67.2,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.478,
-     "b": 2.71
-    },
-    {
-     "book": "fanduel",
-     "a": 1.5,
-     "b": 2.64
-    }
-   ],
-   "model_prob": 0.763,
-   "model_edge": 12.53,
-   "model_edge_txt": "+12.5%",
-   "cheat_side": "home"
   },
   {
    "kind": "ml",
@@ -3749,6 +3749,93 @@
    "pinn_dec": 1.943
   },
   {
+   "kind": "ml",
+   "week": "2026-12-15",
+   "player": "Sam Houston @ Omaha",
+   "pkey": "401928798",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Omaha Moneyline",
+   "line": null,
+   "side": "home",
+   "team": "Omaha",
+   "opp": "Sam Houston",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/232393461809370",
+   "game_id": "401928798",
+   "kickoff": "2026-12-15T20:45:00-05:00",
+   "home": "Omaha",
+   "away": "Sam Houston",
+   "dec": 3.25,
+   "american": 225,
+   "game_model": {
+    "game_id": "401928798",
+    "home": "Omaha",
+    "away": "Sam Houston",
+    "kickoff": "2026-12-15T20:45:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 73.0,
+    "proj_away": 77.2,
+    "proj_margin": -4.1,
+    "proj_total": 150.2,
+    "home_win_prob": 0.353,
+    "model": "FULL",
+    "slope": 7.73,
+    "matchup_x": -0.924,
+    "home_em": -10.3,
+    "away_em": 4.0,
+    "home_t": 68.2,
+    "away_t": 72.1,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 3.25,
+     "b": 1.358
+    },
+    {
+     "book": "fanduel",
+     "a": 3.15,
+     "b": 1.377
+    },
+    {
+     "book": "pinnacle",
+     "a": 3.37,
+     "b": 1.348
+    }
+   ],
+   "model_prob": 0.353,
+   "model_edge": 5.83,
+   "model_edge_txt": "+5.8%",
+   "cheat_side": "home",
+   "pinnacle_line": "Omaha +237 / Sam Houston -287",
+   "fair_prob": 0.2731,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.2731,
+    0.2857
+   ],
+   "devig_all": {
+    "multiplicative": 0.2857,
+    "additive": 0.2774,
+    "power": 0.2731
+   },
+   "ev_pct": -11.23,
+   "min_ev": 6.0,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -4.99,
+   "trusted_prob": 0.28,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -5.39,
+   "pinn_dec": 3.37
+  },
+  {
    "kind": "total",
    "week": "2026-12-15",
    "player": "C Connecticut @ VCU",
@@ -4461,8 +4548,8 @@
    "kickoff": "2026-12-15T19:00:00-05:00",
    "home": "NC State",
    "away": "North Carolina",
-   "dec": 1.909,
-   "american": -110,
+   "dec": 1.877,
+   "american": -114,
    "game_model": {
     "game_id": "401912713",
     "home": "NC State",
@@ -4492,8 +4579,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.909,
-     "b": 1.909
+     "a": 1.877,
+     "b": 1.943
     },
     {
      "book": "pinnacle",
@@ -4519,16 +4606,16 @@
     "additive": 0.5251,
     "power": 0.5256
    },
-   "ev_pct": 0.03,
-   "min_ev": 1.76,
-   "units": 0.0062519286339519356,
-   "base_units": 0.0062519286339519356,
-   "kelly_pct": 0.03,
-   "trusted_prob": 0.524,
+   "ev_pct": -1.65,
+   "min_ev": 1.66,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -1.88,
+   "trusted_prob": 0.5257,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": -2.05,
+   "second_ev": -3.7,
    "pinn_dec": 1.826
   },
   {
@@ -4580,8 +4667,8 @@
     },
     {
      "book": "fanduel",
-     "a": 1.87,
-     "b": 1.952
+     "a": 1.943,
+     "b": 1.877
     }
    ],
    "model_prob": 0.621,
@@ -4667,8 +4754,8 @@
    "kickoff": "2026-12-15T17:00:00-05:00",
    "home": "Morehead St",
    "away": "North Alabama",
-   "dec": 1.8,
-   "american": -125,
+   "dec": 1.833,
+   "american": -120,
    "game_model": {
     "game_id": "401920968",
     "home": "Morehead St",
@@ -4693,8 +4780,8 @@
    "books": [
     {
      "book": "draftkings",
-     "a": 1.8,
-     "b": 2.03
+     "a": 1.833,
+     "b": 1.99
     },
     {
      "book": "pinnacle",
@@ -4720,12 +4807,12 @@
     "additive": 0.5263,
     "power": 0.5268
    },
-   "ev_pct": -5.46,
-   "min_ev": 1.42,
+   "ev_pct": -3.73,
+   "min_ev": 1.52,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -6.83,
-   "trusted_prob": 0.5313,
+   "kelly_pct": -4.47,
+   "trusted_prob": 0.5293,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
@@ -4915,14 +5002,14 @@
    "side": "home",
    "team": "Omaha",
    "opp": "Sam Houston",
-   "book": "fanduel",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/103770303273634",
+   "book": "draftkings",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/108350067122627",
    "game_id": "401928798",
    "kickoff": "2026-12-15T20:45:00-05:00",
    "home": "Omaha",
    "away": "Sam Houston",
-   "dec": 1.909,
-   "american": -110,
+   "dec": 1.935,
+   "american": -107,
    "game_model": {
     "game_id": "401928798",
     "home": "Omaha",
@@ -4945,6 +5032,11 @@
     "league_avg": 106.6
    },
    "books": [
+    {
+     "book": "draftkings",
+     "a": 1.935,
+     "b": 1.885
+    },
     {
      "book": "fanduel",
      "a": 1.909,
@@ -4974,16 +5066,16 @@
     "additive": 0.478,
     "power": 0.4776
    },
-   "ev_pct": -8.82,
-   "min_ev": 1.76,
+   "ev_pct": -7.58,
+   "min_ev": 1.85,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -9.7,
-   "trusted_prob": 0.4869,
+   "kelly_pct": -8.1,
+   "trusted_prob": 0.4855,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.25,
    "pinn_dec": 2.01
   },
   {
@@ -5163,5 +5255,5 @@
   "ev": 0,
   "combined": 0
  },
- "odds_as_of": "2026-12-15T16:27:52-05:00"
+ "odds_as_of": "2026-12-15T16:38:34-05:00"
 }
