@@ -1,20 +1,20 @@
 {
  "sport": "cbb",
- "generated_at": "2026-12-15T13:30:54-05:00",
+ "generated_at": "2026-12-15T13:41:11-05:00",
  "season": 2027,
  "week": "2026-12-15",
  "day": "2026-12-15",
  "next_kickoff": "2026-12-15T17:00:00-05:00",
  "status": {
   "odds_checked": true,
-  "book_game_lines": 195,
+  "book_game_lines": 194,
   "book_unmatched": 1,
   "book_unmatched_games": [
    "Mississippi Valley @ Mississippi State"
   ],
   "pinnacle_game_lines": 446,
   "pinnacle_unmatched": 3,
-  "pinnacle_as_of": "2026-12-15T13:20:37-05:00"
+  "pinnacle_as_of": "2026-12-15T13:41:11-05:00"
  },
  "settings": {
   "unit_pct": 1.0,
@@ -2254,6 +2254,93 @@
   {
    "kind": "ml",
    "week": "2026-12-15",
+   "player": "Delaware @ Duquesne",
+   "pkey": "401920909",
+   "stat": "ml",
+   "stat_label": "Moneyline",
+   "title": "Delaware Moneyline",
+   "line": null,
+   "side": "away",
+   "team": "Delaware",
+   "opp": "Duquesne",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/220513494603265",
+   "game_id": "401920909",
+   "kickoff": "2026-12-15T19:00:00-05:00",
+   "home": "Duquesne",
+   "away": "Delaware",
+   "dec": 4.1,
+   "american": 310,
+   "game_model": {
+    "game_id": "401920909",
+    "home": "Duquesne",
+    "away": "Delaware",
+    "kickoff": "2026-12-15T19:00:00-05:00",
+    "neutral": false,
+    "non_d1": null,
+    "proj_home": 69.0,
+    "proj_away": 65.3,
+    "proj_margin": 3.7,
+    "proj_total": 134.2,
+    "home_win_prob": 0.633,
+    "model": "FULL",
+    "slope": 7.73,
+    "matchup_x": 0.095,
+    "home_em": 2.7,
+    "away_em": -1.1,
+    "home_t": 64.6,
+    "away_t": 66.9,
+    "league_avg": 106.6
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "a": 1.271,
+     "b": 3.93
+    },
+    {
+     "book": "fanduel",
+     "a": 1.26,
+     "b": 4.1
+    },
+    {
+     "book": "pinnacle",
+     "a": 1.254,
+     "b": 4.15
+    }
+   ],
+   "model_prob": 0.367,
+   "model_edge": 13.19,
+   "model_edge_txt": "+13.2%",
+   "cheat_side": "away",
+   "pinnacle_line": "Duquesne -394 / Delaware +315",
+   "fair_prob": 0.2162,
+   "fair_method": "power",
+   "fair_source": "Pinnacle",
+   "devig_range": [
+    0.2162,
+    0.2321
+   ],
+   "devig_all": {
+    "multiplicative": 0.2321,
+    "additive": 0.2218,
+    "power": 0.2162
+   },
+   "ev_pct": -11.36,
+   "min_ev": 7.1,
+   "units": 0.0,
+   "base_units": 0.0,
+   "kelly_pct": -3.66,
+   "trusted_prob": 0.2217,
+   "unit_note": null,
+   "edge_trust": 0.8,
+   "tier": "single",
+   "second_ev": -6.47,
+   "pinn_dec": 4.15
+  },
+  {
+   "kind": "ml",
+   "week": "2026-12-15",
    "player": "Milwaukee @ Little Rock",
    "pkey": "401926872",
    "stat": "ml",
@@ -2308,93 +2395,6 @@
    "model_edge": 12.53,
    "model_edge_txt": "+12.5%",
    "cheat_side": "home"
-  },
-  {
-   "kind": "ml",
-   "week": "2026-12-15",
-   "player": "Delaware @ Duquesne",
-   "pkey": "401920909",
-   "stat": "ml",
-   "stat_label": "Moneyline",
-   "title": "Delaware Moneyline",
-   "line": null,
-   "side": "away",
-   "team": "Delaware",
-   "opp": "Duquesne",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/144024491120545",
-   "game_id": "401920909",
-   "kickoff": "2026-12-15T19:00:00-05:00",
-   "home": "Duquesne",
-   "away": "Delaware",
-   "dec": 3.93,
-   "american": 293,
-   "game_model": {
-    "game_id": "401920909",
-    "home": "Duquesne",
-    "away": "Delaware",
-    "kickoff": "2026-12-15T19:00:00-05:00",
-    "neutral": false,
-    "non_d1": null,
-    "proj_home": 69.0,
-    "proj_away": 65.3,
-    "proj_margin": 3.7,
-    "proj_total": 134.2,
-    "home_win_prob": 0.633,
-    "model": "FULL",
-    "slope": 7.73,
-    "matchup_x": 0.095,
-    "home_em": 2.7,
-    "away_em": -1.1,
-    "home_t": 64.6,
-    "away_t": 66.9,
-    "league_avg": 106.6
-   },
-   "books": [
-    {
-     "book": "draftkings",
-     "a": 1.271,
-     "b": 3.93
-    },
-    {
-     "book": "fanduel",
-     "a": 1.29,
-     "b": 3.75
-    },
-    {
-     "book": "pinnacle",
-     "a": 1.254,
-     "b": 4.15
-    }
-   ],
-   "model_prob": 0.367,
-   "model_edge": 12.26,
-   "model_edge_txt": "+12.3%",
-   "cheat_side": "away",
-   "pinnacle_line": "Duquesne -394 / Delaware +315",
-   "fair_prob": 0.2162,
-   "fair_method": "power",
-   "fair_source": "Pinnacle",
-   "devig_range": [
-    0.2162,
-    0.2321
-   ],
-   "devig_all": {
-    "multiplicative": 0.2321,
-    "additive": 0.2218,
-    "power": 0.2162
-   },
-   "ev_pct": -15.04,
-   "min_ev": 6.93,
-   "units": 0.0,
-   "base_units": 0.0,
-   "kelly_pct": -5.13,
-   "trusted_prob": 0.2238,
-   "unit_note": null,
-   "edge_trust": 0.8,
-   "tier": "single",
-   "second_ev": -5.59,
-   "pinn_dec": 4.15
   },
   {
    "kind": "ml",
@@ -4542,14 +4542,14 @@
    "side": "away",
    "team": "Delaware",
    "opp": "Duquesne",
-   "book": "draftkings",
-   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/152817824966270",
+   "book": "fanduel",
+   "deep_link": "https://api.sharpapi.io/api/v1/deeplink/115008321482771",
    "game_id": "401920909",
    "kickoff": "2026-12-15T19:00:00-05:00",
    "home": "Duquesne",
    "away": "Delaware",
-   "dec": 1.87,
-   "american": -115,
+   "dec": 1.893,
+   "american": -112,
    "game_model": {
     "game_id": "401920909",
     "home": "Duquesne",
@@ -4578,6 +4578,11 @@
      "b": 1.87
     },
     {
+     "book": "fanduel",
+     "a": 1.926,
+     "b": 1.893
+    },
+    {
      "book": "pinnacle",
      "a": 1.917,
      "b": 1.935
@@ -4601,16 +4606,16 @@
     "additive": 0.4976,
     "power": 0.4975
    },
-   "ev_pct": -6.96,
-   "min_ev": 1.64,
+   "ev_pct": -5.82,
+   "min_ev": 1.71,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -8.0,
-   "trusted_prob": 0.505,
+   "kelly_pct": -6.51,
+   "trusted_prob": 0.5037,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
-   "second_ev": null,
+   "second_ev": -3.32,
    "pinn_dec": 1.935
   },
   {
@@ -5044,8 +5049,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.943,
-     "b": 1.893
+     "a": 1.971,
+     "b": 1.862
     }
    ],
    "model_prob": 0.607,
@@ -5053,30 +5058,30 @@
    "model_edge_txt": "+3.0 pts \u00b7 GOOD",
    "cheat_side": "away",
    "cbb_tier": "GOOD",
-   "pinnacle_line": "Seton Hall -21.5 -106 / UNC Greensboro +21.5 -112",
-   "fair_prob": 0.5065,
+   "pinnacle_line": "Seton Hall -21.5 -103 / UNC Greensboro +21.5 -116",
+   "fair_prob": 0.5142,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.5065,
-    0.5069
+    0.5142,
+    0.5152
    ],
    "devig_all": {
-    "multiplicative": 0.5065,
-    "additive": 0.5068,
-    "power": 0.5069
+    "multiplicative": 0.5142,
+    "additive": 0.5149,
+    "power": 0.5152
    },
-   "ev_pct": -3.31,
+   "ev_pct": -1.84,
    "min_ev": 1.76,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -3.64,
-   "trusted_prob": 0.51,
+   "kelly_pct": -2.02,
+   "trusted_prob": 0.5161,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": -2.5,
-   "pinn_dec": 1.893
+   "pinn_dec": 1.862
   },
   {
    "kind": "spread",
@@ -5127,8 +5132,8 @@
     },
     {
      "book": "pinnacle",
-     "a": 1.833,
-     "b": 2.01
+     "a": 1.82,
+     "b": 2.03
     }
    ],
    "model_prob": 0.59,
@@ -5136,30 +5141,30 @@
    "model_edge_txt": "+2.5 pts \u00b7 LEAN",
    "cheat_side": "home",
    "cbb_tier": "LEAN",
-   "pinnacle_line": "Seattle U -13.5 -120 / Austin Peay +13.5 101",
-   "fair_prob": 0.523,
+   "pinnacle_line": "Seattle U -13.5 -122 / Austin Peay +13.5 103",
+   "fair_prob": 0.5273,
    "fair_method": "multiplicative",
    "fair_source": "Pinnacle",
    "devig_range": [
-    0.523,
-    0.5245
+    0.5273,
+    0.529
    ],
    "devig_all": {
-    "multiplicative": 0.523,
-    "additive": 0.524,
-    "power": 0.5245
+    "multiplicative": 0.5273,
+    "additive": 0.5284,
+    "power": 0.529
    },
-   "ev_pct": -4.13,
+   "ev_pct": -3.35,
    "min_ev": 1.52,
    "units": 0.0,
    "base_units": 0.0,
-   "kelly_pct": -4.96,
-   "trusted_prob": 0.5275,
+   "kelly_pct": -4.02,
+   "trusted_prob": 0.5309,
    "unit_note": null,
    "edge_trust": 0.8,
    "tier": "single",
    "second_ev": null,
-   "pinn_dec": 1.833
+   "pinn_dec": 1.82
   },
   {
    "kind": "spread",
@@ -5338,5 +5343,5 @@
   "ev": 0.25,
   "combined": 0.25
  },
- "odds_as_of": "2026-12-15T13:30:54-05:00"
+ "odds_as_of": "2026-12-15T13:41:11-05:00"
 }
